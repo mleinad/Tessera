@@ -22,10 +22,22 @@ uint64_t Benchmark::MajorFaults() {
 
 
 double Benchmark::FootprintGB() {
+#if defined(__APPLE__)
     task_vm_info_data_t    info{};
     mach_msg_type_number_t count = TASK_VM_INFO_COUNT;
     task_info(mach_task_self(), TASK_VM_INFO, (task_info_t)&info, &count);
     return info.phys_footprint / 1e9;
+#else
+    double kb = 0;
+    if (FILE* f = std::fopen("/proc/self/status", "r")) {
+        char line[256];
+        while (std::fgets(line, sizeof(line), f)) {
+            if (std::sscanf(line, "VmRSS: %lf kB", &kb) == 1) break;
+        }
+        std::fclose(f);
+    }
+    return kb * 1e3 / 1e9;
+#endif
 }
 
 static double Median(std::vector<double> v) {

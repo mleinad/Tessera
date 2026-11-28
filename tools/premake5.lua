@@ -24,6 +24,7 @@ project "Tessera"
     ---------------------------------------------------------------------------
     files {
         ROOT .. "/src/main.cpp",
+        ROOT .. "/src/tests.hpp",
         ROOT .. "/src/common/**.h",
         ROOT .. "/src/common/**.hpp",
         ROOT .. "/src/common/**.cpp",
