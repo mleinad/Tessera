@@ -5,17 +5,28 @@
 #include <algorithm>
 #include <map>
 #include <sys/resource.h> // getrusage (macOS pulls it in indirectly, Linux doesn't)
+#include <mach/mach.h>
+
+
+
 constexpr double kBytesPerCell     = 12.0; // per interior cell per step: read u, read+write u_prev
 constexpr double kMaskBytesPerCell = 1.0;  // obstacle runs: 7 mask reads per cell, ~1 B from DRAM after caching
 
 
 // Measure swaps, should use it before and after timing to be sure
-static uint64_t MajorFaults() {
+uint64_t Benchmark::MajorFaults() {
     rusage ru{};
     getrusage(RUSAGE_SELF, &ru);
     return (uint64_t)ru.ru_majflt;
 }
 
+
+double Benchmark::FootprintGB() {
+    task_vm_info_data_t    info{};
+    mach_msg_type_number_t count = TASK_VM_INFO_COUNT;
+    task_info(mach_task_self(), TASK_VM_INFO, (task_info_t)&info, &count);
+    return info.phys_footprint / 1e9;
+}
 
 static double Median(std::vector<double> v) {
     if (v.empty()) {

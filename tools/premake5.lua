@@ -59,17 +59,19 @@ project "Tessera"
         links { "Metal.framework", "Foundation.framework", "QuartzCore.framework" }
 
         -- Used if Xcode compiles the .metal file itself, so both paths build the same library
-        xcodebuildsettings {
+     xcodebuildsettings {
             ["MTL_HEADER_SEARCH_PATHS"] = ROOT .. "/src/common",
             ["MTL_FAST_MATH"]           = "NO",
+            ["MTL_ENABLE_DEBUG_INFO"]   = "INCLUDE_SOURCE",  -- same as -gline-tables-only -frecord-sources
         }
 
         -- Explicit shader build, identical for Xcode and make:
         -- kernel.metal -> kernel.air -> default.metallib next to the executable,
         -- where newDefaultLibrary() looks for it. Fast math off to match CUDA.
-        postbuildcommands {
+         postbuildcommands {
             '{MKDIR} "%{cfg.objdir}"',
             'xcrun -sdk macosx metal -c -fno-fast-math'
+                .. ' -gline-tables-only -frecord-sources' 
                 .. ' -I "' .. ROOT .. '/src/common"'
                 .. ' "' .. ROOT .. '/src/backends/metal/kernel.metal"'
                 .. ' -o "%{cfg.objdir}/kernel.air"',

@@ -120,10 +120,8 @@ void MetalEngine::Dispatch3D(Kernel* kernel, size_t x, size_t y, size_t z) {
 void MetalEngine::DispatchColumns(Kernel* kernel, size_t x, size_t y) {
     MTL::ComputePipelineState* pso = static_cast<MetalKernel*>(kernel)->Get();
     m_compute_command_encoder->setComputePipelineState(pso);
-    m_compute_command_encoder->dispatchThreadgroups(
-        MTL::Size((x + TILE_X - 1) / TILE_X,
-                  (y + TILE_Y - 1) / TILE_Y, 1),
-        MTL::Size(TILE_X, TILE_Y, 1));
+    m_compute_command_encoder->dispatchThreadgroups(MTL::Size((x + TILE_X - 1) / TILE_X, (y + TILE_Y - 1) / TILE_Y, 1), // Thread group grid
+                                                    MTL::Size(TILE_X, TILE_Y, 1));                                      // Threads per thread group
 }
 
 void MetalEngine::Dispatch3D(MTL::ComputePipelineState* pso, MTL::Size grid) {

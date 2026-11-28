@@ -46,6 +46,9 @@ public:
 
     // Median GB/s and ms/step per grid size, for the rows recorded by this object.
     void PrintSummary() const;
+    
+    static uint64_t MajorFaults();
+    static double FootprintGB();
 
 private:
     void WriteRow(const BenchmarkRow& r);

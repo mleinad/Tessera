@@ -66,3 +66,21 @@ kernel void wave_step_tiled(const device float* u      [[buffer(BIND_U_CURR)]],
         current = above;
     }
 }
+
+
+
+// Achievable DRAM bandwidth with pure streaming copy, 16 B per thread
+kernel void copy_stream(const device float4* src [[buffer(0)]],
+                        device float4*       dst [[buffer(1)]],
+                        uint i [[thread_position_in_grid]])
+{
+    dst[i] = src[i];
+}
+
+// Same DRAM mix as the stencil (read u, read u_prev, write u_prev in place), no neighbours
+kernel void update_stream(const device float4* u [[buffer(0)]],
+                          device float4*       p [[buffer(1)]],
+                          uint i [[thread_position_in_grid]])
+{
+    p[i] = 2.0f * u[i] - p[i];
+}
