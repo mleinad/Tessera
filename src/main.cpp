@@ -1,81 +1,5 @@
 #include "tests.hpp"
 
-#if defined(TESSERA_BACKEND_METAL)
-
-// Achievable DRAM bandwidth on this GPU. Run before and after the final sweep, same session.
-// Ceiling for the stencil = median of update_stream on the plateau (largest sizes).
-void RunStreamBandwidthTest() {
-    MTL::Device*       dev = MTL::CreateSystemDefaultDevice();
-    MTL::CommandQueue* q   = dev->newCommandQueue();
-    MTL::Library*      lib = dev->newDefaultLibrary();
-
-    struct Test {
-        const char* kernel;
-        double      traffic;
-        float       expect;
-    }; // traffic: DRAM bytes per buffer byte
-    const Test   tests[] = {{"copy_stream", 2.0, 1.0f}, {"update_stream", 3.0, 0.5f}};
-    const size_t sizes[] = {250'000'000ull, 1'000'000'000ull, 2'000'000'000ull, 4'000'000'000ull}; // per buffer
-    const int    reps    = 10;                                                                     // dispatches per command buffer; even, so update_stream returns p to 0.5
-    const int    trials  = 15;                                                                     // timed command buffers per point
-
-    for (const Test& t : tests) {
-        MTL::Function*             fn  = lib->newFunction(NS::String::string(t.kernel, NS::UTF8StringEncoding));
-        NS::Error*                 err = nullptr;
-        MTL::ComputePipelineState* pso = dev->newComputePipelineState(fn, &err);
-
-        for (size_t bytes : sizes) {
-            const size_t count = bytes / sizeof(float);
-            MTL::Buffer* a     = dev->newBuffer(bytes, MTL::ResourceStorageModeShared);
-            MTL::Buffer* b     = dev->newBuffer(bytes, MTL::ResourceStorageModeShared);
-            std::fill_n(static_cast<float*>(a->contents()), count, 1.0f); // real floats, not denormals
-            std::fill_n(static_cast<float*>(b->contents()), count, 0.5f);
-
-            auto run = [&]() {
-                MTL::CommandBuffer*         cb  = q->commandBuffer();
-                MTL::ComputeCommandEncoder* enc = cb->computeCommandEncoder();
-                enc->setComputePipelineState(pso);
-                enc->setBuffer(a, 0, 0);
-                enc->setBuffer(b, 0, 1);
-                for (int r = 0; r < reps; ++r) {
-                    enc->dispatchThreads(MTL::Size(bytes / 16, 1, 1), MTL::Size(pso->maxTotalThreadsPerThreadgroup(), 1, 1));
-                }
-                enc->endEncoding();
-                cb->commit();
-                cb->waitUntilCompleted();
-                if (cb->status() == MTL::CommandBufferStatusError) {
-                    log("GPU error in {}", t.kernel);
-                }
-                return cb->GPUEndTime() - cb->GPUStartTime();
-            };
-
-            run();
-            run(); // warm-up: page mappings, clocks
-            std::vector<double> gbs;
-            for (int i = 0; i < trials; ++i) {
-                gbs.push_back(t.traffic * bytes * reps / run() / 1e9);
-            }
-            std::sort(gbs.begin(), gbs.end());
-
-            const float last = static_cast<float*>(b->contents())[count - 1]; // did the kernel really run?
-            log("{:13s} {:4.2f} GB/buffer: median {:6.1f} GB/s [min {:6.1f}, max {:6.1f}] {}",
-                t.kernel,
-                bytes / 1e9,
-                gbs[trials / 2],
-                gbs.front(),
-                gbs.back(),
-                last == t.expect ? "ok" : "WRONG RESULT");
-            a->release();
-            b->release();
-        }
-        pso->release();
-        fn->release();
-    }
-    lib->release();
-    q->release();
-    dev->release();
-}
-#endif
 
 
 // The sweep plan: shared code, so the CUDA build runs identical n in the same order.
@@ -156,11 +80,7 @@ int main(int argc, const char* argv[]) {
     KernelVariant     v      = KernelVariant::Naive;
 
     if (mode == "bandwidth") {
-#if defined(TESSERA_BACKEND_METAL)
         RunStreamBandwidthTest();
-#else
-        log("bandwidth test not implemented for this backend yet");
-#endif
     } else if (mode == "plan") {
         PrintSweepPlan();
     } else if (mode == "run" && argc >= 4 && ParseKernel(argv[3], v)) {

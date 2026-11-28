@@ -148,6 +148,14 @@ void CudaEngine::DispatchColumns(Kernel *kernel, size_t x, size_t y)
     CUDA_CHECK(cudaLaunchKernel(static_cast<CudaKernel *>(kernel)->Get(), grid, block, m_args, 0, m_stream));
 }
 
+// Flat kernels (copy_stream, update_stream): 256-thread blocks, the kernel bounds-checks the tail
+void CudaEngine::Dispatch1D(Kernel *kernel, size_t count)
+{
+    const dim3 block(256, 1, 1);
+    const dim3 grid((unsigned)((count + block.x - 1) / block.x), 1, 1);
+    CUDA_CHECK(cudaLaunchKernel(static_cast<CudaKernel *>(kernel)->Get(), grid, block, m_args, 0, m_stream));
+}
+
 double CudaEngine::Submit()
 {
     CUDA_CHECK(cudaEventRecord(m_stop, m_stream));

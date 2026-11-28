@@ -5,7 +5,9 @@
 #include <algorithm>
 #include <map>
 #include <sys/resource.h> // getrusage (macOS pulls it in indirectly, Linux doesn't)
-#include <mach/mach.h>
+#if defined(__APPLE__)
+#include <mach/mach.h> // task_info for FootprintGB
+#endif
 
 
 

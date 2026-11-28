@@ -311,4 +311,67 @@ void RunBasicBenchmark() {
 }
 
 
+// Achievable DRAM bandwidth on this GPU. Run before and after the final sweep, same session.
+// Ceiling for the stencil = median of update_stream on the plateau (largest sizes).
+void RunStreamBandwidthTest() {
+    struct Test {
+        const char* kernel;
+        double      traffic; // DRAM bytes per buffer byte
+        float       expect;  // value at the end of b after an even number of launches
+    };
+    const Test   tests[] = {{"copy_stream", 2.0, 1.0f}, {"update_stream", 3.0, 0.5f}};
+    const size_t sizes[] = {250'000'000ull, 1'000'000'000ull, 2'000'000'000ull, 4'000'000'000ull}; // per buffer
+    const int    reps    = 10; // launches per batch; even, so update_stream returns b to 0.5
+    const int    trials  = 15; // timed batches per point
+
+    Engine* engine = Engine::GetInstance();
+
+    for (const Test& t : tests) {
+        Kernel* kernel = engine->GetKernel(t.kernel);
+
+        for (size_t bytes : sizes) {
+            const FitReport fit = engine->CheckFit(bytes, 2 * bytes);
+            if (!fit.safe || !fit.fits_fast) {
+                log("{:13s} {:4.2f} GB/buffer: skipped ({})", t.kernel, bytes / 1e9, fit.safe ? "doesn't fit in GPU memory" : fit.reason);
+                continue;
+            }
+            const size_t count  = bytes / sizeof(float);
+            const u64    count4 = bytes / 16; // one float4 per thread
+            auto         a      = engine->CreateBuffer(bytes);
+            auto         b      = engine->CreateBuffer(bytes);
+            std::fill_n(a->As<float>(), count, 1.0f); 
+            std::fill_n(b->As<float>(), count, 0.5f);
+
+            auto run = [&]() {
+                engine->Begin();
+                engine->SetBuffer(a.get(), 0);
+                engine->SetBuffer(b.get(), 1);
+                engine->SetBytes(&count4, sizeof(count4), 2); // CUDA bounds-checks the tail; Metal dispatches exactly
+                for (int r = 0; r < reps; ++r) {
+                    engine->Dispatch1D(kernel, count4);
+                }
+                return engine->Submit();
+            };
+
+            run();
+            run(); // warm-up: uploads, page mappings, clocks
+            std::vector<double> gbs;
+            for (int i = 0; i < trials; ++i) {
+                gbs.push_back(t.traffic * bytes * reps / run() / 1e9);
+            }
+            std::sort(gbs.begin(), gbs.end());
+
+            const float last = b->As<float>()[count - 1]; // did the kernel really run?
+            log("{:13s} {:4.2f} GB/buffer: median {:6.1f} GB/s [min {:6.1f}, max {:6.1f}] {}",
+                t.kernel,
+                bytes / 1e9,
+                gbs[trials / 2],
+                gbs.front(),
+                gbs.back(),
+                last == t.expect ? "ok" : "WRONG RESULT");
+        }
+    }
+}
+
+
 #endif

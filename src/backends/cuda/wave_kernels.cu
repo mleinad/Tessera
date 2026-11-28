@@ -76,8 +76,31 @@ __global__ void wave_step_tiled(const float *__restrict__ u,
     }
 }
 
+// Achievable DRAM bandwidth with pure streaming copy, 16 B per thread (as copy_stream in kernel.metal)
+__global__ void copy_stream(const float4 *__restrict__ src, float4 *__restrict__ dst, size_t count)
+{
+    const size_t i = (size_t)blockIdx.x * blockDim.x + threadIdx.x;
+    if (i < count)
+        dst[i] = src[i];
+}
+
+// Same DRAM mix as the stencil (read u, read u_prev, write u_prev in place), no neighbours
+__global__ void update_stream(const float4 *__restrict__ u, float4 *__restrict__ p, size_t count)
+{
+    const size_t i = (size_t)blockIdx.x * blockDim.x + threadIdx.x;
+    if (i < count)
+    {
+        const float4 a = u[i], b = p[i];
+        p[i] = make_float4(2.0f * a.x - b.x, 2.0f * a.y - b.y, 2.0f * a.z - b.z, 2.0f * a.w - b.w);
+    }
+}
+
 const void *FindCudaKernel(const std::string &name)
 {
+    if (name == "copy_stream")
+        return (const void *)copy_stream;
+    if (name == "update_stream")
+        return (const void *)update_stream;
     if (name == "wave_step")
         return (const void *)wave_step;
     if (name == "wave_step_obstacles")

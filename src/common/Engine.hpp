@@ -66,6 +66,9 @@ public:
     virtual void   Dispatch3D(Kernel* kernel, size_t x, size_t y, size_t z) = 0;
     
     virtual void DispatchColumns(Kernel* kernel, size_t x, size_t y) = 0;
+
+    // One thread per element of a flat array (count threads, no 2D/3D shape)
+    virtual void Dispatch1D(Kernel* kernel, size_t count) = 0;
     
     virtual double Submit() = 0; // waits for completion, returns GPU seconds
 

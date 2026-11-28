@@ -32,7 +32,7 @@ typedef uint64_t u64;
 
 // https://developer.download.nvidia.com/CUDA/CUDA_Zone/papers/gpu_3dfd_rev.pdf
 #define TILE_X 32
-#define TILE_Y 8
+#define TILE_Y 16
 
 struct WaveParams {
     // interior size (grid is (n+2)^3 with a zero ghost layer)

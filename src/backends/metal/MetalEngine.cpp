@@ -124,6 +124,12 @@ void MetalEngine::DispatchColumns(Kernel* kernel, size_t x, size_t y) {
                                                     MTL::Size(TILE_X, TILE_Y, 1));                                      // Threads per thread group
 }
 
+void MetalEngine::Dispatch1D(Kernel* kernel, size_t count) {
+    MTL::ComputePipelineState* pso = static_cast<MetalKernel*>(kernel)->Get();
+    m_compute_command_encoder->setComputePipelineState(pso);
+    m_compute_command_encoder->dispatchThreads(MTL::Size(count, 1, 1), MTL::Size(pso->maxTotalThreadsPerThreadgroup(), 1, 1));
+}
+
 void MetalEngine::Dispatch3D(MTL::ComputePipelineState* pso, MTL::Size grid) {
     NS::UInteger w = pso->threadExecutionWidth(); // 32 on Apple GPUs
     NS::UInteger h = pso->maxTotalThreadsPerThreadgroup() / w;
