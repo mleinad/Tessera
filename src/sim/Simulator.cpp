@@ -22,20 +22,40 @@ static std::vector<double> SineTable(u32 n) {
     return t;
 }
 
+const char* Simulator::KernelFunction(KernelVariant variant) {
+    switch (variant) {
+        case KernelVariant::Naive:     return "wave_step";
+        case KernelVariant::Tiled:     return "wave_step_tiled";
+        case KernelVariant::Obstacles: return "wave_step_obstacles";
+    }
+    return "wave_step";
+}
+
+const char* Simulator::VariantName(KernelVariant variant) {
+    switch (variant) {
+        case KernelVariant::Naive:     return "naive";
+        case KernelVariant::Tiled:     return "tiled";
+        case KernelVariant::Obstacles: return "obstacles";
+    }
+    return "naive";
+}
+
 Simulator::Simulator(u32 n, float courant, KernelVariant variant) : m_variant(variant) {
+    Engine* engine = Engine::GetInstance();
+
     m_params.nx = m_params.ny = m_params.nz = n;
     m_params.sy                             = n + 2;
     m_params.sz                             = (u64)(n + 2) * (n + 2);
     m_params.C                              = courant * courant;
-    size_t bytes                            = (size_t)(n + 2) * m_params.sz * sizeof(float);
-    m_curr                                  = Engine::GetInstance()->CreateBuffer(bytes);
-    m_prev                                  = Engine::GetInstance()->CreateBuffer(bytes);
-    m_kernel                                = Engine::GetInstance()->GetKernel(variant == KernelVariant::Tiled ? "wave_step_tiled" : "wave_step");
 
-    const size_t cells = (size_t)(n + 2) * (n + 2) * (n + 2);
-    m_mask             = Engine::GetInstance()->CreateBuffer(cells);
-    std::memset(m_mask->As<u8>(), 0, cells); // all air
-    m_kernel_obstacles = Engine::GetInstance()->GetKernel("wave_step_obstacles");
+    m_kernel = engine->GetKernel(KernelFunction(variant));
+    m_curr   = engine->CreateBuffer(FieldBytes(n));
+    m_prev   = engine->CreateBuffer(FieldBytes(n));
+
+    if (variant == KernelVariant::Obstacles) {
+        m_mask = engine->CreateBuffer(MaskBytes(n));
+        std::memset(m_mask->As<u8>(), 0, MaskBytes(n)); // all air until LoadMask
+    }
 }
 
 void Simulator::InitStandingWave() {
@@ -78,7 +98,7 @@ void Simulator::InitPulse(float sigma_cells, double cx, double cy, double cz) {
     std::memset(prev, 0, m_prev->Size());
 
     // Solid cells stay at zero: a pulse starting inside an object would be wiped on the first step
-    const u8* mask = (m_has_obstacles && m_mask) ? m_mask->As<u8>() : nullptr;
+    const u8* mask = m_mask ? m_mask->As<u8>() : nullptr;
 
     const double k = 1.0 / (2.0 * sigma_cells * sigma_cells);
     for (u32 z = 1; z <= m_params.nz; ++z) {
@@ -137,28 +157,34 @@ double Simulator::EncodeAndSubmit(u32 steps) {
     engine->Begin();
     engine->SetBytes(&m_params, sizeof(m_params), BIND_PARAMS);
 
-    // Masks always use the naive obstacle kernel - the tiled kernel only runs without a mask
-    const bool tiled  = m_variant == KernelVariant::Tiled && !m_has_obstacles;
-    Kernel*    kernel = m_has_obstacles ? m_kernel_obstacles : m_kernel;
-    if (m_has_obstacles) {
-        engine->SetBuffer(m_mask.get(), BIND_MASK);
+    if (m_mask) {
+        engine->SetBuffer(m_mask.get(), BIND_MASK); // constant for the whole batch
     }
 
     for (u32 s = 0; s < steps; ++s) {
         engine->SetBuffer(m_curr.get(), BIND_U_CURR);
         engine->SetBuffer(m_prev.get(), BIND_U_PREV);
-        if (tiled) {
-            engine->DispatchColumns(kernel, m_params.nx, m_params.ny);
-        } else {
-            engine->Dispatch3D(kernel, m_params.nx, m_params.ny, m_params.nz);
-        }
+        Dispatch(engine);
         std::swap(m_curr, m_prev);
     }
     m_steps_done += steps;
     return engine->Submit();
 }
 
+void Simulator::Dispatch(Engine* engine) const {
+    if (m_variant == KernelVariant::Tiled) {
+        engine->DispatchColumns(m_kernel, m_params.nx, m_params.ny); // one threadgroup per x/y tile, marches z
+    } else {
+        engine->Dispatch3D(m_kernel, m_params.nx, m_params.ny, m_params.nz); // one thread per cell
+    }
+}
+
 bool Simulator::LoadMask(const char* path) {
+    if (!m_mask) {
+        std::printf("LoadMask: this simulator runs the %s kernel; construct it with KernelVariant::Obstacles\n",
+                    KernelName());
+        return false;
+    }
     const size_t side  = (size_t)m_params.nx + 2; // ghost layer included
     const size_t cells = side * side * side;
     u8*          mask  = m_mask->As<u8>();
@@ -174,8 +200,7 @@ bool Simulator::LoadMask(const char* path) {
     }
     std::printf("mask: %zu solid cells (%.1f%% of the grid)\n", solid, 100.0 * solid / cells);
 
-    m_has_obstacles = solid > 0;
-    return m_has_obstacles;
+    return true;
 }
 
 bool Simulator::DumpSliceZ(u32 z, const char* path) {

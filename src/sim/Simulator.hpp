@@ -10,10 +10,11 @@ struct RunTiming {
     double wall_s = 0.0; // host elapsed time for the whole run
 };
 
+// The kernel a Simulator runs, fixed at construction. Exactly one kernel per simulator.
 enum class KernelVariant {
-    Naive,
-    Tiled,
-    Unknown
+    Naive,     // wave_step: one thread per cell
+    Tiled,     // wave_step_tiled: x/y tile in threadgroup memory, marching z
+    Obstacles  // wave_step_obstacles: naive + rigid obstacles; allocates the mask, call LoadMask
 };
 
 class Buffer;
@@ -22,13 +23,16 @@ class Simulator {
 public:
     Simulator(u32 n, float courant, KernelVariant variant = KernelVariant::Naive);
 
-    // Memory a Simulator(n) allocates, ghost layer included: two float32 fields + the u8 obstacle mask.
-    // Pass to Engine::CheckFit before constructing.
+    // Memory a Simulator(n, variant) allocates, ghost layer included: two float32 fields,
+    // plus the u8 obstacle mask for KernelVariant::Obstacles. Pass to Engine::CheckFit before constructing.
     static size_t FieldBytes(u32 n) {
         return (size_t)(n + 2) * (n + 2) * (n + 2) * sizeof(float);
     }
-    static size_t TotalBytes(u32 n) {
-        return 2 * FieldBytes(n) + (size_t)(n + 2) * (n + 2) * (n + 2);
+    static size_t MaskBytes(u32 n) {
+        return (size_t)(n + 2) * (n + 2) * (n + 2);
+    }
+    static size_t TotalBytes(u32 n, KernelVariant variant = KernelVariant::Naive) {
+        return 2 * FieldBytes(n) + (variant == KernelVariant::Obstacles ? MaskBytes(n) : 0);
     }
 
     void InitStandingWave();
@@ -45,7 +49,7 @@ public:
         return (u64)m_params.nx * m_params.ny * m_params.nz;
     }
 
-    bool LoadMask(const char* path);
+    bool LoadMask(const char* path); // KernelVariant::Obstacles only
 
     bool DumpSliceZ(u32 z, const char* path);
     bool DumpVolume(const char* path, u32 stride);
@@ -53,8 +57,9 @@ public:
     WaveParams GetParams() const {
         return m_params;
     }
+    // True when the obstacle kernel runs (it reads the mask every step, loaded or not)
     bool HasObstacles() const {
-        return m_has_obstacles;
+        return m_variant == KernelVariant::Obstacles;
     }
 
     KernelVariant Variant() const {
@@ -62,21 +67,23 @@ public:
     }
 
     const char* KernelName() const {
-        return m_variant == KernelVariant::Tiled ? "tiled" : "naive";
+        return VariantName(m_variant);
     }
+    static const char* VariantName(KernelVariant variant);
+
 private:
+    static const char* KernelFunction(KernelVariant variant); // name in kernel.metal / wave_kernels.cu
+    void               Dispatch(Engine* engine) const;        // launch geometry depends on the variant
+
     WaveParams              m_params{};
+    KernelVariant           m_variant = KernelVariant::Naive;
+    Kernel*                 m_kernel{nullptr};
     std::unique_ptr<Buffer> m_curr;
     std::unique_ptr<Buffer> m_prev;
-    Kernel*                 m_kernel{nullptr};
-    u64                     m_steps_done{0};
-    double                  m_theta{0}; // phase advance per step
+    std::unique_ptr<Buffer> m_mask; // KernelVariant::Obstacles only
 
-    std::unique_ptr<Buffer> m_mask;
-    Kernel*                 m_kernel_obstacles{nullptr};
-    bool                    m_has_obstacles = false;
-
-    KernelVariant m_variant = KernelVariant::Naive;
+    u64    m_steps_done{0};
+    double m_theta{0}; // phase advance per step
 };
 
 #endif /* Simulator_hpp */
