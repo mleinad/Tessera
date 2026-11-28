@@ -78,7 +78,7 @@ const BenchmarkRow& Benchmark::Measure(Simulator& sim, u32 steps, u32 batch, u32
     r.n        = p.nx;
     r.grid_gb  = 2.0 * (p.nx + 2.0) * (p.ny + 2.0) * (p.nz + 2.0) * sizeof(float) / 1e9;
     // Everything the simulator allocated (fields + mask) must fit, not just the fields
-    r.fits     = info.memory_gb <= 0 || Simulator::TotalBytes(p.nx) / 1e9 <= info.memory_gb;
+    r.fits     = info.memory_gb <= 0 || Simulator::TotalBytes(p.nx, sim.Variant()) / 1e9 <= info.memory_gb;
     r.rep      = rep;
     r.steps    = steps;
     r.batch    = batch;
