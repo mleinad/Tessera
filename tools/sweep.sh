@@ -3,7 +3,7 @@
 # Run from the directory that contains Tessera:
 #   cd bin/macosx-Release && caffeinate -i ../../tools/sweep.sh metal_v2b     (macOS)
 #   cd bin/linux-Release  && ../../tools/sweep.sh cuda_v2                     (Linux)
-# All output goes to results/<tag>/. Set MONITOR=0 to skip GPU monitoring.
+# All output goes to tools/results/<tag>/ (tracked in git). Set MONITOR=0 to skip GPU monitoring.
 set -u
 
 BIN=./Tessera
@@ -14,7 +14,8 @@ fi
 
 if [ "$(uname)" = "Darwin" ]; then OS=mac; DEFAULT_TAG=metal_v2; else OS=linux; DEFAULT_TAG=cuda_v2; fi
 TAG=${1:-$DEFAULT_TAG}
-DIR=results/$TAG
+SCRIPT_DIR=$(cd "$(dirname "$0")" && pwd) # tools/, wherever the script is called from
+DIR=$SCRIPT_DIR/results/$TAG
 if [ -e "$DIR" ]; then
     echo "$DIR already exists: pick a new tag so runs never mix"
     exit 1
