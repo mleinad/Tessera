@@ -84,7 +84,9 @@ const BenchmarkRow& Benchmark::Measure(Simulator& sim, u32 steps, u32 batch, u32
     r.memory_model = info.memory_model;
     r.buffer_mode  = info.buffer_mode;
     r.kernel       = sim.KernelName();
-#ifdef NDEBUG
+#if defined(NDEBUG) && defined(TESSERA_FAST)
+    r.build = "release-fast"; // premake5 --fast: fast math + tuning hints
+#elif defined(NDEBUG)
     r.build = "release";
 #else
     r.build = "debug";

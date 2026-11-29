@@ -34,6 +34,26 @@ typedef uint64_t u64;
 #define TILE_X 32
 #define TILE_Y 16
 
+// ---- TESSERA_FAST (premake5 --fast): tuning hints that don't change results ----
+// u_prev is read once and written once per step, so on CUDA its traffic is marked "streaming"
+// (evict-first): it then pushes fewer of u's planes out of L2, so more z-neighbours are reused.
+// Device pass only (__CUDA_ARCH__); Metal has no per-access cache hints, so plain accesses there.
+#if defined(TESSERA_FAST) && defined(__CUDA_ARCH__)
+#define WAVE_LOAD_STREAM(p)     __ldcs(p)
+#define WAVE_STORE_STREAM(p, v) __stcs((p), (v))
+#else
+#define WAVE_LOAD_STREAM(p)     (*(p))
+#define WAVE_STORE_STREAM(p, v) (*(p) = (v))
+#endif
+
+// Metal: promise the compiler the tiled kernel's exact threadgroup size (it is always launched with
+// TILE_X x TILE_Y), so it can budget registers for that size instead of the 1024-thread maximum.
+#if defined(TESSERA_FAST) && defined(__METAL_VERSION__)
+#define WAVE_TILED_ATTR [[max_total_threads_per_threadgroup(TILE_X * TILE_Y)]]
+#else
+#define WAVE_TILED_ATTR
+#endif
+
 struct WaveParams {
     // interior size (grid is (n+2)^3 with a zero ghost layer)
     u32 nx;
@@ -58,8 +78,8 @@ WAVE_FN float wave_update_values(float c, float xm, float xp, float ym, float yp
 
 WAVE_FN void wave_update(const WAVE_GLOBAL float* u, WAVE_GLOBAL float* u_prev,
                          u64 i, u64 sy, u64 sz, float C) {
-    u_prev[i] = wave_update_values(u[i], u[i - 1], u[i + 1], u[i - sy], u[i + sy],
-                                   u[i - sz], u[i + sz], u_prev[i], C);
+    WAVE_STORE_STREAM(&u_prev[i], wave_update_values(u[i], u[i - 1], u[i + 1], u[i - sy], u[i + sy],
+                                                     u[i - sz], u[i + sz], WAVE_LOAD_STREAM(&u_prev[i]), C));
 }
 
 

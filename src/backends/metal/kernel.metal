@@ -26,6 +26,7 @@ kernel void wave_step_obstacles(const device float* u      [[buffer(BIND_U_CURR)
 }
 
 
+WAVE_TILED_ATTR
 kernel void wave_step_tiled(const device float* u      [[buffer(BIND_U_CURR)]],
                             device float*       u_prev [[buffer(BIND_U_PREV)]],
                             constant WaveParams& p     [[buffer(BIND_PARAMS)]],
