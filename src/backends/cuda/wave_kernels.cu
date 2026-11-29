@@ -65,9 +65,9 @@ __global__ void wave_step_tiled(const float *__restrict__ u,
 
         if (active)
         {
-            u_prev[i] = wave_update_values(current, tile[ty + 1][tx], tile[ty + 1][tx + 2],
-                                           tile[ty][tx + 1], tile[ty + 2][tx + 1],
-                                           below, above, u_prev[i], p.C);
+            WAVE_STORE_STREAM(&u_prev[i], wave_update_values(current, tile[ty + 1][tx], tile[ty + 1][tx + 2],
+                                                             tile[ty][tx + 1], tile[ty + 2][tx + 1],
+                                                             below, above, WAVE_LOAD_STREAM(&u_prev[i]), p.C));
         }
         __syncthreads(); // the next slice overwrites the tile
 

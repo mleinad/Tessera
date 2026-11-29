@@ -1,6 +1,13 @@
 -- Repo root = parent of tools/. Plain relative paths would resolve from tools/.
 local ROOT = path.getabsolute("..", _SCRIPT_DIR)
 
+-- premake5 --fast gmake: optimised kernels (fast math + tuning hints, see TESSERA_FAST in WaveCommon.h).
+-- Builds into bin/<system>-<config>-fast so the strict baseline binary stays next to it.
+newoption { trigger = "fast", description = "Fast-math kernels and tuning hints on both backends" }
+local FAST     = _OPTIONS["fast"] ~= nil
+local SUFFIX   = FAST and "-fast" or ""
+local FAST_DEF = FAST and " -DTESSERA_FAST" or ""
+
 workspace "Tessera"
     configurations { "Debug", "Release" }
     location (ROOT .. "/build")
@@ -16,8 +23,11 @@ project "Tessera"
     kind "ConsoleApp"
     language "C++"
     cppdialect "C++20"                      -- logger.hpp uses <format>; metal-cpp needs >= C++17
-    targetdir (ROOT .. "/bin/%{cfg.system}-%{cfg.buildcfg}")
-    objdir    (ROOT .. "/bin-int/%{cfg.system}-%{cfg.buildcfg}")
+    targetdir (ROOT .. "/bin/%{cfg.system}-%{cfg.buildcfg}" .. SUFFIX)
+    objdir    (ROOT .. "/bin-int/%{cfg.system}-%{cfg.buildcfg}" .. SUFFIX)
+    if FAST then
+        defines { "TESSERA_FAST" }          -- host code too, so results are labelled "release-fast"
+    end
 
     ---------------------------------------------------------------------------
     -- Shared by every platform
@@ -62,16 +72,19 @@ project "Tessera"
         -- Used if Xcode compiles the .metal file itself, so both paths build the same library
      xcodebuildsettings {
             ["MTL_HEADER_SEARCH_PATHS"] = ROOT .. "/src/common",
-            ["MTL_FAST_MATH"]           = "NO",
+            ["MTL_FAST_MATH"]           = FAST and "YES" or "NO",
+            ["MTL_OPTIMIZATION_LEVEL"]  = FAST and "3" or "default",
+            ["MTL_PREPROCESSOR_DEFINITIONS"] = FAST and "TESSERA_FAST" or "",
             ["MTL_ENABLE_DEBUG_INFO"]   = "INCLUDE_SOURCE",  -- same as -gline-tables-only -frecord-sources
         }
 
         -- Explicit shader build, identical for Xcode and make:
         -- kernel.metal -> kernel.air -> default.metallib next to the executable,
-        -- where newDefaultLibrary() looks for it. Fast math off to match CUDA.
+        -- where newDefaultLibrary() looks for it. Fast math off to match CUDA, on with --fast.
          postbuildcommands {
             '{MKDIR} "%{cfg.objdir}"',
-            'xcrun -sdk macosx metal -c -fno-fast-math'
+            'xcrun -sdk macosx metal -c'
+                .. (FAST and ' -ffast-math -O3' .. FAST_DEF or ' -fno-fast-math')
                 .. ' -gline-tables-only -frecord-sources' 
                 .. ' -I "' .. ROOT .. '/src/common"'
                 .. ' "' .. ROOT .. '/src/backends/metal/kernel.metal"'
@@ -119,11 +132,13 @@ project "Tessera"
             NVCC .. ' -DTESSERA_DEBUG -G -g -O0 -c "%{file.abspath}" -o ' .. CU_OUT,
         }
 
-    -- Release: full speed; -lineinfo keeps source lines for Nsight profilers
+    -- Release: full speed; -lineinfo keeps source lines for Nsight profilers.
+    -- --fast adds --use_fast_math (-ftz -prec-div=false -prec-sqrt=false -fmad=true) and extra vectorisation.
+    local NVCC_FAST = FAST and (' --use_fast_math -extra-device-vectorization' .. FAST_DEF) or ''
     filter { "system:linux", "files:**.cu", "configurations:Release" }
         buildcommands {
             '{MKDIR} "%{cfg.objdir}"',
-            NVCC .. ' -DNDEBUG -O3 -lineinfo -c "%{file.abspath}" -o ' .. CU_OUT,
+            NVCC .. ' -DNDEBUG -O3 -lineinfo' .. NVCC_FAST .. ' -c "%{file.abspath}" -o ' .. CU_OUT,
         }
 
     filter {}
