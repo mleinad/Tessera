@@ -4,7 +4,10 @@
 #   cd bin/macosx-Release && caffeinate -i ../../tools/sweep.sh metal_v2b     (macOS)
 #   cd bin/linux-Release  && ../../tools/sweep.sh cuda_v2                     (Linux)
 # All output goes to tools/results/<tag>/ (tracked in git). Set MONITOR=0 to skip GPU monitoring.
+# KERNELS picks the kernels (default: the original naive + tiled plan), e.g.
+#   KERNELS="naive3d tiled_chunked" ../../tools/sweep.sh cuda_v3
 set -u
+KERNELS=${KERNELS:-}
 
 BIN=./Tessera
 if [ ! -x "$BIN" ]; then
@@ -74,7 +77,7 @@ fi
 } > "$DIR/env.txt" 2>&1
 
 # ---- The plan comes from the program itself (same sizes and order on both machines) ----
-PLAN=$($BIN plan 2>/dev/null)
+PLAN=$($BIN plan $KERNELS 2>/dev/null) # unquoted on purpose: one argument per kernel
 if [ -z "$PLAN" ]; then
     echo "Empty plan: check that '$BIN plan' works"
     exit 1
