@@ -76,6 +76,68 @@ __global__ void wave_step_tiled(const float *__restrict__ u,
     }
 }
 
+// naive3d: wave_step with 3D blocks (DispatchBlocks3D). Identical arithmetic; only z comes from the
+// block shape, so threads of one block cover BLOCK3D_Z planes and share z-neighbours through L1.
+__global__ void wave_step_3d(const float *__restrict__ u,
+                             float *__restrict__ u_prev,
+                             WaveParams p)
+{
+    const u32 x = blockIdx.x * blockDim.x + threadIdx.x;
+    const u32 y = blockIdx.y * blockDim.y + threadIdx.y;
+    const u32 z = blockIdx.z * blockDim.z + threadIdx.z;
+    if (x >= p.nx || y >= p.ny || z >= p.nz)
+        return;
+    u64 i = wave_idx(x + 1, y + 1, z + 1, p.sy, p.sz); // +1 skips the ghost layer
+    wave_update(u, u_prev, i, p.sy, p.sz, p.C);
+}
+
+// tiled_chunked: wave_step_tiled marching only planes [z0, z1] of its chunk (DispatchColumnChunks).
+// Same arithmetic per cell as wave_step_tiled; the prologue loads the plane below the chunk,
+// so each chunk reads its 2 boundary planes again.
+__global__ void wave_step_tiled_chunked(const float *__restrict__ u,
+                                        float *__restrict__ u_prev,
+                                        WaveParams p)
+{
+    __shared__ float tile[TILE_Y + 2][TILE_X + 2];
+
+    const u32  tx     = threadIdx.x, ty = threadIdx.y;
+    const u32  x      = blockIdx.x * TILE_X + tx + 1; // +1 skips the ghost layer
+    const u32  y      = blockIdx.y * TILE_Y + ty + 1;
+    const bool active = (x <= p.nx) && (y <= p.ny);
+    const u32  z0     = blockIdx.z * TILE_Z_CHUNK + 1;
+    const u32  z1     = min(z0 + TILE_Z_CHUNK - 1, p.nz);
+
+    u64   i       = wave_idx(x, y, z0, p.sy, p.sz);
+    float below   = active ? u[i - p.sz] : 0.0f;
+    float current = active ? u[i] : 0.0f;
+
+    for (u32 z = z0; z <= z1; ++z, i += p.sz)
+    {
+        const float above = active ? u[i + p.sz] : 0.0f;
+
+        tile[ty + 1][tx + 1] = current;
+        if (active)
+        {
+            if (tx == 0)                       tile[ty + 1][0]      = u[i - 1];
+            if (tx == TILE_X - 1 || x == p.nx) tile[ty + 1][tx + 2] = u[i + 1];
+            if (ty == 0)                       tile[0][tx + 1]      = u[i - p.sy];
+            if (ty == TILE_Y - 1 || y == p.ny) tile[ty + 2][tx + 1] = u[i + p.sy];
+        }
+        __syncthreads();
+
+        if (active)
+        {
+            u_prev[i] = wave_update_values(current, tile[ty + 1][tx], tile[ty + 1][tx + 2],
+                                           tile[ty][tx + 1], tile[ty + 2][tx + 1],
+                                           below, above, u_prev[i], p.C);
+        }
+        __syncthreads();
+
+        below   = current;
+        current = above;
+    }
+}
+
 // Achievable DRAM bandwidth with pure streaming copy, 16 B per thread (as copy_stream in kernel.metal)
 __global__ void copy_stream(const float4 *__restrict__ src, float4 *__restrict__ dst, size_t count)
 {
@@ -107,5 +169,9 @@ const void *FindCudaKernel(const std::string &name)
         return (const void *)wave_step_obstacles;
     if (name == "wave_step_tiled")
         return (const void *)wave_step_tiled;
+    if (name == "wave_step_3d")
+        return (const void *)wave_step_3d;
+    if (name == "wave_step_tiled_chunked")
+        return (const void *)wave_step_tiled_chunked;
     return nullptr;
 }

@@ -3,14 +3,16 @@
 
 
 // The sweep plan: shared code, so the CUDA build runs identical n in the same order.
-// Dense around the RTX's 7.66 GB VRAM limit.
-static std::vector<std::pair<u32, KernelVariant>> SweepPlan() {
+// Dense around the RTX's 7.66 GB VRAM limit. The default kernel list {naive, tiled} gives the
+// original plan (same configs, same order); other lists, e.g. {naive3d, tiled_chunked}, get their own.
+static std::vector<std::pair<u32, KernelVariant>> SweepPlan(const std::vector<KernelVariant>& kernels) {
     const double sizes_gb[] = {0.5, 1, 2, 3, 4, 5, 6, 7, 7.5, 7.8, 8.2, 9, 10, 12, 14};
 
     std::vector<std::pair<u32, KernelVariant>> plan;
     for (double gb : sizes_gb) {
-        plan.push_back({SizeForGB(gb), KernelVariant::Naive});
-        plan.push_back({SizeForGB(gb), KernelVariant::Tiled});
+        for (KernelVariant v : kernels) {
+            plan.push_back({SizeForGB(gb), v});
+        }
     }
     std::mt19937 rng(20261128); // fixed seed: random but reproducible order (report it)
     std::shuffle(plan.begin(), plan.end(), rng);
@@ -18,8 +20,8 @@ static std::vector<std::pair<u32, KernelVariant>> SweepPlan() {
 }
 
 // "n kernel" per line on stdout (log() goes to stderr), for the sweep script to read
-static void PrintSweepPlan() {
-    for (auto [n, v] : SweepPlan()) {
+static void PrintSweepPlan(const std::vector<KernelVariant>& kernels) {
+    for (auto [n, v] : SweepPlan(kernels)) {
         std::printf("%u %s\n", n, Simulator::VariantName(v));
     }
 }
@@ -66,6 +68,14 @@ static bool ParseKernel(const std::string& s, KernelVariant& v) {
         v = KernelVariant::Tiled;
         return true;
     }
+    if (s == "naive3d") {
+        v = KernelVariant::Naive3D;
+        return true;
+    }
+    if (s == "tiled_chunked") {
+        v = KernelVariant::TiledChunked;
+        return true;
+    }
     return false;
 }
 
@@ -82,7 +92,21 @@ int main(int argc, const char* argv[]) {
     if (mode == "bandwidth") {
         RunStreamBandwidthTest();
     } else if (mode == "plan") {
-        PrintSweepPlan();
+        std::vector<KernelVariant> kernels; // plan [kernel ...]; none = the original naive + tiled plan
+        for (int a = 2; a < argc && status == 0; ++a) {
+            if (ParseKernel(argv[a], v)) {
+                kernels.push_back(v);
+            } else {
+                log("unknown kernel: {}", argv[a]);
+                status = 1;
+            }
+        }
+        if (kernels.empty()) {
+            kernels = {KernelVariant::Naive, KernelVariant::Tiled};
+        }
+        if (status == 0) {
+            PrintSweepPlan(kernels);
+        }
     } else if (mode == "run" && argc >= 4 && ParseKernel(argv[3], v)) {
         const u32 n = (u32)std::strtoul(argv[2], nullptr, 10);
         if (n == 0) {
@@ -93,7 +117,8 @@ int main(int argc, const char* argv[]) {
             status                    = RunConfig(n, v, argc > 4 ? argv[4] : "results/final_" + backend + "_v2.csv", argc > 5 ? argv[5] : "final-v2");
         }
     } else {
-        log("usage: Tessera bandwidth | plan | run <n> <naive|tiled> [csv] [label]");
+        log("usage: Tessera bandwidth | plan [kernel ...] | run <n> <kernel> [csv] [label]");
+        log("kernels: naive, tiled, naive3d, tiled_chunked");
         status = 1;
     }
 

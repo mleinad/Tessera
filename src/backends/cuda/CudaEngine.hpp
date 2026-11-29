@@ -32,6 +32,8 @@ public:
 
     void Dispatch3D(Kernel *kernel, size_t x, size_t y, size_t z) override;
     void DispatchColumns(Kernel *kernel, size_t x, size_t y) override;
+    void DispatchColumnChunks(Kernel *kernel, size_t x, size_t y, size_t z) override;
+    void DispatchBlocks3D(Kernel *kernel, size_t x, size_t y, size_t z) override;
     void Dispatch1D(Kernel *kernel, size_t count) override;
 
     double Submit() override;

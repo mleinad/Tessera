@@ -27,6 +27,8 @@ const char* Simulator::KernelFunction(KernelVariant variant) {
         case KernelVariant::Naive:     return "wave_step";
         case KernelVariant::Tiled:     return "wave_step_tiled";
         case KernelVariant::Obstacles: return "wave_step_obstacles";
+        case KernelVariant::Naive3D:      return "wave_step_3d";
+        case KernelVariant::TiledChunked: return "wave_step_tiled_chunked";
     }
     return "wave_step";
 }
@@ -36,6 +38,8 @@ const char* Simulator::VariantName(KernelVariant variant) {
         case KernelVariant::Naive:     return "naive";
         case KernelVariant::Tiled:     return "tiled";
         case KernelVariant::Obstacles: return "obstacles";
+        case KernelVariant::Naive3D:      return "naive3d";
+        case KernelVariant::TiledChunked: return "tiled_chunked";
     }
     return "naive";
 }
@@ -174,6 +178,10 @@ double Simulator::EncodeAndSubmit(u32 steps) {
 void Simulator::Dispatch(Engine* engine) const {
     if (m_variant == KernelVariant::Tiled) {
         engine->DispatchColumns(m_kernel, m_params.nx, m_params.ny); // one threadgroup per x/y tile, marches z
+    } else if (m_variant == KernelVariant::TiledChunked) {
+        engine->DispatchColumnChunks(m_kernel, m_params.nx, m_params.ny, m_params.nz); // per x/y tile and z chunk
+    } else if (m_variant == KernelVariant::Naive3D) {
+        engine->DispatchBlocks3D(m_kernel, m_params.nx, m_params.ny, m_params.nz); // one thread per cell, 3D blocks
     } else {
         engine->Dispatch3D(m_kernel, m_params.nx, m_params.ny, m_params.nz); // one thread per cell
     }

@@ -67,6 +67,13 @@ public:
     
     virtual void DispatchColumns(Kernel* kernel, size_t x, size_t y) = 0;
 
+    // DispatchColumns with z split into chunks of TILE_Z_CHUNK planes: one TILE_X x TILE_Y block
+    // per (x/y tile, z chunk). For wave_step_tiled_chunked.
+    virtual void DispatchColumnChunks(Kernel* kernel, size_t x, size_t y, size_t z) = 0;
+
+    // One thread per cell like Dispatch3D, but in 32 x BLOCK3D_Y x BLOCK3D_Z blocks. For wave_step_3d.
+    virtual void DispatchBlocks3D(Kernel* kernel, size_t x, size_t y, size_t z) = 0;
+
     // One thread per element of a flat array (count threads, no 2D/3D shape)
     virtual void Dispatch1D(Kernel* kernel, size_t count) = 0;
     

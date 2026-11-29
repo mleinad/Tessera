@@ -14,7 +14,9 @@ struct RunTiming {
 enum class KernelVariant {
     Naive,     // wave_step: one thread per cell
     Tiled,     // wave_step_tiled: x/y tile in threadgroup memory, marching z
-    Obstacles  // wave_step_obstacles: naive + rigid obstacles; allocates the mask, call LoadMask
+    Obstacles, // wave_step_obstacles: naive + rigid obstacles; allocates the mask, call LoadMask
+    Naive3D,   // wave_step_3d: naive with 3D thread blocks (BLOCK3D_Y x BLOCK3D_Z), Sai et al.
+    TiledChunked // wave_step_tiled_chunked: tiled with z split into TILE_Z_CHUNK chunks, Rawat et al.
 };
 
 class Buffer;

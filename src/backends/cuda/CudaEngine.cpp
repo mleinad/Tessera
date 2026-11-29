@@ -148,6 +148,24 @@ void CudaEngine::DispatchColumns(Kernel *kernel, size_t x, size_t y)
     CUDA_CHECK(cudaLaunchKernel(static_cast<CudaKernel *>(kernel)->Get(), grid, block, m_args, 0, m_stream));
 }
 
+// wave_step_tiled_chunked: as DispatchColumns, plus one block per TILE_Z_CHUNK planes in z
+void CudaEngine::DispatchColumnChunks(Kernel *kernel, size_t x, size_t y, size_t z)
+{
+    const dim3 block(TILE_X, TILE_Y, 1);
+    const dim3 grid((unsigned)((x + TILE_X - 1) / TILE_X), (unsigned)((y + TILE_Y - 1) / TILE_Y),
+                    (unsigned)((z + TILE_Z_CHUNK - 1) / TILE_Z_CHUNK));
+    CUDA_CHECK(cudaLaunchKernel(static_cast<CudaKernel *>(kernel)->Get(), grid, block, m_args, 0, m_stream));
+}
+
+// wave_step_3d: one thread per cell in 32 x BLOCK3D_Y x BLOCK3D_Z blocks (Dispatch3D uses 32 x 8 x 1)
+void CudaEngine::DispatchBlocks3D(Kernel *kernel, size_t x, size_t y, size_t z)
+{
+    const dim3 block(32, BLOCK3D_Y, BLOCK3D_Z);
+    const dim3 grid((unsigned)((x + block.x - 1) / block.x), (unsigned)((y + block.y - 1) / block.y),
+                    (unsigned)((z + block.z - 1) / block.z));
+    CUDA_CHECK(cudaLaunchKernel(static_cast<CudaKernel *>(kernel)->Get(), grid, block, m_args, 0, m_stream));
+}
+
 // Flat kernels (copy_stream, update_stream): 256-thread blocks, the kernel bounds-checks the tail
 void CudaEngine::Dispatch1D(Kernel *kernel, size_t count)
 {
