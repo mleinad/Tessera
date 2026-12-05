@@ -35,9 +35,23 @@ static void PrintSweepPlan(const std::vector<KernelVariant>& kernels) {
     }
 }
 
+// Out-of-core sweep plan, "n block3d" per line like PrintSweepPlan. Sizes are fractions of the fast-memory
+// limit L (CUDA: free VRAM, Metal: the GPU's recommended working set), so both machines cross their own limit
+// at the same fractions: sparse in-core, then every 0.05 L past it. Ascending, not shuffled: a stopped run
+// still leaves a contiguous curve, and the big (paging) points can't disturb the small ones. Points beyond
+// host RAM are skipped by CheckFit at run time.
+static void PrintOocPlan() {
+    const double limit_gb    = Engine::GetInstance()->Info().memory_gb;
+    const double fractions[] = {0.125, 0.25, 0.5, 0.75, 0.9, 0.97, 1.03, 1.06, 1.1, 1.15,
+                                1.2,   1.25, 1.3, 1.35, 1.4, 1.45, 1.5};
+    for (double f : fractions) {
+        std::printf("%u %s\n", SizeForGB(f * limit_gb), Simulator::VariantName(KernelVariant::Block3D));
+    }
+}
+
 // One configuration per process: nothing accumulates between sizes, and a crash loses one point.
 // Returns 0 = measured, 2 = skipped (doesn't fit).
-static int RunConfig(u32 n, KernelVariant v, const std::string& csv, const std::string& label) {
+static int RunConfig(u32 n, KernelVariant v, const std::string& csv, const std::string& label, u32 reps) {
     std::filesystem::create_directories("results");
 
     const FitReport fit = Engine::GetInstance()->CheckFit(Simulator::FieldBytes(n), Simulator::TotalBytes(n, v));
@@ -50,7 +64,6 @@ static int RunConfig(u32 n, KernelVariant v, const std::string& csv, const std::
     const double est   = 12.0 * n * n * (double)n / 230e9;
     const u32    steps = std::clamp<u32>((u32)(1.0 / est), 20, 1000);
     const u32    batch = std::clamp<u32>((u32)(0.05 / est), 5, steps);
-    const u32    reps  = 10;
 
     Benchmark bench(csv, label);
     Simulator sim(n, 0.5f, v);
@@ -72,7 +85,7 @@ static int RunConfig(u32 n, KernelVariant v, const std::string& csv, const std::
 // Out-of-core streaming: both fields in pinned host RAM, z-slabs of `slab` planes streamed through the GPU
 // over `slots` CUDA streams (CudaStreamer; 1 slot = level 1, serialized). Same Benchmark rows as RunConfig:
 // buffer_mode "pinned", kernel block3d, batch 1 (every step synchronises); the label records slab and slots.
-static int RunStreamConfig(u32 n, u32 slab, u32 slots, const std::string& csv, const std::string& label) {
+static int RunStreamConfig(u32 n, u32 slab, u32 slots, const std::string& csv, const std::string& label, u32 reps) {
     std::filesystem::create_directories("results");
 
     CudaEngine* engine = CudaEngine::GetInstance();
@@ -95,7 +108,6 @@ static int RunStreamConfig(u32 n, u32 slab, u32 slots, const std::string& csv, c
     // ~1 s per rep from a PCIe model: 12 B per cell per step at ~13 GB/s, nothing overlapped
     const double est   = 12.0 * n * n * (double)n / 13e9;
     const u32    steps = std::clamp<u32>((u32)(1.0 / est), 20, 1000);
-    const u32    reps  = 10;
 
     Benchmark bench(csv, label);
     Simulator sim(n, 0.5f, v);
@@ -224,6 +236,7 @@ static bool SelectMemory(const std::string& mode, const std::string& memory) {
 int main(int argc, const char* argv[]) {
     const std::string memory    = TakeFlag(argc, argv, "--memory=");
     const std::string slots_arg = TakeFlag(argc, argv, "--slots=");
+    const std::string reps_arg  = TakeFlag(argc, argv, "--reps=");
     if (!SelectMemory(argc > 1 ? argv[1] : "", memory)) {
         return 1;
     }
@@ -238,6 +251,12 @@ int main(int argc, const char* argv[]) {
         log("--slots only applies to stream and streamcheck");
         return 1;
     }
+    // Timed repetitions per configuration (default 10). Fewer keeps slow out-of-core points affordable.
+    const u32 reps = reps_arg.empty() ? 10 : (u32)std::strtoul(reps_arg.c_str(), nullptr, 10);
+    if (reps == 0 || (!reps_arg.empty() && std::strcmp(argc > 1 ? argv[1] : "", "run") != 0 && std::strcmp(argc > 1 ? argv[1] : "", "stream") != 0)) {
+        log("--reps must be a positive number and only applies to run and stream");
+        return 1;
+    }
 
 #if defined(TESSERA_BACKEND_METAL)
     NS::AutoreleasePool* pool = NS::AutoreleasePool::alloc()->init();
@@ -250,6 +269,8 @@ int main(int argc, const char* argv[]) {
 
     if (mode == "bandwidth") {
         RunStreamBandwidthTest();
+    } else if (mode == "oocplan") {
+        PrintOocPlan();
     } else if (mode == "plan") {
         std::vector<KernelVariant> kernels; // plan [kernel ...]; none = the original naive + tiled25d plan
         for (int a = 2; a < argc && status == 0; ++a) {
@@ -273,7 +294,7 @@ int main(int argc, const char* argv[]) {
             status = 1;
         } else {
             const std::string backend = Engine::GetInstance()->Info().backend; // "metal" / "cuda"
-            status                    = RunConfig(n, v, argc > 4 ? argv[4] : "results/final_" + backend + "_v2.csv", argc > 5 ? argv[5] : "final-v2");
+            status                    = RunConfig(n, v, argc > 4 ? argv[4] : "results/final_" + backend + "_v2.csv", argc > 5 ? argv[5] : "final-v2", reps);
         }
 #if defined(TESSERA_BACKEND_CUDA)
     } else if (mode == "stream" && argc >= 4) {
@@ -284,7 +305,7 @@ int main(int argc, const char* argv[]) {
             status = 1;
         } else {
             status = RunStreamConfig(n, slab, slots, argc > 4 ? argv[4] : "results/stream_cuda.csv",
-                                     argc > 5 ? std::string(argv[5]) : std::format("stream-b{}-s{}", slab, slots));
+                                     argc > 5 ? std::string(argv[5]) : std::format("stream-b{}-s{}", slab, slots), reps);
         }
     } else if (mode == "streamcheck" && argc >= 5) {
         const u32 n     = (u32)std::strtoul(argv[2], nullptr, 10);
@@ -298,9 +319,10 @@ int main(int argc, const char* argv[]) {
         }
 #endif
     } else {
-        log("usage: Tessera bandwidth | plan [kernel ...] | run <n> <kernel> [csv] [label]");
+        log("usage: Tessera bandwidth | plan [kernel ...] | oocplan | run <n> <kernel> [csv] [label]");
         log("       Tessera stream <n> <slab> [csv] [label] | streamcheck <n> <slab> <steps>   (CUDA only)");
         log("option: --memory=device|managed   buffer memory for run/bandwidth (CUDA only, default device)");
+        log("option: --reps=N                  timed repetitions for run/stream (default 10)");
         log("option: --slots=N                 CUDA streams for stream/streamcheck (default 3; 1 = serialized level 1)");
         log("kernels: naive, tiled25d, block3d, tiled25d_zchunk");
         status = 1;
