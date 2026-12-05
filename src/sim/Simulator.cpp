@@ -24,22 +24,22 @@ static std::vector<double> SineTable(u32 n) {
 
 const char* Simulator::KernelFunction(KernelVariant variant) {
     switch (variant) {
-        case KernelVariant::Naive:     return "wave_step";
-        case KernelVariant::Tiled:     return "wave_step_tiled";
-        case KernelVariant::Obstacles: return "wave_step_obstacles";
-        case KernelVariant::Naive3D:      return "wave_step_3d";
-        case KernelVariant::TiledChunked: return "wave_step_tiled_chunked";
+        case KernelVariant::Naive:          return "wave_step";
+        case KernelVariant::Tiled25D:       return "wave_step_tiled25d";
+        case KernelVariant::Obstacles:      return "wave_step_obstacles";
+        case KernelVariant::Block3D:        return "wave_step_block3d";
+        case KernelVariant::Tiled25DZChunk: return "wave_step_tiled25d_zchunk";
     }
     return "wave_step";
 }
 
 const char* Simulator::VariantName(KernelVariant variant) {
     switch (variant) {
-        case KernelVariant::Naive:     return "naive";
-        case KernelVariant::Tiled:     return "tiled";
-        case KernelVariant::Obstacles: return "obstacles";
-        case KernelVariant::Naive3D:      return "naive3d";
-        case KernelVariant::TiledChunked: return "tiled_chunked";
+        case KernelVariant::Naive:          return "naive";
+        case KernelVariant::Tiled25D:       return "tiled25d";
+        case KernelVariant::Obstacles:      return "obstacles";
+        case KernelVariant::Block3D:        return "block3d";
+        case KernelVariant::Tiled25DZChunk: return "tiled25d_zchunk";
     }
     return "naive";
 }
@@ -157,6 +157,16 @@ double Simulator::MaxErrorVsExact() {
 }
 
 double Simulator::EncodeAndSubmit(u32 steps) {
+    if (m_stepper) {
+        double gpu_s = 0.0;
+        for (u32 s = 0; s < steps; ++s) {
+            gpu_s += m_stepper(*m_curr, *m_prev);
+            std::swap(m_curr, m_prev);
+        }
+        m_steps_done += steps;
+        return gpu_s;
+    }
+
     Engine* engine = Engine::GetInstance();
     engine->Begin();
     engine->SetBytes(&m_params, sizeof(m_params), BIND_PARAMS);
@@ -176,11 +186,11 @@ double Simulator::EncodeAndSubmit(u32 steps) {
 }
 
 void Simulator::Dispatch(Engine* engine) const {
-    if (m_variant == KernelVariant::Tiled) {
+    if (m_variant == KernelVariant::Tiled25D) {
         engine->DispatchColumns(m_kernel, m_params.nx, m_params.ny); // one threadgroup per x/y tile, marches z
-    } else if (m_variant == KernelVariant::TiledChunked) {
+    } else if (m_variant == KernelVariant::Tiled25DZChunk) {
         engine->DispatchColumnChunks(m_kernel, m_params.nx, m_params.ny, m_params.nz); // per x/y tile and z chunk
-    } else if (m_variant == KernelVariant::Naive3D) {
+    } else if (m_variant == KernelVariant::Block3D) {
         engine->DispatchBlocks3D(m_kernel, m_params.nx, m_params.ny, m_params.nz); // one thread per cell, 3D blocks
     } else {
         engine->Dispatch3D(m_kernel, m_params.nx, m_params.ny, m_params.nz); // one thread per cell

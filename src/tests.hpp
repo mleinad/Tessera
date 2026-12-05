@@ -44,7 +44,7 @@ void RunSineTest() {
 // capture = true:  writes results/trace_n<n>_<kernel>.gputrace to open in Xcode (counters, shader profiler).
 //                  Outside Xcode, run with MTL_CAPTURE_ENABLED=1.
 void RunProfileKernel(u32 n, KernelVariant v, bool capture) {
-    const char* name  = (v == KernelVariant::Tiled) ? "tiled" : "naive";
+    const char* name  = Simulator::VariantName(v);
     const u32   steps = capture ? 10 : 200;
     const u32   batch = 5;
 
@@ -247,7 +247,7 @@ void RunKernelComparison() {
     for (u32 n : sizes) {
         // Alternate which variant goes first, so heat build-up doesn't favour one of them
         const bool          tiled_first = (n / 256) % 2 == 1;
-        const KernelVariant order[2]    = {tiled_first ? KernelVariant::Tiled : KernelVariant::Naive, tiled_first ? KernelVariant::Naive : KernelVariant::Tiled};
+        const KernelVariant order[2]    = {tiled_first ? KernelVariant::Tiled25D : KernelVariant::Naive, tiled_first ? KernelVariant::Naive : KernelVariant::Tiled25D};
         for (KernelVariant v : order) {
             Simulator sim(n, 0.5f, v); // one simulator at a time: memory freed when it goes out of scope
             sim.InitStandingWave();

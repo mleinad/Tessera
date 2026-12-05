@@ -4,8 +4,8 @@
 #   cd bin/macosx-Release && caffeinate -i ../../tools/sweep.sh metal_v2b     (macOS)
 #   cd bin/linux-Release  && ../../tools/sweep.sh cuda_v2                     (Linux)
 # All output goes to tools/results/<tag>/ (tracked in git). Set MONITOR=0 to skip GPU monitoring.
-# KERNELS picks the kernels (default: the original naive + tiled plan), e.g.
-#   KERNELS="naive3d tiled_chunked" ../../tools/sweep.sh cuda_v3
+# KERNELS picks the kernels (default: the original naive + tiled25d plan), e.g.
+#   KERNELS="block3d tiled25d_zchunk" ../../tools/sweep.sh cuda_v3
 set -u
 KERNELS=${KERNELS:-}
 

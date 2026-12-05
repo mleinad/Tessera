@@ -1,0 +1,4 @@
+label,backend,device,memory_model,buffer_mode,build,n,grid_gb,fits_in_gpu_mem,rep,steps,batch,gpu_s,wall_s,ms_per_step,wall_ms_per_step,gbps,pct_peak,max_error
+oversub-bunny-v1,cuda,"NVIDIA GeForce RTX 3070 Ti Laptop GPU",discrete,managed,release,512,1.0864,1,0,10,5,0.083525,0.083537,8.3525,8.3537,208.90,54.4,
+oversub-bunny-v1,cuda,"NVIDIA GeForce RTX 3070 Ti Laptop GPU",discrete,managed,release,512,1.0864,1,1,10,5,0.083537,0.083549,8.3537,8.3549,208.87,54.4,
+oversub-bunny-v1,cuda,"NVIDIA GeForce RTX 3070 Ti Laptop GPU",discrete,managed,release,512,1.0864,1,2,10,5,0.083537,0.083548,8.3537,8.3548,208.87,54.4,

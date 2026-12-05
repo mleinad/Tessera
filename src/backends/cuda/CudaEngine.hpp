@@ -40,16 +40,17 @@ public:
 
     FitReport CheckFit(size_t bytes_per_buffer, size_t total_bytes) const override;
 
-    // Memory mode for buffers created from now on. Default: Managed,
-    // or Device when the environment variable TESSERA_CUDA_MEMORY=device is set.
-    void SetBufferMode(CudaBuffer::Mode mode) { m_buffer_mode = mode; }
+    // Memory mode for buffers created from now on. Default: Device. main.cpp selects it before
+    // Initialize (--memory=device|managed; the stream modes use Pinned).
+    // Also updates Info().buffer_mode, so the CSV records the mode actually used.
+    void SetBufferMode(CudaBuffer::Mode mode);
     CudaBuffer::Mode GetBufferMode() const { return m_buffer_mode; }
 
     EngineInfo Info() const { return m_info; }
 
 private:
     int m_device{0}; // CUDA device index
-    CudaBuffer::Mode m_buffer_mode{CudaBuffer::Mode::Managed};
+    CudaBuffer::Mode m_buffer_mode{CudaBuffer::Mode::Device};
     bool m_initialized{false};
 
     std::unique_ptr<CudaKernelLibrary> m_kernels;

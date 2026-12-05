@@ -34,12 +34,12 @@ typedef uint64_t u64;
 #define TILE_X 32
 #define TILE_Y 16
 
-// tiled_chunked (concurrent streaming, Rawat et al. GPGPU'16): the same tiled kernel, but z is split
+// tiled25d_zchunk (concurrent streaming, Rawat et al. GPGPU'16): the same tiled25d kernel, but z is split
 // into chunks of this many planes, one block per (x/y tile, chunk). More blocks for small grids; each
 // chunk re-reads 2 boundary planes, i.e. 2/TILE_Z_CHUNK extra reads of u.
 #define TILE_Z_CHUNK 128
 
-// naive3d (Sai et al. 2020): the naive kernel with 3D thread blocks of 32 x BLOCK3D_Y x BLOCK3D_Z, so
+// block3d (Sai et al. 2020): the naive kernel with 3D thread blocks of 32 x BLOCK3D_Y x BLOCK3D_Z, so
 // a block spans several z planes and its z-neighbours come from L1 instead of L2/DRAM.
 // 32x2x8 was fastest in a sweep on the RTX 3070 Ti (n=512: 4.79 ms vs 5.16 for 32x4x4, 7.31 for naive);
 // deeper z helps most, 1024-thread blocks lose occupancy. Not yet tuned on Metal.
