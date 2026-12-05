@@ -12,13 +12,17 @@
 //           (~8 GB on the 3070 Ti Laptop). The host works on a mirror copy that is synced lazily:
 //           uploaded when the buffer is bound to a kernel (DevicePtr), downloaded when the
 //           host asks for it (Contents). Both copies are only touched outside the hot loop.
+//  Pinned:  page-locked host RAM (cudaHostAlloc), for out-of-core streaming: the fields stay on the host
+//           and CudaStreamer copies z-slabs to the GPU. Async copies need pinned memory to overlap.
+//           Pinned pages cannot be swapped out, so the whole buffer must fit in free RAM.
 class CudaBuffer : public Buffer
 {
 public:
     enum class Mode
     {
         Managed,
-        Device
+        Device,
+        Pinned
     };
 
     explicit CudaBuffer(size_t bytes, Mode mode = Mode::Managed);
@@ -33,7 +37,7 @@ public:
     Mode   GetMode() const { return m_mode; }
 
 private:
-    void*  m_ptr{nullptr}; // managed pointer, or VRAM pointer in Device mode
+    void*  m_ptr{nullptr}; // managed pointer, VRAM pointer in Device mode, host pointer in Pinned mode
     size_t m_size{0};
     Mode   m_mode{Mode::Managed};
 

@@ -31,10 +31,10 @@ __global__ void wave_step_obstacles(const float *__restrict__ u,
     wave_update_obstacles(u, u_prev, solid, i, p.sy, p.sz, p.C);
 }
 
-// Micikevicius-style single pass (same design as wave_step_tiled in kernel.metal):
+// Micikevicius-style single pass (same design as wave_step_tiled25d in kernel.metal):
 // a TILE_X x TILE_Y block holds the current z-slice plus a 1-cell x/y halo in shared memory and
 // marches along z, keeping the z-1 / z+1 neighbours in registers. Launch with DispatchColumns.
-__global__ void wave_step_tiled(const float *__restrict__ u,
+__global__ void wave_step_tiled25d(const float *__restrict__ u,
                                 float *__restrict__ u_prev,
                                 WaveParams p)
 {
@@ -76,9 +76,9 @@ __global__ void wave_step_tiled(const float *__restrict__ u,
     }
 }
 
-// naive3d: wave_step with 3D blocks (DispatchBlocks3D). Identical arithmetic; only z comes from the
+// block3d: wave_step with 3D blocks (DispatchBlocks3D). Identical arithmetic; only z comes from the
 // block shape, so threads of one block cover BLOCK3D_Z planes and share z-neighbours through L1.
-__global__ void wave_step_3d(const float *__restrict__ u,
+__global__ void wave_step_block3d(const float *__restrict__ u,
                              float *__restrict__ u_prev,
                              WaveParams p)
 {
@@ -91,10 +91,10 @@ __global__ void wave_step_3d(const float *__restrict__ u,
     wave_update(u, u_prev, i, p.sy, p.sz, p.C);
 }
 
-// tiled_chunked: wave_step_tiled marching only planes [z0, z1] of its chunk (DispatchColumnChunks).
-// Same arithmetic per cell as wave_step_tiled; the prologue loads the plane below the chunk,
+// tiled25d_zchunk: wave_step_tiled25d marching only planes [z0, z1] of its chunk (DispatchColumnChunks).
+// Same arithmetic per cell as wave_step_tiled25d; the prologue loads the plane below the chunk,
 // so each chunk reads its 2 boundary planes again.
-__global__ void wave_step_tiled_chunked(const float *__restrict__ u,
+__global__ void wave_step_tiled25d_zchunk(const float *__restrict__ u,
                                         float *__restrict__ u_prev,
                                         WaveParams p)
 {
@@ -167,11 +167,11 @@ const void *FindCudaKernel(const std::string &name)
         return (const void *)wave_step;
     if (name == "wave_step_obstacles")
         return (const void *)wave_step_obstacles;
-    if (name == "wave_step_tiled")
-        return (const void *)wave_step_tiled;
-    if (name == "wave_step_3d")
-        return (const void *)wave_step_3d;
-    if (name == "wave_step_tiled_chunked")
-        return (const void *)wave_step_tiled_chunked;
+    if (name == "wave_step_tiled25d")
+        return (const void *)wave_step_tiled25d;
+    if (name == "wave_step_block3d")
+        return (const void *)wave_step_block3d;
+    if (name == "wave_step_tiled25d_zchunk")
+        return (const void *)wave_step_tiled25d_zchunk;
     return nullptr;
 }

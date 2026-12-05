@@ -11,6 +11,11 @@ CudaBuffer::CudaBuffer(size_t bytes, Mode mode) : m_size(bytes), m_mode(mode)
         CUDA_CHECK(cudaMallocManaged(&m_ptr, bytes));
         return;
     }
+    if (m_mode == Mode::Pinned)
+    {
+        CUDA_CHECK(cudaHostAlloc(&m_ptr, bytes, cudaHostAllocDefault));
+        return;
+    }
 
     // Device mode cannot exceed VRAM: fail with a clear message instead of a bare "out of memory"
     size_t free_bytes = 0, total_bytes = 0;
@@ -28,6 +33,11 @@ CudaBuffer::CudaBuffer(size_t bytes, Mode mode) : m_size(bytes), m_mode(mode)
 
 CudaBuffer::~CudaBuffer()
 {
+    if (m_mode == Mode::Pinned)
+    {
+        cudaFreeHost(m_ptr);
+        return;
+    }
     cudaFree(m_ptr);
 }
 
@@ -38,7 +48,7 @@ size_t CudaBuffer::Size() const
 
 void* CudaBuffer::Contents()
 {
-    if (m_mode == Mode::Managed)
+    if (m_mode == Mode::Managed || m_mode == Mode::Pinned)
     {
         return m_ptr;
     }
@@ -59,7 +69,9 @@ void* CudaBuffer::Contents()
 
 void* CudaBuffer::DevicePtr()
 {
-    if (m_mode == Mode::Managed)
+    // Pinned: with unified virtual addressing a kernel could read the host pages directly over PCIe
+    // (zero-copy). The streamer never binds Pinned buffers to kernels; it copies slabs instead.
+    if (m_mode == Mode::Managed || m_mode == Mode::Pinned)
     {
         return m_ptr;
     }

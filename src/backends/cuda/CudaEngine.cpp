@@ -25,6 +25,30 @@ CudaEngine::CudaEngine()
 {
 }
 
+// For the CSV buffer_mode column
+static const char *BufferModeName(CudaBuffer::Mode mode)
+{
+    switch (mode)
+    {
+        case CudaBuffer::Mode::Managed: return "managed";
+        case CudaBuffer::Mode::Device:  return "device";
+        case CudaBuffer::Mode::Pinned:  return "pinned";
+    }
+    return "?";
+}
+
+// For the startup banner
+static const char *BufferModeDescription(CudaBuffer::Mode mode)
+{
+    switch (mode)
+    {
+        case CudaBuffer::Mode::Managed: return "managed (cudaMallocManaged; can oversubscribe)";
+        case CudaBuffer::Mode::Device:  return "device (VRAM only, cudaMalloc; capped by free VRAM)";
+        case CudaBuffer::Mode::Pinned:  return "pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)";
+    }
+    return "?";
+}
+
 CudaEngine::~CudaEngine()
 {
 }
@@ -52,9 +76,6 @@ bool CudaEngine::Initialize()
     m_kernels = std::make_unique<CudaKernelLibrary>();
     m_initialized = true;
 
-
-    m_buffer_mode = CudaBuffer::Mode::Device;
-
     // Peak DRAM bandwidth: the stencil is memory-bound, so this is the roofline to compare GB/s against
     int mem_clock_khz = 0, bus_width_bits = 0;
     CUDA_CHECK(cudaDeviceGetAttribute(&mem_clock_khz, cudaDevAttrMemoryClockRate, m_device));
@@ -78,8 +99,7 @@ bool CudaEngine::Initialize()
     log("VRAM                : {:.2f} GB total, {:.2f} GB free", total_bytes / GB, free_bytes / GB);    log("Peak DRAM bandwidth : {:.0f} GB/s", peak_gbs);
     log("Oversubscription    : {}", prop.concurrentManagedAccess ? "supported (managed memory can exceed VRAM)" : "NOT supported (grids larger than VRAM will fail)");
     log("Largest in-VRAM grid: {}^3 interior cells (2 x float32 fields)", n_fit);
-    log("Buffer memory       : {}",
-        m_buffer_mode == CudaBuffer::Mode::Device ? "device (VRAM only, cudaMalloc; capped by free VRAM)" : "managed (cudaMallocManaged; can oversubscribe)");
+    log("Buffer memory       : {}", BufferModeDescription(m_buffer_mode));
     if (prop.major * 10 + prop.minor != 86)
     {
         log("WARNING: kernels are built for sm_86 but this device is sm_{}{}", prop.major, prop.minor);
@@ -88,7 +108,7 @@ bool CudaEngine::Initialize()
     m_info.backend = "cuda";
     m_info.device = prop.name;
     m_info.memory_model = prop.integrated ? "unified" : "discrete";
-    m_info.buffer_mode = m_buffer_mode == CudaBuffer::Mode::Device ? "device" : "managed";
+    m_info.buffer_mode = BufferModeName(m_buffer_mode);
     m_info.driver = std::to_string(driver) + " / " + std::to_string(runtime);
     m_info.peak_gbs = peak_gbs;
     m_info.memory_gb = free_bytes / 1e9; // what the grid can use without oversubscribing
@@ -102,6 +122,12 @@ CudaEngine *CudaEngine::GetInstance()
         m_instance = new CudaEngine();
     }
     return m_instance;
+}
+
+void CudaEngine::SetBufferMode(CudaBuffer::Mode mode)
+{
+    m_buffer_mode      = mode;
+    m_info.buffer_mode = BufferModeName(mode);
 }
 
 std::unique_ptr<Buffer> CudaEngine::CreateBuffer(size_t bytes)
@@ -139,7 +165,7 @@ void CudaEngine::Dispatch3D(Kernel *kernel, size_t x, size_t y, size_t z)
     CUDA_CHECK(cudaLaunchKernel(static_cast<CudaKernel *>(kernel)->Get(), grid, block, m_args, 0, m_stream));
 }
 
-// Column kernels (wave_step_tiled): one TILE_X x TILE_Y block per x/y tile, each marching the whole z
+// Column kernels (wave_step_tiled25d): one TILE_X x TILE_Y block per x/y tile, each marching the whole z
 // column. The block shape must match the kernel's shared-memory tile, as in MetalEngine::DispatchColumns.
 void CudaEngine::DispatchColumns(Kernel *kernel, size_t x, size_t y)
 {
@@ -148,7 +174,7 @@ void CudaEngine::DispatchColumns(Kernel *kernel, size_t x, size_t y)
     CUDA_CHECK(cudaLaunchKernel(static_cast<CudaKernel *>(kernel)->Get(), grid, block, m_args, 0, m_stream));
 }
 
-// wave_step_tiled_chunked: as DispatchColumns, plus one block per TILE_Z_CHUNK planes in z
+// wave_step_tiled25d_zchunk: as DispatchColumns, plus one block per TILE_Z_CHUNK planes in z
 void CudaEngine::DispatchColumnChunks(Kernel *kernel, size_t x, size_t y, size_t z)
 {
     const dim3 block(TILE_X, TILE_Y, 1);
@@ -157,7 +183,7 @@ void CudaEngine::DispatchColumnChunks(Kernel *kernel, size_t x, size_t y, size_t
     CUDA_CHECK(cudaLaunchKernel(static_cast<CudaKernel *>(kernel)->Get(), grid, block, m_args, 0, m_stream));
 }
 
-// wave_step_3d: one thread per cell in 32 x BLOCK3D_Y x BLOCK3D_Z blocks (Dispatch3D uses 32 x 8 x 1)
+// wave_step_block3d: one thread per cell in 32 x BLOCK3D_Y x BLOCK3D_Z blocks (Dispatch3D uses 32 x 8 x 1)
 void CudaEngine::DispatchBlocks3D(Kernel *kernel, size_t x, size_t y, size_t z)
 {
     const dim3 block(32, BLOCK3D_Y, BLOCK3D_Z);
@@ -238,6 +264,15 @@ FitReport CudaEngine::CheckFit(size_t bytes_per_buffer, size_t total_bytes) cons
     if (m_buffer_mode == CudaBuffer::Mode::Device && !r.fits_fast)
     {
         r.reason = "device mode needs the whole working set in free VRAM";
+    }
+    else if (m_buffer_mode == CudaBuffer::Mode::Pinned)
+    {
+        // Pinned pages cannot be swapped out, so swap does not count: the fields must fit in free RAM
+        r.safe = r.host_needed + kHostHeadroom <= mem.available;
+        if (!r.safe)
+        {
+            r.reason = "pinned mode needs the whole working set in free RAM (pinned pages cannot be swapped)";
+        }
     }
     else if (r.host_needed + kHostHeadroom <= mem.available)
     {

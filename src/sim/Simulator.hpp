@@ -2,6 +2,7 @@
 #define Simulator_hpp
 #include "common/WaveCommon.h"
 #include "common/Engine.hpp"
+#include <functional>
 #include <memory>
 #include <stdio.h>
 
@@ -13,10 +14,10 @@ struct RunTiming {
 // The kernel a Simulator runs, fixed at construction. Exactly one kernel per simulator.
 enum class KernelVariant {
     Naive,     // wave_step: one thread per cell
-    Tiled,     // wave_step_tiled: x/y tile in threadgroup memory, marching z
+    Tiled25D,  // wave_step_tiled25d: 2.5D blocking, x/y tile in threadgroup memory, marching z (Micikevicius)
     Obstacles, // wave_step_obstacles: naive + rigid obstacles; allocates the mask, call LoadMask
-    Naive3D,   // wave_step_3d: naive with 3D thread blocks (BLOCK3D_Y x BLOCK3D_Z), Sai et al.
-    TiledChunked // wave_step_tiled_chunked: tiled with z split into TILE_Z_CHUNK chunks, Rawat et al.
+    Block3D,   // wave_step_block3d: naive with 3D thread blocks (BLOCK3D_Y x BLOCK3D_Z), Sai et al.
+    Tiled25DZChunk // wave_step_tiled25d_zchunk: tiled with z split into TILE_Z_CHUNK chunks, Rawat et al.
 };
 
 class Buffer;
@@ -47,6 +48,14 @@ public:
 
     double EncodeAndSubmit(u32 steps);
 
+    // Optional external stepper (e.g. CudaStreamer for grids larger than GPU memory). When set, each step
+    // calls it instead of the engine dispatch. Same convention as the kernels: it reads curr and writes the
+    // new field into prev; the simulator then swaps the two as usual. Returns GPU seconds for the step.
+    using Stepper = std::function<double(Buffer& curr, Buffer& prev)>;
+    void SetStepper(Stepper stepper) {
+        m_stepper = std::move(stepper);
+    }
+
     u64 InteriorCells() const {
         return (u64)m_params.nx * m_params.ny * m_params.nz;
     }
@@ -55,6 +64,11 @@ public:
 
     bool DumpSliceZ(u32 z, const char* path);
     bool DumpVolume(const char* path, u32 stride);
+
+    // Newest field, for comparisons outside the timed region (e.g. streamed vs in-core)
+    Buffer* CurrentField() {
+        return m_curr.get();
+    }
 
     WaveParams GetParams() const {
         return m_params;
@@ -83,6 +97,7 @@ private:
     std::unique_ptr<Buffer> m_curr;
     std::unique_ptr<Buffer> m_prev;
     std::unique_ptr<Buffer> m_mask; // KernelVariant::Obstacles only
+    Stepper                 m_stepper; // empty: steps run through the engine
 
     u64    m_steps_done{0};
     double m_theta{0}; // phase advance per step

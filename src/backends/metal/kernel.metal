@@ -26,7 +26,7 @@ kernel void wave_step_obstacles(const device float* u      [[buffer(BIND_U_CURR)
 }
 
 
-kernel void wave_step_tiled(const device float* u      [[buffer(BIND_U_CURR)]],
+kernel void wave_step_tiled25d(const device float* u      [[buffer(BIND_U_CURR)]],
                             device float*       u_prev [[buffer(BIND_U_PREV)]],
                             constant WaveParams& p     [[buffer(BIND_PARAMS)]],
                             uint2 tid                  [[thread_position_in_threadgroup]],
@@ -68,9 +68,9 @@ kernel void wave_step_tiled(const device float* u      [[buffer(BIND_U_CURR)]],
 }
 
 
-// naive3d: same code as wave_step (thread_position_in_grid doesn't depend on the threadgroup shape);
+// block3d: same code as wave_step (thread_position_in_grid doesn't depend on the threadgroup shape);
 // a separate function so both backends share kernel names. Launched with DispatchBlocks3D.
-kernel void wave_step_3d(const device float* u      [[buffer(BIND_U_CURR)]],
+kernel void wave_step_block3d(const device float* u      [[buffer(BIND_U_CURR)]],
                          device float*       u_prev [[buffer(BIND_U_PREV)]],
                          constant WaveParams& p     [[buffer(BIND_PARAMS)]],
                          uint3 g [[thread_position_in_grid]])
@@ -81,8 +81,8 @@ kernel void wave_step_3d(const device float* u      [[buffer(BIND_U_CURR)]],
 }
 
 
-// tiled_chunked: wave_step_tiled marching only planes [z0, z1] of its chunk (DispatchColumnChunks)
-kernel void wave_step_tiled_chunked(const device float* u      [[buffer(BIND_U_CURR)]],
+// tiled25d_zchunk: wave_step_tiled25d marching only planes [z0, z1] of its chunk (DispatchColumnChunks)
+kernel void wave_step_tiled25d_zchunk(const device float* u      [[buffer(BIND_U_CURR)]],
                                     device float*       u_prev [[buffer(BIND_U_PREV)]],
                                     constant WaveParams& p     [[buffer(BIND_PARAMS)]],
                                     uint3 tid                  [[thread_position_in_threadgroup]],

@@ -124,7 +124,7 @@ void MetalEngine::DispatchColumns(Kernel* kernel, size_t x, size_t y) {
                                                     MTL::Size(TILE_X, TILE_Y, 1));                                      // Threads per thread group
 }
 
-// wave_step_tiled_chunked: as DispatchColumns, plus one threadgroup per TILE_Z_CHUNK planes in z
+// wave_step_tiled25d_zchunk: as DispatchColumns, plus one threadgroup per TILE_Z_CHUNK planes in z
 void MetalEngine::DispatchColumnChunks(Kernel* kernel, size_t x, size_t y, size_t z) {
     MTL::ComputePipelineState* pso = static_cast<MetalKernel*>(kernel)->Get();
     m_compute_command_encoder->setComputePipelineState(pso);
@@ -133,7 +133,7 @@ void MetalEngine::DispatchColumnChunks(Kernel* kernel, size_t x, size_t y, size_
                                                     MTL::Size(TILE_X, TILE_Y, 1));
 }
 
-// wave_step_3d: one thread per cell in 32 x BLOCK3D_Y x BLOCK3D_Z threadgroups (Dispatch3D uses 32 x 32 x 1)
+// wave_step_block3d: one thread per cell in 32 x BLOCK3D_Y x BLOCK3D_Z threadgroups (Dispatch3D uses 32 x 32 x 1)
 void MetalEngine::DispatchBlocks3D(Kernel* kernel, size_t x, size_t y, size_t z) {
     MTL::ComputePipelineState* pso = static_cast<MetalKernel*>(kernel)->Get();
     m_compute_command_encoder->setComputePipelineState(pso);
