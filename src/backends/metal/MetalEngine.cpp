@@ -176,10 +176,16 @@ FitReport MetalEngine::CheckFit(size_t bytes_per_buffer, size_t total_bytes) con
 
     if (bytes_per_buffer > m_device->maxBufferLength()) {
         r.reason = "a buffer exceeds maxBufferLength (newBuffer would fail)";
-    } else if (!r.fits_fast) {
-        r.reason = "exceeds the GPU's recommended working set (macOS would page GPU memory)";
+    } else if (!r.fits_fast && total_bytes + kHostHeadroom > NS::ProcessInfo::processInfo()->physicalMemory()) {
+        // Past the working set macOS pages GPU memory: that is the out-of-core regime the ooc sweep measures.
+        // Past physical RAM it would also swap to SSD, which measures the disk, not the memory system.
+        r.reason = "exceeds physical RAM (macOS would swap to SSD)";
     } else {
         r.safe = true;
+        if (!r.fits_fast) {
+            log("note: {:.2f} GB exceeds the GPU's recommended working set ({:.2f} GB): out-of-core, macOS pages GPU memory",
+                total_bytes / 1e9, m_device->recommendedMaxWorkingSetSize() / 1e9);
+        }
         if (r.host_needed + kHostHeadroom > r.host_available) {
             // Not a reason to skip: macOS reclaims cached files and compresses memory on demand.
             // Close other apps for clean timings, and watch for swapping (below).
