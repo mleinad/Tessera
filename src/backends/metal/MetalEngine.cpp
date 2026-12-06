@@ -66,6 +66,7 @@ bool MetalEngine::Initialize() {
     log("GPU working set     : {:.2f} GB (recommended max before paging)", working_set / GB);
     log("Max buffer length   : {:.2f} GB (per field)", m_device->maxBufferLength() / GB);
     log("Largest in-set grid : {}^3 interior cells (2 x float32 fields)", n_fit);
+    log("Kernel tunables     : TILE {}x{}, TILE_Z_CHUNK {}, BLOCK3D 32x{}x{}", TILE_X, TILE_Y, TILE_Z_CHUNK, BLOCK3D_Y, BLOCK3D_Z);
 
     return true;
 }

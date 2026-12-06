@@ -31,20 +31,32 @@ typedef uint64_t u64;
 #define BIND_MASK   3
 
 // https://developer.download.nvidia.com/CUDA/CUDA_Zone/papers/gpu_3dfd_rev.pdf
+// Kernel tunables. Each is a default that tools/premake5.lua can override for every compiler at once
+// (premake5 gmake --tile-x=N ...; tools/tune.sh sweeps them). The startup banner prints the values compiled in.
+#ifndef TILE_X
 #define TILE_X 32
+#endif
+#ifndef TILE_Y
 #define TILE_Y 16
+#endif
 
 // tiled25d_zchunk (concurrent streaming, Rawat et al. GPGPU'16): the same tiled25d kernel, but z is split
 // into chunks of this many planes, one block per (x/y tile, chunk). More blocks for small grids; each
 // chunk re-reads 2 boundary planes, i.e. 2/TILE_Z_CHUNK extra reads of u.
+#ifndef TILE_Z_CHUNK
 #define TILE_Z_CHUNK 128
+#endif
 
 // block3d (Sai et al. 2020): the naive kernel with 3D thread blocks of 32 x BLOCK3D_Y x BLOCK3D_Z, so
 // a block spans several z planes and its z-neighbours come from L1 instead of L2/DRAM.
 // 32x2x8 was fastest in a sweep on the RTX 3070 Ti (n=512: 4.79 ms vs 5.16 for 32x4x4, 7.31 for naive);
 // deeper z helps most, 1024-thread blocks lose occupancy. Not yet tuned on Metal.
+#ifndef BLOCK3D_Y
 #define BLOCK3D_Y 2
+#endif
+#ifndef BLOCK3D_Z
 #define BLOCK3D_Z 8
+#endif
 
 struct WaveParams {
     // interior size (grid is (n+2)^3 with a zero ghost layer)

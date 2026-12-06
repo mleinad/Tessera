@@ -100,6 +100,7 @@ bool CudaEngine::Initialize()
     log("Oversubscription    : {}", prop.concurrentManagedAccess ? "supported (managed memory can exceed VRAM)" : "NOT supported (grids larger than VRAM will fail)");
     log("Largest in-VRAM grid: {}^3 interior cells (2 x float32 fields)", n_fit);
     log("Buffer memory       : {}", BufferModeDescription(m_buffer_mode));
+    log("Kernel tunables     : TILE {}x{}, TILE_Z_CHUNK {}, BLOCK3D 32x{}x{}", TILE_X, TILE_Y, TILE_Z_CHUNK, BLOCK3D_Y, BLOCK3D_Z);
     if (prop.major * 10 + prop.minor != 86)
     {
         log("WARNING: kernels are built for sm_86 but this device is sm_{}{}", prop.major, prop.minor);

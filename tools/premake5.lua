@@ -1,6 +1,25 @@
 -- Repo root = parent of tools/. Plain relative paths would resolve from tools/.
 local ROOT = path.getabsolute("..", _SCRIPT_DIR)
 
+-- Kernel tunables (tools/tune.sh): e.g. `premake5 gmake --block3d-y=4 --block3d-z=4`. Unset options keep the
+-- defaults in src/common/WaveCommon.h. The same -D list must reach all three compilers, or the host dispatch and
+-- the kernels disagree on the tile: host C++ (defines below), nvcc and the Metal shader compiler (their commands).
+local TUNABLES = {
+    { "tile-x",       "TILE_X",       "tiled25d / tiled25d_zchunk block width (multiple of 32)" },
+    { "tile-y",       "TILE_Y",       "tiled25d / tiled25d_zchunk block height" },
+    { "tile-z-chunk", "TILE_Z_CHUNK", "tiled25d_zchunk planes per block" },
+    { "block3d-y",    "BLOCK3D_Y",    "block3d block height (block is 32 x Y x Z)" },
+    { "block3d-z",    "BLOCK3D_Z",    "block3d block depth" },
+}
+local TUNE_DEFINES, TUNE_FLAGS = {}, ""
+for _, t in ipairs(TUNABLES) do
+    newoption { trigger = t[1], value = "N", description = t[2] .. ": " .. t[3] }
+    if _OPTIONS[t[1]] then
+        table.insert(TUNE_DEFINES, t[2] .. "=" .. _OPTIONS[t[1]])
+        TUNE_FLAGS = TUNE_FLAGS .. " -D" .. t[2] .. "=" .. _OPTIONS[t[1]]
+    end
+end
+
 workspace "Tessera"
     configurations { "Debug", "Release" }
     location (ROOT .. "/build")
@@ -32,6 +51,7 @@ project "Tessera"
         ROOT .. "/src/sim/**.cpp",
     }
     includedirs { ROOT .. "/src", ROOT .. "/src/common" }
+    defines(TUNE_DEFINES)
 
     filter "configurations:Debug"
         defines { "TESSERA_DEBUG" }
@@ -71,7 +91,7 @@ project "Tessera"
         -- where newDefaultLibrary() looks for it. Fast math off to match CUDA.
          postbuildcommands {
             '{MKDIR} "%{cfg.objdir}"',
-            'xcrun -sdk macosx metal -c -fno-fast-math'
+            'xcrun -sdk macosx metal -c -fno-fast-math' .. TUNE_FLAGS
                 .. ' -gline-tables-only -frecord-sources' 
                 .. ' -I "' .. ROOT .. '/src/common"'
                 .. ' "' .. ROOT .. '/src/backends/metal/kernel.metal"'
@@ -90,6 +110,7 @@ project "Tessera"
               .. ' -ccbin g++-13'                  -- nvcc 12.4 supports host compilers up to g++ 13
               .. ' -I"' .. ROOT .. '/src" -I"' .. ROOT .. '/src/common"'
               .. ' -DTESSERA_BACKEND_CUDA'
+              .. TUNE_FLAGS
     local CU_OUT = '"%{cfg.objdir}/%{file.basename}.cu.o"'
 
     filter "system:linux"
