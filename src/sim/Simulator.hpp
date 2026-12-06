@@ -48,12 +48,14 @@ public:
 
     double EncodeAndSubmit(u32 steps);
 
-    // Optional external stepper (e.g. CudaStreamer for grids larger than GPU memory). When set, each step
-    // calls it instead of the engine dispatch. Same convention as the kernels: it reads curr and writes the
-    // new field into prev; the simulator then swaps the two as usual. Returns GPU seconds for the step.
-    using Stepper = std::function<double(Buffer& curr, Buffer& prev)>;
-    void SetStepper(Stepper stepper) {
-        m_stepper = std::move(stepper);
+    // Optional external stepper (e.g. CudaStreamer for grids larger than GPU memory). When set, steps run
+    // through it instead of the engine dispatch, up to max_steps per call (temporal blocking). A call that
+    // advances s steps leaves the newest field in prev and the one before it in curr (for s = 1 that is the
+    // kernel convention); the simulator then swaps the two once. Returns GPU seconds for the call.
+    using Stepper = std::function<double(Buffer& curr, Buffer& prev, u32 steps)>;
+    void SetStepper(Stepper stepper, u32 max_steps = 1) {
+        m_stepper           = std::move(stepper);
+        m_stepper_max_steps = max_steps;
     }
 
     u64 InteriorCells() const {
@@ -98,6 +100,7 @@ private:
     std::unique_ptr<Buffer> m_prev;
     std::unique_ptr<Buffer> m_mask; // KernelVariant::Obstacles only
     Stepper                 m_stepper; // empty: steps run through the engine
+    u32                     m_stepper_max_steps{1};
 
     u64    m_steps_done{0};
     double m_theta{0}; // phase advance per step

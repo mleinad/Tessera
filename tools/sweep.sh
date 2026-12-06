@@ -15,9 +15,10 @@
 set -u
 KERNELS=${KERNELS:-}
 REPS=3      # ooc mode: timed reps per point (rep-to-rep spread was <1% out of core; the default 10 takes hours)
-SLAB=64     # ooc mode, Linux: streamer slab in z-planes
+SLAB=64     # ooc mode, Linux: streamer slab in z-planes (at least 4k: temporal blocking prefers big slabs)
 SLOTS="1 2 3" # ooc mode, Linux: streamer CUDA streams, one run per entry (1 = serialized level 1)
 REPS_1SLOT=1  # ooc mode, Linux: reps for slots=1 (slow, fully serialized, steady: rep spread <1%)
+K="1 8 32"    # ooc mode, Linux: temporal blocking factors (steps per transfer); k > 1 runs only with 2+ slots
 MANAGED=0   # ooc mode, Linux: 1 = also run oversubscribed managed memory per size (~2 s/step past VRAM)
 
 # Keep the machine awake: re-run this script under an idle/sleep inhibitor (GNOME, else logind).
@@ -107,7 +108,7 @@ fi
     git -C ../.. status --porcelain | head -20 # uncommitted changes, if any
     grep -E "define TILE_(X|Y)" ../../src/common/WaveCommon.h
     [ "$OS" = linux ] && journalctl -k -b 2>/dev/null | grep -m1 "Default domain" # iommu=pt: Passthrough
-    echo "mode: $MODE"; [ "$MODE" = ooc ] && echo "reps: $REPS (slots=1: $REPS_1SLOT)  slab: $SLAB  slots: $SLOTS  managed: $MANAGED"
+    echo "mode: $MODE"; [ "$MODE" = ooc ] && echo "reps: $REPS (slots=1: $REPS_1SLOT)  slab: $SLAB (>= 4k)  slots: $SLOTS  k: $K  managed: $MANAGED"
 } > "$DIR/env.txt" 2>&1
 
 # ---- The plan comes from the program itself (same sizes and order on both machines) ----
@@ -142,9 +143,13 @@ while read -r n kernel; do
     if [ "$MODE" = final ]; then
         measure "$kernel" run "$n" "$kernel" "$CSV" "final-$TAG"
     elif [ "$OS" = linux ]; then
-        for s in $SLOTS; do
-            r=$REPS; [ "$s" = 1 ] && r=$REPS_1SLOT
-            measure "pinned stream b$SLAB s$s" stream "$n" "$SLAB" "$CSV" "ooc-pinned-b$SLAB-s$s-$TAG" --slots=$s --reps=$r
+        for k in $K; do
+            b=$(( SLAB > 4 * k ? SLAB : 4 * k ))
+            for s in $SLOTS; do
+                [ "$k" -gt 1 ] && [ "$s" = 1 ] && continue # lagged write-back needs 2+ slots
+                r=$REPS; [ "$s" = 1 ] && r=$REPS_1SLOT
+                measure "pinned stream b$b s$s k$k" stream "$n" "$b" "$CSV" "ooc-pinned-b$b-s$s-k$k-$TAG" --slots=$s --k=$k --reps=$r
+            done
         done
         if [ "$MANAGED" = 1 ]; then
             measure "$kernel managed" run "$n" "$kernel" "$CSV" "ooc-managed-$TAG" --memory=managed --reps=$REPS

@@ -159,9 +159,11 @@ double Simulator::MaxErrorVsExact() {
 double Simulator::EncodeAndSubmit(u32 steps) {
     if (m_stepper) {
         double gpu_s = 0.0;
-        for (u32 s = 0; s < steps; ++s) {
-            gpu_s += m_stepper(*m_curr, *m_prev);
+        for (u32 done = 0; done < steps;) {
+            const u32 s = std::min(m_stepper_max_steps, steps - done); // the last call takes the remainder
+            gpu_s += m_stepper(*m_curr, *m_prev, s);
             std::swap(m_curr, m_prev);
+            done += s;
         }
         m_steps_done += steps;
         return gpu_s;

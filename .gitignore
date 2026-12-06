@@ -124,3 +124,8 @@ compile_commands.json
 .vscode/tasks.json
 .gitignore
 claude.md
+
+# large generated data
+frames/
+*.nrrd
+tools/Archive/

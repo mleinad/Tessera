@@ -83,9 +83,10 @@ static int RunConfig(u32 n, KernelVariant v, const std::string& csv, const std::
 
 #if defined(TESSERA_BACKEND_CUDA)
 // Out-of-core streaming: both fields in pinned host RAM, z-slabs of `slab` planes streamed through the GPU
-// over `slots` CUDA streams (CudaStreamer; 1 slot = level 1, serialized). Same Benchmark rows as RunConfig:
-// buffer_mode "pinned", kernel block3d, batch 1 (every step synchronises); the label records slab and slots.
-static int RunStreamConfig(u32 n, u32 slab, u32 slots, const std::string& csv, const std::string& label, u32 reps) {
+// over `slots` CUDA streams, k steps per transfer (CudaStreamer; 1 slot = level 1, k = 1 = no temporal blocking).
+// Same Benchmark rows as RunConfig: buffer_mode "pinned", kernel block3d, batch k (one streamer call
+// synchronises); the label records slab, slots and k.
+static int RunStreamConfig(u32 n, u32 slab, u32 slots, u32 k, const std::string& csv, const std::string& label, u32 reps) {
     std::filesystem::create_directories("results");
 
     CudaEngine* engine = CudaEngine::GetInstance();
@@ -99,29 +100,31 @@ static int RunStreamConfig(u32 n, u32 slab, u32 slots, const std::string& csv, c
     }
     size_t free_vram = 0, total_vram = 0;
     CUDA_CHECK(cudaMemGetInfo(&free_vram, &total_vram));
-    if (CudaStreamer::DeviceBytes(n, slab, slots) > free_vram) {
-        log("skip n={} stream: {} slots of slab {} need {:.2f} GB of VRAM, {:.2f} GB free", n, slots, slab,
-            CudaStreamer::DeviceBytes(n, slab, slots) / 1e9, free_vram / 1e9);
+    if (CudaStreamer::DeviceBytes(n, slab, slots, k) > free_vram) {
+        log("skip n={} stream: {} slots of slab {} with k={} need {:.2f} GB of VRAM, {:.2f} GB free", n, slots, slab, k,
+            CudaStreamer::DeviceBytes(n, slab, slots, k) / 1e9, free_vram / 1e9);
         return 2;
     }
 
-    // ~1 s per rep from a PCIe model: 12 B per cell per step at ~13 GB/s, nothing overlapped
-    const double est   = 12.0 * n * n * (double)n / 13e9;
-    const u32    steps = std::clamp<u32>((u32)(1.0 / est), 20, 1000);
+    // ~1 s per rep: PCIe model (12 B per cell per step at ~13 GB/s, divided by k) but never below the kernel
+    // (~300 GB/s); a whole number of streamer calls, so every timed call does k steps
+    const double cells = (double)n * n * n;
+    const double est   = std::max(12.0 * cells / 13e9 / k, 12.0 * cells / 300e9);
+    const u32    steps = (std::clamp<u32>((u32)(1.0 / est), 20, 1000) + k - 1) / k * k;
 
     Benchmark bench(csv, label);
     Simulator sim(n, 0.5f, v);
     sim.InitStandingWave();
 
-    CudaStreamer streamer(sim.GetParams(), slab, slots);
-    sim.SetStepper([&streamer](Buffer& curr, Buffer& prev) { return streamer.Step(curr.As<float>(), prev.As<float>()); });
-    sim.Run(2, 1); // warm-up
-    log("footprint n={} stream slab={} slots={}: {:.2f} GB host (fields {:.2f} GB), {:.2f} GB device",
-        n, slab, slots, Benchmark::FootprintGB(), Simulator::TotalBytes(n, v) / 1e9, CudaStreamer::DeviceBytes(n, slab, slots) / 1e9);
+    CudaStreamer streamer(sim.GetParams(), slab, slots, k);
+    sim.SetStepper([&streamer](Buffer& curr, Buffer& prev, u32 s) { return streamer.Step(curr.As<float>(), prev.As<float>(), s); }, k);
+    sim.Run(2 * k, k); // warm-up: two full calls
+    log("footprint n={} stream slab={} slots={} k={}: {:.2f} GB host (fields {:.2f} GB), {:.2f} GB device",
+        n, slab, slots, k, Benchmark::FootprintGB(), Simulator::TotalBytes(n, v) / 1e9, CudaStreamer::DeviceBytes(n, slab, slots, k) / 1e9);
 
     const u64 faults0 = Benchmark::MajorFaults();
     for (u32 r = 0; r < reps; ++r) {
-        bench.Measure(sim, steps, 1, r, r == reps - 1); // validate the last rep
+        bench.Measure(sim, steps, k, r, r == reps - 1); // validate the last rep
     }
     if (const u64 d = Benchmark::MajorFaults() - faults0) {
         log("WARNING n={} stream: {} major faults during timing (paging), discard", n, d);
@@ -132,7 +135,7 @@ static int RunStreamConfig(u32 n, u32 slab, u32 slots, const std::string& csv, c
 // Validation gate for the streamer: after the same number of steps, the streamed field must equal the
 // in-core block3d field bit for bit (same kernel, same arithmetic per cell, only the slabbing differs).
 // Both runs must fit in VRAM and RAM at the same time: use small n. Returns 0 = identical, 1 = differs.
-static int RunStreamCheck(u32 n, u32 slab, u32 slots, u32 steps) {
+static int RunStreamCheck(u32 n, u32 slab, u32 slots, u32 k, u32 steps) {
     CudaEngine*         engine = CudaEngine::GetInstance();
     const KernelVariant v      = KernelVariant::Block3D;
 
@@ -144,9 +147,9 @@ static int RunStreamCheck(u32 n, u32 slab, u32 slots, u32 steps) {
     engine->SetBufferMode(CudaBuffer::Mode::Pinned);
     Simulator streamed(n, 0.5f, v);
     streamed.InitStandingWave();
-    CudaStreamer streamer(streamed.GetParams(), slab, slots);
-    streamed.SetStepper([&streamer](Buffer& curr, Buffer& prev) { return streamer.Step(curr.As<float>(), prev.As<float>()); });
-    streamed.Run(steps, steps);
+    CudaStreamer streamer(streamed.GetParams(), slab, slots, k);
+    streamed.SetStepper([&streamer](Buffer& curr, Buffer& prev, u32 s) { return streamer.Step(curr.As<float>(), prev.As<float>(), s); }, k);
+    streamed.Run(steps, steps); // the last streamer call takes the remainder when k doesn't divide steps
 
     const float* a     = incore.CurrentField()->As<float>();
     const float* b     = streamed.CurrentField()->As<float>();
@@ -159,8 +162,8 @@ static int RunStreamCheck(u32 n, u32 slab, u32 slots, u32 steps) {
             worst = std::max(worst, std::abs((double)a[i] - (double)b[i]));
         }
     }
-    log("streamcheck n={} slab={} slots={} steps={}: {} ({} of {} cells differ, max |diff| {:.2e}) | error vs exact: in-core {:.2e}, streamed {:.2e}",
-        n, slab, slots, steps, diff == 0 ? "BIT-IDENTICAL" : "MISMATCH", diff, cells, worst,
+    log("streamcheck n={} slab={} slots={} k={} steps={}: {} ({} of {} cells differ, max |diff| {:.2e}) | error vs exact: in-core {:.2e}, streamed {:.2e}",
+        n, slab, slots, k, steps, diff == 0 ? "BIT-IDENTICAL" : "MISMATCH", diff, cells, worst,
         incore.MaxErrorVsExact(), streamed.MaxErrorVsExact());
     return diff == 0 ? 0 : 1;
 }
@@ -237,6 +240,7 @@ int main(int argc, const char* argv[]) {
     const std::string memory    = TakeFlag(argc, argv, "--memory=");
     const std::string slots_arg = TakeFlag(argc, argv, "--slots=");
     const std::string reps_arg  = TakeFlag(argc, argv, "--reps=");
+    const std::string k_arg     = TakeFlag(argc, argv, "--k=");
     if (!SelectMemory(argc > 1 ? argv[1] : "", memory)) {
         return 1;
     }
@@ -249,6 +253,21 @@ int main(int argc, const char* argv[]) {
     }
     if (!slots_arg.empty() && std::strcmp(argc > 1 ? argv[1] : "", "stream") != 0 && std::strcmp(argc > 1 ? argv[1] : "", "streamcheck") != 0) {
         log("--slots only applies to stream and streamcheck");
+        return 1;
+    }
+    // Temporal blocking: time steps per streamer transfer (default 1 = none). k > 1 needs 2+ slots (lagged
+    // write-back) and slab >= k (a halo reaches only the neighbouring slabs).
+    const u32 k = k_arg.empty() ? 1 : (u32)std::strtoul(k_arg.c_str(), nullptr, 10);
+    if (k == 0 || (!k_arg.empty() && std::strcmp(argc > 1 ? argv[1] : "", "stream") != 0 && std::strcmp(argc > 1 ? argv[1] : "", "streamcheck") != 0)) {
+        log("--k must be a positive number and only applies to stream and streamcheck");
+        return 1;
+    }
+    if (k > 1 && slots < 2) {
+        log("--k > 1 needs --slots=2 or more (the write-back of a slab waits for the next slab's upload)");
+        return 1;
+    }
+    if (k > 1 && argc > 3 && std::strtoul(argv[3], nullptr, 10) < k) {
+        log("--k={} needs a slab of at least {} planes", k, k);
         return 1;
     }
     // Timed repetitions per configuration (default 10). Fewer keeps slow out-of-core points affordable.
@@ -304,8 +323,8 @@ int main(int argc, const char* argv[]) {
             log("bad grid or slab size: {} {}", argv[2], argv[3]);
             status = 1;
         } else {
-            status = RunStreamConfig(n, slab, slots, argc > 4 ? argv[4] : "results/stream_cuda.csv",
-                                     argc > 5 ? std::string(argv[5]) : std::format("stream-b{}-s{}", slab, slots), reps);
+            status = RunStreamConfig(n, slab, slots, k, argc > 4 ? argv[4] : "results/stream_cuda.csv",
+                                     argc > 5 ? std::string(argv[5]) : std::format("stream-b{}-s{}-k{}", slab, slots, k), reps);
         }
     } else if (mode == "streamcheck" && argc >= 5) {
         const u32 n     = (u32)std::strtoul(argv[2], nullptr, 10);
@@ -315,7 +334,7 @@ int main(int argc, const char* argv[]) {
             log("bad grid size, slab size or step count");
             status = 1;
         } else {
-            status = RunStreamCheck(n, slab, slots, steps);
+            status = RunStreamCheck(n, slab, slots, k, steps);
         }
 #endif
     } else {
@@ -323,6 +342,7 @@ int main(int argc, const char* argv[]) {
         log("       Tessera stream <n> <slab> [csv] [label] | streamcheck <n> <slab> <steps>   (CUDA only)");
         log("option: --memory=device|managed   buffer memory for run/bandwidth (CUDA only, default device)");
         log("option: --reps=N                  timed repetitions for run/stream (default 10)");
+        log("option: --k=N                     temporal blocking: steps per transfer for stream/streamcheck (default 1)");
         log("option: --slots=N                 CUDA streams for stream/streamcheck (default 3; 1 = serialized level 1)");
         log("kernels: naive, tiled25d, block3d, tiled25d_zchunk");
         status = 1;
