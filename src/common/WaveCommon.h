@@ -46,9 +46,9 @@ typedef uint64_t u64;
 #if defined(__METAL_VERSION__) || defined(TESSERA_BACKEND_METAL)
 // Apple M4 Pro. The block shape barely matters (block3d 210-224 GB/s for every shape): the caches already supply
 // the z-neighbours, so z = 1 is best; 32x4x1, 32x8x1 and 32x8x2 tie within 0.2% at every size (224 GB/s at
-// n=976, 87% of the 256.6 GB/s ceiling). Threadgroup tiling costs up to 2x; z-chunks recover it, best at the
-// 32x4 tile (222.9 GB/s) and with small chunks (32x16 tile: c32 204, c64 200, c128 192, c256 168 GB/s; not yet
-// re-measured at 32x4).
+// n=976, 87% of the 256.6 GB/s ceiling). Badly chosen threadgroup tiles cost up to 2x; z-chunks recover it, best
+// at the 32x4 tile with small chunks (metal_chunk2, n=976: c32 223.9, c64 225.7, c128 221.1, c256 190.7 GB/s;
+// c32 and c64 tie within 1.2% at every size, c64 leads at the large ones). Tuned, zchunk ties block3d.
 #ifndef TILE_X
 #define TILE_X 32
 #endif
@@ -56,7 +56,7 @@ typedef uint64_t u64;
 #define TILE_Y 4
 #endif
 #ifndef TILE_Z_CHUNK
-#define TILE_Z_CHUNK 32
+#define TILE_Z_CHUNK 64
 #endif
 #ifndef BLOCK3D_Y
 #define BLOCK3D_Y 4
