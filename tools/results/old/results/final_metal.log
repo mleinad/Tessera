@@ -1,0 +1,206 @@
+[2026-11-28 19:03:26.052110] metallib function: update_stream
+[2026-11-28 19:03:26.052274] metallib function: wave_step_tiled
+[2026-11-28 19:03:26.052278] metallib function: copy_stream
+[2026-11-28 19:03:26.052285] metallib function: wave_step_obstacles
+[2026-11-28 19:03:26.052291] metallib function: wave_step
+[2026-11-28 19:03:26.052298] ==== Tessera | Metal backend ====
+[2026-11-28 19:03:26.052309] Device              : Apple M4 Pro
+[2026-11-28 19:03:26.052311] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-11-28 19:03:26.052313] Physical RAM        : 24.00 GB
+[2026-11-28 19:03:26.052320] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-11-28 19:03:26.052323] Max buffer length   : 13.32 GB (per field)
+[2026-11-28 19:03:26.052327] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-11-28 19:03:26.449972] copy_stream   0.25 GB/buffer: median  236.2 GB/s [min  228.9, max  237.4] ok
+[2026-11-28 19:03:27.984135] copy_stream   1.00 GB/buffer: median  236.6 GB/s [min  234.3, max  236.7] ok
+[2026-11-28 19:03:31.050029] copy_stream   2.00 GB/buffer: median  236.6 GB/s [min  236.0, max  236.7] ok
+[2026-11-28 19:03:37.202261] copy_stream   4.00 GB/buffer: median  236.8 GB/s [min  235.7, max  236.9] ok
+[2026-11-28 19:03:37.754346] update_stream 0.25 GB/buffer: median  256.7 GB/s [min  255.3, max  257.4] ok
+[2026-11-28 19:03:39.838737] update_stream 1.00 GB/buffer: median  256.8 GB/s [min  250.7, max  257.0] ok
+[2026-11-28 19:03:44.006083] update_stream 2.00 GB/buffer: median  256.4 GB/s [min  254.8, max  256.8] ok
+[2026-11-28 19:03:52.359185] update_stream 4.00 GB/buffer: median  257.1 GB/s [min  256.7, max  257.3] ok
+[2026-11-28 19:03:54.537260] [metal/shared - tiled] n=820 (4.44 GB) rep 0: 38.839 ms/step, 170.4 GB/s (62% of peak), wall 38.887 ms/step
+[2026-11-28 19:03:55.890347] [metal/shared - tiled] n=820 (4.44 GB) rep 1: 39.747 ms/step, 166.5 GB/s (61% of peak), wall 39.794 ms/step
+[2026-11-28 19:03:57.262993] [metal/shared - tiled] n=820 (4.44 GB) rep 2: 40.323 ms/step, 164.1 GB/s (60% of peak), wall 40.371 ms/step
+[2026-11-28 19:03:58.640737] [metal/shared - tiled] n=820 (4.44 GB) rep 3: 40.474 ms/step, 163.5 GB/s (60% of peak), wall 40.520 ms/step
+[2026-11-28 19:04:00.024467] [metal/shared - tiled] n=820 (4.44 GB) rep 4: 40.650 ms/step, 162.8 GB/s (60% of peak), wall 40.696 ms/step
+[2026-11-28 19:04:01.409134] [metal/shared - tiled] n=820 (4.44 GB) rep 5: 40.675 ms/step, 162.7 GB/s (60% of peak), wall 40.724 ms/step
+[2026-11-28 19:04:02.799492] [metal/shared - tiled] n=820 (4.44 GB) rep 6: 40.846 ms/step, 162.0 GB/s (59% of peak), wall 40.891 ms/step
+[2026-11-28 19:04:04.188786] [metal/shared - tiled] n=820 (4.44 GB) rep 7: 40.811 ms/step, 162.1 GB/s (59% of peak), wall 40.860 ms/step
+[2026-11-28 19:04:05.576914] [metal/shared - tiled] n=820 (4.44 GB) rep 8: 40.780 ms/step, 162.2 GB/s (59% of peak), wall 40.826 ms/step
+[2026-11-28 19:04:07.247474] [metal/shared - tiled] n=820 (4.44 GB) rep 9: 40.897 ms/step, 161.8 GB/s (59% of peak), wall 40.943 ms/step, error 4.34e-06
+[2026-11-28 19:04:07.247526] note: only 14.1 GB looks free right now. MacOS will reclaim caches, but close other apps
+[2026-11-28 19:04:14.015782] [metal/shared - tiled] n=1156 (12.42 GB) rep 0: 116.238 ms/step, 159.5 GB/s (58% of peak), wall 116.287 ms/step
+[2026-11-28 19:04:16.389556] [metal/shared - tiled] n=1156 (12.42 GB) rep 1: 118.620 ms/step, 156.3 GB/s (57% of peak), wall 118.669 ms/step
+[2026-11-28 19:04:18.780429] [metal/shared - tiled] n=1156 (12.42 GB) rep 2: 119.496 ms/step, 155.1 GB/s (57% of peak), wall 119.541 ms/step
+[2026-11-28 19:04:21.186562] [metal/shared - tiled] n=1156 (12.42 GB) rep 3: 120.259 ms/step, 154.1 GB/s (56% of peak), wall 120.305 ms/step
+[2026-11-28 19:04:23.607925] [metal/shared - tiled] n=1156 (12.42 GB) rep 4: 121.017 ms/step, 153.2 GB/s (56% of peak), wall 121.066 ms/step
+[2026-11-28 19:04:26.034099] [metal/shared - tiled] n=1156 (12.42 GB) rep 5: 121.252 ms/step, 152.9 GB/s (56% of peak), wall 121.297 ms/step
+[2026-11-28 19:04:28.467309] [metal/shared - tiled] n=1156 (12.42 GB) rep 6: 121.609 ms/step, 152.4 GB/s (56% of peak), wall 121.658 ms/step
+[2026-11-28 19:04:30.906578] [metal/shared - tiled] n=1156 (12.42 GB) rep 7: 121.910 ms/step, 152.1 GB/s (56% of peak), wall 121.961 ms/step
+[2026-11-28 19:04:33.345645] [metal/shared - tiled] n=1156 (12.42 GB) rep 8: 121.908 ms/step, 152.1 GB/s (56% of peak), wall 121.951 ms/step
+[2026-11-28 19:04:36.638782] [metal/shared - tiled] n=1156 (12.42 GB) rep 9: 121.656 ms/step, 152.4 GB/s (56% of peak), wall 121.704 ms/step, error 4.35e-06
+[2026-11-28 19:04:36.638849] note: only 3.8 GB looks free right now. MacOS will reclaim caches, but close other apps
+[2026-11-28 19:04:43.289970] [metal/shared - tiled] n=998 (8.00 GB) rep 0: 74.715 ms/step, 159.6 GB/s (58% of peak), wall 74.775 ms/step
+[2026-11-28 19:04:44.801480] [metal/shared - tiled] n=998 (8.00 GB) rep 1: 75.387 ms/step, 158.2 GB/s (58% of peak), wall 75.471 ms/step
+[2026-11-28 19:04:46.320031] [metal/shared - tiled] n=998 (8.00 GB) rep 2: 75.870 ms/step, 157.2 GB/s (58% of peak), wall 75.925 ms/step
+[2026-11-28 19:04:47.847462] [metal/shared - tiled] n=998 (8.00 GB) rep 3: 76.312 ms/step, 156.3 GB/s (57% of peak), wall 76.370 ms/step
+[2026-11-28 19:04:49.378335] [metal/shared - tiled] n=998 (8.00 GB) rep 4: 76.485 ms/step, 156.0 GB/s (57% of peak), wall 76.541 ms/step
+[2026-11-28 19:04:50.917723] [metal/shared - tiled] n=998 (8.00 GB) rep 5: 76.914 ms/step, 155.1 GB/s (57% of peak), wall 76.967 ms/step
+[2026-11-28 19:04:52.498656] [metal/shared - tiled] n=998 (8.00 GB) rep 6: 78.994 ms/step, 151.0 GB/s (55% of peak), wall 79.045 ms/step
+[2026-11-28 19:07:47.483229] metallib function: update_stream
+[2026-11-28 19:07:47.483388] metallib function: wave_step_tiled
+[2026-11-28 19:07:47.483392] metallib function: copy_stream
+[2026-11-28 19:07:47.483398] metallib function: wave_step_obstacles
+[2026-11-28 19:07:47.483404] metallib function: wave_step
+[2026-11-28 19:07:47.483411] ==== Tessera | Metal backend ====
+[2026-11-28 19:07:47.483422] Device              : Apple M4 Pro
+[2026-11-28 19:07:47.483425] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-11-28 19:07:47.483428] Physical RAM        : 24.00 GB
+[2026-11-28 19:07:47.483435] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-11-28 19:07:47.483439] Max buffer length   : 13.32 GB (per field)
+[2026-11-28 19:07:47.483442] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-11-28 19:07:47.876616] copy_stream   0.25 GB/buffer: median  238.1 GB/s [min  237.3, max  238.9] ok
+[2026-11-28 19:07:49.397334] copy_stream   1.00 GB/buffer: median  238.2 GB/s [min  237.1, max  238.3] ok
+[2026-11-28 19:07:52.437627] copy_stream   2.00 GB/buffer: median  238.0 GB/s [min  237.6, max  238.1] ok
+[2026-11-28 19:07:58.542333] copy_stream   4.00 GB/buffer: median  238.0 GB/s [min  237.5, max  238.3] ok
+[2026-11-28 19:07:59.091540] update_stream 0.25 GB/buffer: median  256.6 GB/s [min  255.9, max  257.2] ok
+[2026-11-28 19:08:01.171229] update_stream 1.00 GB/buffer: median  256.9 GB/s [min  254.4, max  257.2] ok
+[2026-11-28 19:08:05.359859] update_stream 2.00 GB/buffer: median  256.3 GB/s [min  253.6, max  256.9] ok
+[2026-11-28 19:08:13.713203] update_stream 4.00 GB/buffer: median  256.8 GB/s [min  256.0, max  257.0] ok
+[2026-11-28 19:08:15.922308] [metal/shared - tiled] n=820 (4.44 GB) rep 0: 38.990 ms/step, 169.7 GB/s (62% of peak), wall 39.035 ms/step
+[2026-11-28 19:08:17.270016] [metal/shared - tiled] n=820 (4.44 GB) rep 1: 39.590 ms/step, 167.1 GB/s (61% of peak), wall 39.637 ms/step
+[2026-11-28 19:08:18.627804] [metal/shared - tiled] n=820 (4.44 GB) rep 2: 39.888 ms/step, 165.9 GB/s (61% of peak), wall 39.934 ms/step
+[2026-11-28 19:08:19.990651] [metal/shared - tiled] n=820 (4.44 GB) rep 3: 40.036 ms/step, 165.3 GB/s (61% of peak), wall 40.082 ms/step
+[2026-11-28 19:08:21.357186] [metal/shared - tiled] n=820 (4.44 GB) rep 4: 40.145 ms/step, 164.8 GB/s (60% of peak), wall 40.191 ms/step
+[2026-11-28 19:08:22.729110] [metal/shared - tiled] n=820 (4.44 GB) rep 5: 40.305 ms/step, 164.2 GB/s (60% of peak), wall 40.350 ms/step
+[2026-11-28 19:08:24.097444] [metal/shared - tiled] n=820 (4.44 GB) rep 6: 40.197 ms/step, 164.6 GB/s (60% of peak), wall 40.244 ms/step
+[2026-11-28 19:08:25.466986] [metal/shared - tiled] n=820 (4.44 GB) rep 7: 40.234 ms/step, 164.5 GB/s (60% of peak), wall 40.280 ms/step
+[2026-11-28 19:08:26.842689] [metal/shared - tiled] n=820 (4.44 GB) rep 8: 40.416 ms/step, 163.7 GB/s (60% of peak), wall 40.461 ms/step
+[2026-11-28 19:08:28.501949] [metal/shared - tiled] n=820 (4.44 GB) rep 9: 40.411 ms/step, 163.7 GB/s (60% of peak), wall 40.456 ms/step, error 4.34e-06
+[2026-11-28 19:08:33.392062] [metal/shared - tiled] n=1156 (12.42 GB) rep 0: 116.293 ms/step, 159.4 GB/s (58% of peak), wall 116.341 ms/step
+[2026-11-28 19:08:35.767078] [metal/shared - tiled] n=1156 (12.42 GB) rep 1: 118.687 ms/step, 156.2 GB/s (57% of peak), wall 118.735 ms/step
+[2026-11-28 19:08:38.146089] [metal/shared - tiled] n=1156 (12.42 GB) rep 2: 118.903 ms/step, 155.9 GB/s (57% of peak), wall 118.948 ms/step
+[2026-11-28 19:08:40.534698] [metal/shared - tiled] n=1156 (12.42 GB) rep 3: 119.383 ms/step, 155.3 GB/s (57% of peak), wall 119.428 ms/step
+[2026-11-28 19:08:42.934668] [metal/shared - tiled] n=1156 (12.42 GB) rep 4: 119.949 ms/step, 154.5 GB/s (57% of peak), wall 119.997 ms/step
+[2026-11-28 19:08:45.348038] [metal/shared - tiled] n=1156 (12.42 GB) rep 5: 120.622 ms/step, 153.7 GB/s (56% of peak), wall 120.667 ms/step
+[2026-11-28 19:08:47.763506] [metal/shared - tiled] n=1156 (12.42 GB) rep 6: 120.725 ms/step, 153.6 GB/s (56% of peak), wall 120.771 ms/step
+[2026-11-28 19:08:50.177810] [metal/shared - tiled] n=1156 (12.42 GB) rep 7: 120.669 ms/step, 153.6 GB/s (56% of peak), wall 120.714 ms/step
+[2026-11-28 19:08:52.598074] [metal/shared - tiled] n=1156 (12.42 GB) rep 8: 120.967 ms/step, 153.2 GB/s (56% of peak), wall 121.012 ms/step
+[2026-11-28 19:08:55.793991] [metal/shared - tiled] n=1156 (12.42 GB) rep 9: 121.224 ms/step, 152.9 GB/s (56% of peak), wall 121.269 ms/step, error 4.35e-06
+[2026-11-28 19:08:55.794039] note: only 5.7 GB looks free right now. MacOS will reclaim caches, but close other apps
+[2026-11-28 19:09:02.167801] [metal/shared - tiled] n=998 (8.00 GB) rep 0: 77.470 ms/step, 154.0 GB/s (56% of peak), wall 77.529 ms/step
+[2026-11-28 19:09:03.675066] [metal/shared - tiled] n=998 (8.00 GB) rep 1: 75.061 ms/step, 158.9 GB/s (58% of peak), wall 75.141 ms/step
+[2026-11-28 19:09:05.176435] [metal/shared - tiled] n=998 (8.00 GB) rep 2: 75.015 ms/step, 159.0 GB/s (58% of peak), wall 75.066 ms/step
+[2026-11-28 19:09:06.684904] [metal/shared - tiled] n=998 (8.00 GB) rep 3: 75.374 ms/step, 158.3 GB/s (58% of peak), wall 75.421 ms/step
+[2026-11-28 19:09:08.199295] [metal/shared - tiled] n=998 (8.00 GB) rep 4: 75.665 ms/step, 157.6 GB/s (58% of peak), wall 75.718 ms/step
+[2026-11-28 19:09:09.714637] [metal/shared - tiled] n=998 (8.00 GB) rep 5: 75.712 ms/step, 157.5 GB/s (58% of peak), wall 75.765 ms/step
+[2026-11-28 19:09:11.229099] [metal/shared - tiled] n=998 (8.00 GB) rep 6: 75.668 ms/step, 157.6 GB/s (58% of peak), wall 75.721 ms/step
+[2026-11-28 19:09:12.742612] [metal/shared - tiled] n=998 (8.00 GB) rep 7: 75.620 ms/step, 157.7 GB/s (58% of peak), wall 75.673 ms/step
+[2026-11-28 19:09:14.259759] [metal/shared - tiled] n=998 (8.00 GB) rep 8: 75.798 ms/step, 157.4 GB/s (58% of peak), wall 75.856 ms/step
+[2026-11-28 19:09:16.352566] [metal/shared - tiled] n=998 (8.00 GB) rep 9: 75.848 ms/step, 157.3 GB/s (58% of peak), wall 75.900 ms/step, error 4.36e-06
+[2026-11-28 19:09:16.353674] note: only 5.8 GB looks free right now. MacOS will reclaim caches, but close other apps
+[2026-11-28 19:09:21.137433] [metal/shared - tiled] n=939 (6.67 GB) rep 0: 62.237 ms/step, 159.6 GB/s (58% of peak), wall 62.299 ms/step
+[2026-11-28 19:09:22.573737] [metal/shared - tiled] n=939 (6.67 GB) rep 1: 62.375 ms/step, 159.3 GB/s (58% of peak), wall 62.430 ms/step
+[2026-11-28 19:09:24.007260] [metal/shared - tiled] n=939 (6.67 GB) rep 2: 62.274 ms/step, 159.5 GB/s (58% of peak), wall 62.326 ms/step
+[2026-11-28 19:09:25.441684] [metal/shared - tiled] n=939 (6.67 GB) rep 3: 62.309 ms/step, 159.5 GB/s (58% of peak), wall 62.364 ms/step
+[2026-11-28 19:09:26.880796] [metal/shared - tiled] n=939 (6.67 GB) rep 4: 62.514 ms/step, 158.9 GB/s (58% of peak), wall 62.568 ms/step
+[2026-11-28 19:09:28.317859] [metal/shared - tiled] n=939 (6.67 GB) rep 5: 62.426 ms/step, 159.2 GB/s (58% of peak), wall 62.479 ms/step
+[2026-11-28 19:09:29.749497] [metal/shared - tiled] n=939 (6.67 GB) rep 6: 62.193 ms/step, 159.7 GB/s (59% of peak), wall 62.243 ms/step
+[2026-11-28 19:09:31.190053] [metal/shared - tiled] n=939 (6.67 GB) rep 7: 62.579 ms/step, 158.8 GB/s (58% of peak), wall 62.631 ms/step
+[2026-11-28 19:09:32.630387] [metal/shared - tiled] n=939 (6.67 GB) rep 8: 62.565 ms/step, 158.8 GB/s (58% of peak), wall 62.621 ms/step
+[2026-11-28 19:09:34.551975] [metal/shared - tiled] n=939 (6.67 GB) rep 9: 62.628 ms/step, 158.6 GB/s (58% of peak), wall 62.688 ms/step, error 5.13e-06
+[2026-11-28 19:09:36.893972] [metal/shared - naive] n=820 (4.44 GB) rep 0: 29.377 ms/step, 225.2 GB/s (82% of peak), wall 29.426 ms/step
+[2026-11-28 19:09:37.914636] [metal/shared - naive] n=820 (4.44 GB) rep 1: 29.933 ms/step, 221.0 GB/s (81% of peak), wall 29.982 ms/step
+[2026-11-28 19:09:38.929464] [metal/shared - naive] n=820 (4.44 GB) rep 2: 29.802 ms/step, 222.0 GB/s (81% of peak), wall 29.847 ms/step
+[2026-11-28 19:09:39.941246] [metal/shared - naive] n=820 (4.44 GB) rep 3: 29.713 ms/step, 222.7 GB/s (82% of peak), wall 29.757 ms/step
+[2026-11-28 19:09:40.954419] [metal/shared - naive] n=820 (4.44 GB) rep 4: 29.749 ms/step, 222.4 GB/s (81% of peak), wall 29.798 ms/step
+[2026-11-28 19:09:41.964756] [metal/shared - naive] n=820 (4.44 GB) rep 5: 29.669 ms/step, 223.0 GB/s (82% of peak), wall 29.714 ms/step
+[2026-11-28 19:09:42.975314] [metal/shared - naive] n=820 (4.44 GB) rep 6: 29.675 ms/step, 223.0 GB/s (82% of peak), wall 29.721 ms/step
+[2026-11-28 19:09:43.985231] [metal/shared - naive] n=820 (4.44 GB) rep 7: 29.658 ms/step, 223.1 GB/s (82% of peak), wall 29.702 ms/step
+[2026-11-28 19:09:44.995342] [metal/shared - naive] n=820 (4.44 GB) rep 8: 29.664 ms/step, 223.0 GB/s (82% of peak), wall 29.708 ms/step
+[2026-11-28 19:09:46.325931] [metal/shared - naive] n=820 (4.44 GB) rep 9: 29.671 ms/step, 223.0 GB/s (82% of peak), wall 29.715 ms/step, error 4.34e-06
+[2026-11-28 19:09:46.325987] note: only 4.4 GB looks free right now. MacOS will reclaim caches, but close other apps
+[2026-11-28 19:09:52.739115] [metal/shared - naive] n=1033 (8.87 GB) rep 0: 58.580 ms/step, 225.8 GB/s (83% of peak), wall 58.633 ms/step
+[2026-11-28 19:09:53.920862] [metal/shared - naive] n=1033 (8.87 GB) rep 1: 58.941 ms/step, 224.4 GB/s (82% of peak), wall 59.009 ms/step
+[2026-11-28 19:09:55.099425] [metal/shared - naive] n=1033 (8.87 GB) rep 2: 58.879 ms/step, 224.7 GB/s (82% of peak), wall 58.926 ms/step
+[2026-11-28 19:09:56.278158] [metal/shared - naive] n=1033 (8.87 GB) rep 3: 58.885 ms/step, 224.6 GB/s (82% of peak), wall 58.935 ms/step
+[2026-11-28 19:09:57.457767] [metal/shared - naive] n=1033 (8.87 GB) rep 4: 58.932 ms/step, 224.5 GB/s (82% of peak), wall 58.979 ms/step
+[2026-11-28 19:09:58.636892] [metal/shared - naive] n=1033 (8.87 GB) rep 5: 58.905 ms/step, 224.6 GB/s (82% of peak), wall 58.954 ms/step
+[2026-11-28 19:09:59.819124] [metal/shared - naive] n=1033 (8.87 GB) rep 6: 59.062 ms/step, 224.0 GB/s (82% of peak), wall 59.110 ms/step
+[2026-11-28 19:10:01.000850] [metal/shared - naive] n=1033 (8.87 GB) rep 7: 59.036 ms/step, 224.1 GB/s (82% of peak), wall 59.084 ms/step
+[2026-11-28 19:10:02.184625] [metal/shared - naive] n=1033 (8.87 GB) rep 8: 59.139 ms/step, 223.7 GB/s (82% of peak), wall 59.187 ms/step
+[2026-11-28 19:10:04.039476] [metal/shared - naive] n=1033 (8.87 GB) rep 9: 59.207 ms/step, 223.4 GB/s (82% of peak), wall 59.257 ms/step, error 4.36e-06
+[2026-11-28 19:10:06.587255] [metal/shared - naive] n=761 (3.55 GB) rep 0: 23.903 ms/step, 221.2 GB/s (81% of peak), wall 23.951 ms/step
+[2026-11-28 19:10:07.608789] [metal/shared - naive] n=761 (3.55 GB) rep 1: 23.692 ms/step, 223.2 GB/s (82% of peak), wall 23.736 ms/step
+[2026-11-28 19:10:08.628647] [metal/shared - naive] n=761 (3.55 GB) rep 2: 23.672 ms/step, 223.4 GB/s (82% of peak), wall 23.717 ms/step
+[2026-11-28 19:10:09.649736] [metal/shared - naive] n=761 (3.55 GB) rep 3: 23.701 ms/step, 223.1 GB/s (82% of peak), wall 23.745 ms/step
+[2026-11-28 19:10:10.670432] [metal/shared - naive] n=761 (3.55 GB) rep 4: 23.693 ms/step, 223.2 GB/s (82% of peak), wall 23.736 ms/step
+[2026-11-28 19:10:11.690888] [metal/shared - naive] n=761 (3.55 GB) rep 5: 23.688 ms/step, 223.3 GB/s (82% of peak), wall 23.730 ms/step
+[2026-11-28 19:10:12.712400] [metal/shared - naive] n=761 (3.55 GB) rep 6: 23.713 ms/step, 223.0 GB/s (82% of peak), wall 23.755 ms/step
+[2026-11-28 19:10:13.732891] [metal/shared - naive] n=761 (3.55 GB) rep 7: 23.688 ms/step, 223.3 GB/s (82% of peak), wall 23.731 ms/step
+[2026-11-28 19:10:14.754084] [metal/shared - naive] n=761 (3.55 GB) rep 8: 23.705 ms/step, 223.1 GB/s (82% of peak), wall 23.748 ms/step
+[2026-11-28 19:10:16.013643] [metal/shared - naive] n=761 (3.55 GB) rep 9: 23.733 ms/step, 222.8 GB/s (82% of peak), wall 23.777 ms/step, error 4.21e-06
+[2026-11-28 19:10:16.013694] note: only 6.4 GB looks free right now. MacOS will reclaim caches, but close other apps
+[2026-11-28 19:10:19.766232] [metal/shared - tiled] n=871 (5.32 GB) rep 0: 49.704 ms/step, 159.5 GB/s (58% of peak), wall 49.755 ms/step
+[2026-11-28 19:10:21.223343] [metal/shared - tiled] n=871 (5.32 GB) rep 1: 50.153 ms/step, 158.1 GB/s (58% of peak), wall 50.200 ms/step
+[2026-11-28 19:10:22.676312] [metal/shared - tiled] n=871 (5.32 GB) rep 2: 50.055 ms/step, 158.4 GB/s (58% of peak), wall 50.101 ms/step
+[2026-11-28 19:10:24.131362] [metal/shared - tiled] n=871 (5.32 GB) rep 3: 50.127 ms/step, 158.2 GB/s (58% of peak), wall 50.173 ms/step
+[2026-11-28 19:10:25.589179] [metal/shared - tiled] n=871 (5.32 GB) rep 4: 50.220 ms/step, 157.9 GB/s (58% of peak), wall 50.268 ms/step
+[2026-11-28 19:10:27.054334] [metal/shared - tiled] n=871 (5.32 GB) rep 5: 50.475 ms/step, 157.1 GB/s (58% of peak), wall 50.521 ms/step
+[2026-11-28 19:10:28.525762] [metal/shared - tiled] n=871 (5.32 GB) rep 6: 50.694 ms/step, 156.4 GB/s (57% of peak), wall 50.737 ms/step
+[2026-11-28 19:10:30.001017] [metal/shared - tiled] n=871 (5.32 GB) rep 7: 50.822 ms/step, 156.0 GB/s (57% of peak), wall 50.870 ms/step
+[2026-11-28 19:10:31.467507] [metal/shared - tiled] n=871 (5.32 GB) rep 8: 50.523 ms/step, 156.9 GB/s (57% of peak), wall 50.567 ms/step
+[2026-11-28 19:10:33.296318] [metal/shared - tiled] n=871 (5.32 GB) rep 9: 50.556 ms/step, 156.8 GB/s (57% of peak), wall 50.602 ms/step, error 4.89e-06
+[2026-11-28 19:10:33.296373] note: only 6.8 GB looks free right now. MacOS will reclaim caches, but close other apps
+[2026-11-28 19:10:39.212118] [metal/shared - tiled] n=1033 (8.87 GB) rep 0: 85.659 ms/step, 154.4 GB/s (57% of peak), wall 85.713 ms/step
+[2026-11-28 19:10:40.924739] [metal/shared - tiled] n=1033 (8.87 GB) rep 1: 85.437 ms/step, 154.8 GB/s (57% of peak), wall 85.515 ms/step
+[2026-11-28 19:10:42.637808] [metal/shared - tiled] n=1033 (8.87 GB) rep 2: 85.600 ms/step, 154.5 GB/s (57% of peak), wall 85.651 ms/step
+[2026-11-28 19:10:44.355836] [metal/shared - tiled] n=1033 (8.87 GB) rep 3: 85.850 ms/step, 154.1 GB/s (56% of peak), wall 85.899 ms/step
+[2026-11-28 19:10:46.073098] [metal/shared - tiled] n=1033 (8.87 GB) rep 4: 85.809 ms/step, 154.2 GB/s (56% of peak), wall 85.862 ms/step
+[2026-11-28 19:10:47.789618] [metal/shared - tiled] n=1033 (8.87 GB) rep 5: 85.773 ms/step, 154.2 GB/s (56% of peak), wall 85.824 ms/step
+[2026-11-28 19:10:49.509099] [metal/shared - tiled] n=1033 (8.87 GB) rep 6: 85.923 ms/step, 153.9 GB/s (56% of peak), wall 85.972 ms/step
+[2026-11-28 19:10:51.231695] [metal/shared - tiled] n=1033 (8.87 GB) rep 7: 86.075 ms/step, 153.7 GB/s (56% of peak), wall 86.128 ms/step
+[2026-11-28 19:10:52.952354] [metal/shared - tiled] n=1033 (8.87 GB) rep 8: 85.984 ms/step, 153.8 GB/s (56% of peak), wall 86.031 ms/step
+[2026-11-28 19:10:55.334254] [metal/shared - tiled] n=1033 (8.87 GB) rep 9: 86.004 ms/step, 153.8 GB/s (56% of peak), wall 86.053 ms/step, error 4.36e-06
+[2026-11-28 19:10:56.464372] [metal/shared - naive] n=478 (0.88 GB) rep 0: 5.496 ms/step, 238.5 GB/s (87% of peak), wall 5.521 ms/step
+[2026-11-28 19:10:57.430992] [metal/shared - naive] n=478 (0.88 GB) rep 1: 5.497 ms/step, 238.4 GB/s (87% of peak), wall 5.523 ms/step
+[2026-11-28 19:10:58.398344] [metal/shared - naive] n=478 (0.88 GB) rep 2: 5.502 ms/step, 238.2 GB/s (87% of peak), wall 5.527 ms/step
+[2026-11-28 19:10:59.367221] [metal/shared - naive] n=478 (0.88 GB) rep 3: 5.510 ms/step, 237.8 GB/s (87% of peak), wall 5.536 ms/step
+[2026-11-28 19:11:00.337998] [metal/shared - naive] n=478 (0.88 GB) rep 4: 5.521 ms/step, 237.4 GB/s (87% of peak), wall 5.547 ms/step
+[2026-11-28 19:11:01.308161] [metal/shared - naive] n=478 (0.88 GB) rep 5: 5.518 ms/step, 237.5 GB/s (87% of peak), wall 5.544 ms/step
+[2026-11-28 19:11:02.273829] [metal/shared - naive] n=478 (0.88 GB) rep 6: 5.493 ms/step, 238.6 GB/s (87% of peak), wall 5.518 ms/step
+[2026-11-28 19:11:03.239993] [metal/shared - naive] n=478 (0.88 GB) rep 7: 5.495 ms/step, 238.5 GB/s (87% of peak), wall 5.521 ms/step
+[2026-11-28 19:11:04.209620] [metal/shared - naive] n=478 (0.88 GB) rep 8: 5.514 ms/step, 237.7 GB/s (87% of peak), wall 5.540 ms/step
+[2026-11-28 19:11:05.232804] [metal/shared - naive] n=478 (0.88 GB) rep 9: 5.511 ms/step, 237.8 GB/s (87% of peak), wall 5.536 ms/step, error 4.52e-06
+[2026-11-28 19:11:05.232837] note: only 11.3 GB looks free right now. MacOS will reclaim caches, but close other apps
+[2026-11-28 19:11:12.605807] [metal/shared - naive] n=1098 (10.65 GB) rep 0: 71.382 ms/step, 222.5 GB/s (82% of peak), wall 71.439 ms/step
+[2026-11-28 19:11:14.046248] [metal/shared - naive] n=1098 (10.65 GB) rep 1: 71.815 ms/step, 221.2 GB/s (81% of peak), wall 71.887 ms/step
+[2026-11-28 19:11:15.486269] [metal/shared - naive] n=1098 (10.65 GB) rep 2: 71.949 ms/step, 220.8 GB/s (81% of peak), wall 71.999 ms/step
+[2026-11-28 19:11:16.927929] [metal/shared - naive] n=1098 (10.65 GB) rep 3: 72.028 ms/step, 220.5 GB/s (81% of peak), wall 72.081 ms/step
+[2026-11-28 19:11:18.372855] [metal/shared - naive] n=1098 (10.65 GB) rep 4: 72.190 ms/step, 220.0 GB/s (81% of peak), wall 72.245 ms/step
+[2026-11-28 19:11:19.818556] [metal/shared - naive] n=1098 (10.65 GB) rep 5: 72.231 ms/step, 219.9 GB/s (81% of peak), wall 72.283 ms/step
+[2026-11-28 19:11:21.265576] [metal/shared - naive] n=1098 (10.65 GB) rep 6: 72.294 ms/step, 219.7 GB/s (80% of peak), wall 72.349 ms/step
+[2026-11-28 19:11:22.713939] [metal/shared - naive] n=1098 (10.65 GB) rep 7: 72.366 ms/step, 219.5 GB/s (80% of peak), wall 72.417 ms/step
+[2026-11-28 19:11:24.166377] [metal/shared - naive] n=1098 (10.65 GB) rep 8: 72.569 ms/step, 218.9 GB/s (80% of peak), wall 72.620 ms/step
+[2026-11-28 19:11:26.434906] [metal/shared - naive] n=1098 (10.65 GB) rep 9: 72.608 ms/step, 218.8 GB/s (80% of peak), wall 72.661 ms/step, error 4.44e-06
+[2026-11-28 19:11:27.724810] [metal/shared - naive] n=603 (1.77 GB) rep 0: 11.678 ms/step, 225.3 GB/s (83% of peak), wall 11.721 ms/step
+[2026-11-28 19:11:28.752732] [metal/shared - naive] n=603 (1.77 GB) rep 1: 11.772 ms/step, 223.5 GB/s (82% of peak), wall 11.815 ms/step
+[2026-11-28 19:11:29.783331] [metal/shared - naive] n=603 (1.77 GB) rep 2: 11.804 ms/step, 222.9 GB/s (82% of peak), wall 11.845 ms/step
+[2026-11-28 19:11:30.817235] [metal/shared - naive] n=603 (1.77 GB) rep 3: 11.841 ms/step, 222.2 GB/s (81% of peak), wall 11.883 ms/step
+[2026-11-28 19:11:31.852651] [metal/shared - naive] n=603 (1.77 GB) rep 4: 11.858 ms/step, 221.9 GB/s (81% of peak), wall 11.901 ms/step
+[2026-11-28 19:11:32.886699] [metal/shared - naive] n=603 (1.77 GB) rep 5: 11.844 ms/step, 222.1 GB/s (81% of peak), wall 11.885 ms/step
+[2026-11-28 19:11:33.920418] [metal/shared - naive] n=603 (1.77 GB) rep 6: 11.840 ms/step, 222.2 GB/s (81% of peak), wall 11.881 ms/step
+[2026-11-28 19:11:34.952424] [metal/shared - naive] n=603 (1.77 GB) rep 7: 11.819 ms/step, 222.6 GB/s (82% of peak), wall 11.862 ms/step
+[2026-11-28 19:11:35.984484] [metal/shared - naive] n=603 (1.77 GB) rep 8: 11.819 ms/step, 222.6 GB/s (82% of peak), wall 11.862 ms/step
+[2026-11-28 19:11:37.125633] [metal/shared - naive] n=603 (1.77 GB) rep 9: 11.815 ms/step, 222.7 GB/s (82% of peak), wall 11.858 ms/step, error 5.85e-06
+[2026-11-28 19:11:39.752062] [metal/shared - naive] n=691 (2.66 GB) rep 0: 17.861 ms/step, 221.7 GB/s (81% of peak), wall 17.904 ms/step
+[2026-11-28 19:11:40.792229] [metal/shared - naive] n=691 (2.66 GB) rep 1: 17.883 ms/step, 221.4 GB/s (81% of peak), wall 17.930 ms/step
+[2026-11-28 19:11:41.830167] [metal/shared - naive] n=691 (2.66 GB) rep 2: 17.850 ms/step, 221.8 GB/s (81% of peak), wall 17.895 ms/step
+[2026-11-28 19:11:42.867646] [metal/shared - naive] n=691 (2.66 GB) rep 3: 17.844 ms/step, 221.9 GB/s (81% of peak), wall 17.887 ms/step
+[2026-11-28 19:11:43.905261] [metal/shared - naive] n=691 (2.66 GB) rep 4: 17.847 ms/step, 221.8 GB/s (81% of peak), wall 17.889 ms/step
+[2026-11-28 19:11:44.943332] [metal/shared - naive] n=691 (2.66 GB) rep 5: 17.854 ms/step, 221.8 GB/s (81% of peak), wall 17.897 ms/step
+[2026-11-28 19:11:45.981127] [metal/shared - naive] n=691 (2.66 GB) rep 6: 17.849 ms/step, 221.8 GB/s (81% of peak), wall 17.892 ms/step
+[2026-11-28 19:11:47.019751] [metal/shared - naive] n=691 (2.66 GB) rep 7: 17.864 ms/step, 221.6 GB/s (81% of peak), wall 17.907 ms/step
+[2026-11-28 19:11:48.059436] [metal/shared - naive] n=691 (2.66 GB) rep 8: 17.883 ms/step, 221.4 GB/s (81% of peak), wall 17.925 ms/step
+[2026-11-28 19:11:49.262526] [metal/shared - naive] n=691 (2.66 GB) rep 9: 17.821 ms/step, 222.2 GB/s (81% of peak), wall 17.872 ms/step, error 3.99e-06
+[2026-11-28 19:11:49.262562] note: only 5.1 GB looks free right now. MacOS will reclaim caches, but close other apps
