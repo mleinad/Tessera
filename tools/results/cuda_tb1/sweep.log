@@ -1,0 +1,669 @@
+[2026-12-06 22:20:36.847974500] ==== Tessera | CUDA backend ====
+[2026-12-06 22:20:36.847999841] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:20:36.848001973] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:20:36.848003113] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:20:36.848004093] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:20:36.848014771] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:20:36.848015860] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:20:36.848016508] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:20:36.848017639] Buffer memory       : device (VRAM only, cudaMalloc; capped by free VRAM)
+[2026-12-06 22:20:36.848018339] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:20:37.269843723] copy_stream   0.25 GB/buffer: median  357.7 GB/s [min  357.2, max  358.0] ok
+[2026-12-06 22:20:38.946027125] copy_stream   1.00 GB/buffer: median  357.4 GB/s [min  357.2, max  357.7] ok
+[2026-12-06 22:20:42.289778404] copy_stream   2.00 GB/buffer: median  358.1 GB/s [min  358.0, max  358.2] ok
+[2026-12-06 22:20:48.919407690] copy_stream   4.00 GB/buffer: median  358.4 GB/s [min  358.3, max  358.5] ok
+[2026-12-06 22:20:49.685110765] update_stream 0.25 GB/buffer: median  359.7 GB/s [min  359.5, max  360.1] ok
+[2026-12-06 22:20:51.819316360] update_stream 1.00 GB/buffer: median  360.3 GB/s [min  360.2, max  360.4] ok
+[2026-12-06 22:20:56.114671784] update_stream 2.00 GB/buffer: median  360.4 GB/s [min  360.3, max  360.6] ok
+[2026-12-06 22:21:04.609606778] update_stream 4.00 GB/buffer: median  360.5 GB/s [min  360.4, max  360.5] ok
+### [1/4] n=976 in-core device 22:21:04
+[2026-12-06 22:21:05.040145300] ==== Tessera | CUDA backend ====
+[2026-12-06 22:21:05.040170829] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:21:05.040172740] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:21:05.040173756] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:21:05.040174579] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:21:05.040184527] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:21:05.040185606] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:21:05.040186242] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:21:05.040187317] Buffer memory       : device (VRAM only, cudaMalloc; capped by free VRAM)
+[2026-12-06 22:21:05.040187998] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:21:08.489790529] footprint n=976 block3d: 7.49 GB (fields 7.48 GB)
+[2026-12-06 22:21:09.126719446] [cuda/device - block3d] n=976 (7.48 GB) rep 0: 31.845 ms/step, 350.3 GB/s (91% of peak), wall 31.846 ms/step
+[2026-12-06 22:21:09.764077521] [cuda/device - block3d] n=976 (7.48 GB) rep 1: 31.866 ms/step, 350.1 GB/s (91% of peak), wall 31.866 ms/step
+[2026-12-06 22:21:11.497226382] [cuda/device - block3d] n=976 (7.48 GB) rep 2: 31.851 ms/step, 350.3 GB/s (91% of peak), wall 31.851 ms/step, error 2.45e-06
+### [1/4] n=976 stream auto slab k1 22:21:11
+[2026-12-06 22:21:11.923328059] ==== Tessera | CUDA backend ====
+[2026-12-06 22:21:11.923352380] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:21:11.923354318] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:21:11.923355380] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:21:11.923356364] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:21:11.923366546] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:21:11.923367479] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:21:11.923368106] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:21:11.923369113] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:21:11.923369783] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:21:11.923378511] auto slab for n=976 slots=3 k=1: 244
+[2026-12-06 22:21:15.835788200] footprint n=976 stream slab=244 slots=3 k=1: 7.49 GB host (fields 7.48 GB), 5.65 GB device
+[2026-12-06 22:21:29.214533482] [cuda/pinned - block3d] n=976 (7.48 GB) rep 0: 668.946 ms/step, 16.7 GB/s (4% of peak), wall 668.936 ms/step
+[2026-12-06 22:21:42.593302927] [cuda/pinned - block3d] n=976 (7.48 GB) rep 1: 668.947 ms/step, 16.7 GB/s (4% of peak), wall 668.937 ms/step
+[2026-12-06 22:21:56.878679415] [cuda/pinned - block3d] n=976 (7.48 GB) rep 2: 669.246 ms/step, 16.7 GB/s (4% of peak), wall 669.236 ms/step, error 2.29e-06
+### [1/4] n=976 stream auto slab k2 22:21:57
+[2026-12-06 22:21:57.765904721] ==== Tessera | CUDA backend ====
+[2026-12-06 22:21:57.765929901] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:21:57.765931845] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:21:57.765932909] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:21:57.765933788] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:21:57.765944694] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:21:57.765945598] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:21:57.765946337] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:21:57.765947256] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:21:57.765947944] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:21:57.765957109] auto slab for n=976 slots=3 k=2: 244
+[2026-12-06 22:22:01.633033119] footprint n=976 stream slab=244 slots=3 k=2: 7.49 GB host (fields 7.48 GB), 5.69 GB device
+[2026-12-06 22:22:10.821398474] [cuda/pinned - block3d] n=976 (7.48 GB) rep 0: 459.425 ms/step, 24.3 GB/s (6% of peak), wall 459.417 ms/step
+[2026-12-06 22:22:20.009715567] [cuda/pinned - block3d] n=976 (7.48 GB) rep 1: 459.422 ms/step, 24.3 GB/s (6% of peak), wall 459.414 ms/step
+[2026-12-06 22:22:30.126893503] [cuda/pinned - block3d] n=976 (7.48 GB) rep 2: 459.446 ms/step, 24.3 GB/s (6% of peak), wall 459.438 ms/step, error 2.47e-06
+### [1/4] n=976 stream auto slab k4 22:22:30
+[2026-12-06 22:22:30.820849160] ==== Tessera | CUDA backend ====
+[2026-12-06 22:22:30.820874297] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:22:30.820876624] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:22:30.820877710] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:22:30.820878572] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:22:30.820889811] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:22:30.820890740] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:22:30.820891349] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:22:30.820892288] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:22:30.820892952] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:22:30.820903393] auto slab for n=976 slots=3 k=4: 244
+[2026-12-06 22:22:34.711792543] footprint n=976 stream slab=244 slots=3 k=4: 7.49 GB host (fields 7.48 GB), 5.78 GB device
+[2026-12-06 22:22:39.393163594] [cuda/pinned - block3d] n=976 (7.48 GB) rep 0: 234.072 ms/step, 47.7 GB/s (12% of peak), wall 234.067 ms/step
+[2026-12-06 22:22:44.073697887] [cuda/pinned - block3d] n=976 (7.48 GB) rep 1: 234.029 ms/step, 47.7 GB/s (12% of peak), wall 234.025 ms/step
+[2026-12-06 22:22:49.591653284] [cuda/pinned - block3d] n=976 (7.48 GB) rep 2: 233.978 ms/step, 47.7 GB/s (12% of peak), wall 233.974 ms/step, error 2.31e-06
+### [1/4] n=976 stream auto slab k8 22:22:50
+[2026-12-06 22:22:50.285183939] ==== Tessera | CUDA backend ====
+[2026-12-06 22:22:50.285210080] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:22:50.285212088] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:22:50.285213081] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:22:50.285213881] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:22:50.285224819] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:22:50.285225701] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:22:50.285226285] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:22:50.285227352] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:22:50.285228001] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:22:50.285236373] auto slab for n=976 slots=3 k=8: 244
+[2026-12-06 22:22:54.463857482] footprint n=976 stream slab=244 slots=3 k=8: 7.49 GB host (fields 7.48 GB), 5.97 GB device
+[2026-12-06 22:22:57.358177639] [cuda/pinned - block3d] n=976 (7.48 GB) rep 0: 120.598 ms/step, 92.5 GB/s (24% of peak), wall 120.596 ms/step
+[2026-12-06 22:23:00.251383445] [cuda/pinned - block3d] n=976 (7.48 GB) rep 1: 120.551 ms/step, 92.5 GB/s (24% of peak), wall 120.549 ms/step
+[2026-12-06 22:23:03.968542913] [cuda/pinned - block3d] n=976 (7.48 GB) rep 2: 120.588 ms/step, 92.5 GB/s (24% of peak), wall 120.586 ms/step, error 2.66e-06
+### [1/4] n=976 stream auto slab k16 22:23:04
+[2026-12-06 22:23:04.667741162] ==== Tessera | CUDA backend ====
+[2026-12-06 22:23:04.667766080] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:23:04.667768035] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:23:04.667769267] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:23:04.667770133] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:23:04.667780576] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:23:04.667781459] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:23:04.667782090] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:23:04.667782954] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:23:04.667783711] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:23:04.667792133] auto slab for n=976 slots=3 k=16: 244
+[2026-12-06 22:23:08.716990683] footprint n=976 stream slab=244 slots=3 k=16: 7.49 GB host (fields 7.48 GB), 6.34 GB device
+[2026-12-06 22:23:10.742136684] [cuda/pinned - block3d] n=976 (7.48 GB) rep 0: 63.286 ms/step, 176.3 GB/s (46% of peak), wall 63.285 ms/step
+[2026-12-06 22:23:12.767098654] [cuda/pinned - block3d] n=976 (7.48 GB) rep 1: 63.280 ms/step, 176.3 GB/s (46% of peak), wall 63.279 ms/step
+[2026-12-06 22:23:15.857553286] [cuda/pinned - block3d] n=976 (7.48 GB) rep 2: 63.284 ms/step, 176.3 GB/s (46% of peak), wall 63.283 ms/step, error 3.23e-06
+### [1/4] n=976 stream auto slab k32 22:23:16
+[2026-12-06 22:23:16.548445875] ==== Tessera | CUDA backend ====
+[2026-12-06 22:23:16.548471246] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:23:16.548473086] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:23:16.548474062] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:23:16.548474912] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:23:16.548484881] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:23:16.548485724] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:23:16.548486356] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:23:16.548487415] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:23:16.548488086] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:23:16.548496467] auto slab for n=976 slots=3 k=32: 244
+[2026-12-06 22:23:21.550700222] footprint n=976 stream slab=244 slots=3 k=32: 7.49 GB host (fields 7.48 GB), 7.07 GB device
+[2026-12-06 22:23:23.040938793] [cuda/pinned - block3d] n=976 (7.48 GB) rep 0: 46.570 ms/step, 239.6 GB/s (62% of peak), wall 46.569 ms/step
+[2026-12-06 22:23:24.531061948] [cuda/pinned - block3d] n=976 (7.48 GB) rep 1: 46.566 ms/step, 239.6 GB/s (62% of peak), wall 46.565 ms/step
+[2026-12-06 22:23:27.113903665] [cuda/pinned - block3d] n=976 (7.48 GB) rep 2: 46.552 ms/step, 239.7 GB/s (62% of peak), wall 46.552 ms/step, error 3.65e-06
+### [2/4] n=1019 in-core device 22:23:27
+[2026-12-06 22:23:27.823701069] ==== Tessera | CUDA backend ====
+[2026-12-06 22:23:27.823726117] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:23:27.823728113] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:23:27.823729154] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:23:27.823729993] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:23:27.823739764] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:23:27.823740690] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:23:27.823741336] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:23:27.823742373] Buffer memory       : device (VRAM only, cudaMalloc; capped by free VRAM)
+[2026-12-06 22:23:27.823743055] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:23:27.823783942] skip n=1019 block3d: device mode needs the whole working set in free VRAM
+### in-core device exited with status 2
+### [2/4] n=1019 stream auto slab k1 22:23:27
+[2026-12-06 22:23:28.033075493] ==== Tessera | CUDA backend ====
+[2026-12-06 22:23:28.033099795] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:23:28.033101622] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:23:28.033102643] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:23:28.033103514] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:23:28.033113720] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:23:28.033114688] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:23:28.033115331] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:23:28.033116214] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:23:28.033116892] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:23:28.033125557] auto slab for n=1019 slots=3 k=1: 254
+[2026-12-06 22:23:31.909811602] footprint n=1019 stream slab=254 slots=3 k=1: 8.50 GB host (fields 8.51 GB), 6.40 GB device
+[2026-12-06 22:23:47.146706968] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 0: 761.856 ms/step, 16.7 GB/s (4% of peak), wall 761.844 ms/step
+[2026-12-06 22:24:02.382605178] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 1: 761.806 ms/step, 16.7 GB/s (4% of peak), wall 761.793 ms/step
+[2026-12-06 22:24:18.533611323] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 2: 761.854 ms/step, 16.7 GB/s (4% of peak), wall 761.841 ms/step, error 2.51e-06
+### [2/4] n=1019 stream auto slab k2 22:24:19
+[2026-12-06 22:24:19.302353543] ==== Tessera | CUDA backend ====
+[2026-12-06 22:24:19.302378595] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:24:19.302380834] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:24:19.302381902] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:24:19.302382784] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:24:19.302393632] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:24:19.302394556] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:24:19.302395257] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:24:19.302396133] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:24:19.302396844] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:24:19.302405686] auto slab for n=1019 slots=3 k=2: 254
+[2026-12-06 22:24:23.764342275] footprint n=1019 stream slab=254 slots=3 k=2: 8.50 GB host (fields 8.51 GB), 6.45 GB device
+[2026-12-06 22:24:34.219537863] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 0: 522.769 ms/step, 24.3 GB/s (6% of peak), wall 522.759 ms/step
+[2026-12-06 22:24:44.675791371] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 1: 522.820 ms/step, 24.3 GB/s (6% of peak), wall 522.811 ms/step
+[2026-12-06 22:24:56.058736150] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 2: 522.800 ms/step, 24.3 GB/s (6% of peak), wall 522.791 ms/step, error 2.54e-06
+### [2/4] n=1019 stream auto slab k4 22:24:56
+[2026-12-06 22:24:56.801538493] ==== Tessera | CUDA backend ====
+[2026-12-06 22:24:56.801565362] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:24:56.801567381] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:24:56.801568384] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:24:56.801569178] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:24:56.801579396] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:24:56.801580286] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:24:56.801580947] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:24:56.801581901] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:24:56.801582602] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:24:56.801591368] auto slab for n=1019 slots=3 k=4: 254
+[2026-12-06 22:25:01.382614284] footprint n=1019 stream slab=254 slots=3 k=4: 8.50 GB host (fields 8.51 GB), 6.55 GB device
+[2026-12-06 22:25:06.702154484] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 0: 265.981 ms/step, 47.7 GB/s (12% of peak), wall 265.976 ms/step
+[2026-12-06 22:25:12.024051958] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 1: 266.097 ms/step, 47.7 GB/s (12% of peak), wall 266.092 ms/step
+[2026-12-06 22:25:18.472679380] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 2: 265.940 ms/step, 47.7 GB/s (12% of peak), wall 265.935 ms/step, error 2.75e-06
+### [2/4] n=1019 stream auto slab k8 22:25:19
+[2026-12-06 22:25:19.233231353] ==== Tessera | CUDA backend ====
+[2026-12-06 22:25:19.233255711] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:25:19.233257810] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:25:19.233258874] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:25:19.233259782] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:25:19.233269754] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:25:19.233270630] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:25:19.233271243] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:25:19.233272257] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:25:19.233272945] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:25:19.233281986] auto slab for n=1019 slots=3 k=8: 254
+[2026-12-06 22:25:23.724366056] footprint n=1019 stream slab=254 slots=3 k=8: 8.50 GB host (fields 8.51 GB), 6.76 GB device
+[2026-12-06 22:25:27.016515935] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 0: 137.174 ms/step, 92.6 GB/s (24% of peak), wall 137.172 ms/step
+[2026-12-06 22:25:30.307873590] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 1: 137.139 ms/step, 92.6 GB/s (24% of peak), wall 137.137 ms/step
+[2026-12-06 22:25:34.722489171] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 2: 137.160 ms/step, 92.6 GB/s (24% of peak), wall 137.158 ms/step, error 2.98e-06
+### [2/4] n=1019 stream auto slab k16 22:25:35
+[2026-12-06 22:25:35.469339804] ==== Tessera | CUDA backend ====
+[2026-12-06 22:25:35.469365827] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:25:35.469367721] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:25:35.469368809] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:25:35.469369690] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:25:35.469379997] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:25:35.469380925] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:25:35.469381562] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:25:35.469382508] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:25:35.469383209] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:25:35.469391805] auto slab for n=1019 slots=3 k=16: 254
+[2026-12-06 22:25:40.081663908] footprint n=1019 stream slab=254 slots=3 k=16: 8.50 GB host (fields 8.51 GB), 7.16 GB device
+[2026-12-06 22:25:42.387815556] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 0: 72.068 ms/step, 176.2 GB/s (46% of peak), wall 72.067 ms/step
+[2026-12-06 22:25:44.693796136] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 1: 72.062 ms/step, 176.2 GB/s (46% of peak), wall 72.061 ms/step
+[2026-12-06 22:25:48.230139100] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 2: 72.055 ms/step, 176.2 GB/s (46% of peak), wall 72.054 ms/step, error 3.62e-06
+### [2/4] n=1019 stream auto slab k32 22:25:48
+[2026-12-06 22:25:48.987019827] ==== Tessera | CUDA backend ====
+[2026-12-06 22:25:48.987045888] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:25:48.987047882] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:25:48.987048939] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:25:48.987049766] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:25:48.987060601] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:25:48.987061549] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:25:48.987062345] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:25:48.987063284] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:25:48.987063988] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:25:48.987072915] auto slab for n=1019 slots=3 k=32: 225
+[2026-12-06 22:25:54.665238990] footprint n=1019 stream slab=225 slots=3 k=32: 8.50 GB host (fields 8.51 GB), 7.23 GB device
+[2026-12-06 22:25:56.355341959] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 0: 52.814 ms/step, 240.4 GB/s (63% of peak), wall 52.813 ms/step
+[2026-12-06 22:25:58.045313491] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 1: 52.811 ms/step, 240.4 GB/s (63% of peak), wall 52.811 ms/step
+[2026-12-06 22:26:00.741192661] [cuda/pinned - block3d] n=1019 (8.51 GB, exceeds GPU memory) rep 2: 52.776 ms/step, 240.6 GB/s (63% of peak), wall 52.775 ms/step, error 4.30e-06
+### [3/4] n=1076 in-core device 22:26:01
+[2026-12-06 22:26:01.489703772] ==== Tessera | CUDA backend ====
+[2026-12-06 22:26:01.489732323] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:26:01.489734098] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:26:01.489735295] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:26:01.489736159] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:26:01.489746841] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:26:01.489747733] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:26:01.489748397] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:26:01.489749377] Buffer memory       : device (VRAM only, cudaMalloc; capped by free VRAM)
+[2026-12-06 22:26:01.489750103] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:26:01.489794005] skip n=1076 block3d: device mode needs the whole working set in free VRAM
+### in-core device exited with status 2
+### [3/4] n=1076 stream auto slab k1 22:26:01
+[2026-12-06 22:26:01.687143526] ==== Tessera | CUDA backend ====
+[2026-12-06 22:26:01.687169901] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:26:01.687171796] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:26:01.687172808] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:26:01.687173673] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:26:01.687184068] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:26:01.687184963] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:26:01.687185591] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:26:01.687186517] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:26:01.687187209] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:26:01.687195630] auto slab for n=1076 slots=3 k=1: 257
+[2026-12-06 22:26:06.294636762] footprint n=1076 stream slab=257 slots=3 k=1: 9.97 GB host (fields 10.02 GB), 7.22 GB device
+[2026-12-06 22:26:23.868827234] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 878.724 ms/step, 17.0 GB/s (4% of peak), wall 878.708 ms/step
+[2026-12-06 22:26:41.440594964] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 878.603 ms/step, 17.0 GB/s (4% of peak), wall 878.586 ms/step
+[2026-12-06 22:27:00.214400369] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 878.718 ms/step, 17.0 GB/s (4% of peak), wall 878.702 ms/step, error 2.22e-06
+### [3/4] n=1076 stream auto slab k2 22:27:00
+[2026-12-06 22:27:01.080623454] ==== Tessera | CUDA backend ====
+[2026-12-06 22:27:01.080648807] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:27:01.080650697] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:27:01.080651683] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:27:01.080652500] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:27:01.080663221] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:27:01.080664227] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:27:01.080665181] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:27:01.080666119] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:27:01.080666959] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:27:01.080675425] auto slab for n=1076 slots=3 k=2: 255
+[2026-12-06 22:27:06.205313760] footprint n=1076 stream slab=255 slots=3 k=2: 9.97 GB host (fields 10.02 GB), 7.22 GB device
+[2026-12-06 22:27:18.332957750] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 606.392 ms/step, 24.7 GB/s (6% of peak), wall 606.381 ms/step
+[2026-12-06 22:27:30.461127531] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 606.418 ms/step, 24.7 GB/s (6% of peak), wall 606.407 ms/step
+[2026-12-06 22:27:43.726849060] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 606.389 ms/step, 24.7 GB/s (6% of peak), wall 606.377 ms/step, error 2.25e-06
+### [3/4] n=1076 stream auto slab k4 22:27:44
+[2026-12-06 22:27:44.571093589] ==== Tessera | CUDA backend ====
+[2026-12-06 22:27:44.571117524] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:27:44.571119505] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:27:44.571120555] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:27:44.571121340] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:27:44.571132113] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:27:44.571132968] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:27:44.571133626] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:27:44.571134522] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:27:44.571135196] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:27:44.571143373] auto slab for n=1076 slots=3 k=4: 251
+[2026-12-06 22:27:50.039341931] footprint n=1076 stream slab=251 slots=3 k=4: 9.97 GB host (fields 10.02 GB), 7.22 GB device
+[2026-12-06 22:27:56.182229324] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 307.149 ms/step, 48.7 GB/s (13% of peak), wall 307.143 ms/step
+[2026-12-06 22:28:02.324788226] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 307.132 ms/step, 48.7 GB/s (13% of peak), wall 307.126 ms/step
+[2026-12-06 22:28:09.607409704] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 307.205 ms/step, 48.7 GB/s (13% of peak), wall 307.199 ms/step, error 2.43e-06
+### [3/4] n=1076 stream auto slab k8 22:28:10
+[2026-12-06 22:28:10.467298801] ==== Tessera | CUDA backend ====
+[2026-12-06 22:28:10.467324223] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:28:10.467326249] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:28:10.467327225] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:28:10.467328006] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:28:10.467338716] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:28:10.467339593] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:28:10.467340220] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:28:10.467341167] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:28:10.467341829] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:28:10.467350612] auto slab for n=1076 slots=3 k=8: 243
+[2026-12-06 22:28:15.693118825] footprint n=1076 stream slab=243 slots=3 k=8: 9.97 GB host (fields 10.02 GB), 7.22 GB device
+[2026-12-06 22:28:19.457410584] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 156.847 ms/step, 95.3 GB/s (25% of peak), wall 156.844 ms/step
+[2026-12-06 22:28:23.221671097] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 156.845 ms/step, 95.3 GB/s (25% of peak), wall 156.842 ms/step
+[2026-12-06 22:28:28.290725272] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 156.870 ms/step, 95.3 GB/s (25% of peak), wall 156.867 ms/step, error 2.96e-06
+### [3/4] n=1076 stream auto slab k16 22:28:29
+[2026-12-06 22:28:29.136668884] ==== Tessera | CUDA backend ====
+[2026-12-06 22:28:29.136697175] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:28:29.136699568] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:28:29.136700565] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:28:29.136701487] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:28:29.136711758] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:28:29.136712635] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:28:29.136713279] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:28:29.136714263] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:28:29.136714957] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:28:29.136723553] auto slab for n=1076 slots=3 k=16: 227
+[2026-12-06 22:28:34.449452614] footprint n=1076 stream slab=227 slots=3 k=16: 9.97 GB host (fields 10.02 GB), 7.22 GB device
+[2026-12-06 22:28:37.060367688] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 81.592 ms/step, 183.2 GB/s (48% of peak), wall 81.590 ms/step
+[2026-12-06 22:28:39.670948251] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 81.581 ms/step, 183.2 GB/s (48% of peak), wall 81.580 ms/step
+[2026-12-06 22:28:43.512769028] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 81.597 ms/step, 183.2 GB/s (48% of peak), wall 81.596 ms/step, error 4.03e-06
+### [3/4] n=1076 stream auto slab k32 22:28:44
+[2026-12-06 22:28:44.354202684] ==== Tessera | CUDA backend ====
+[2026-12-06 22:28:44.354227224] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:28:44.354229183] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:28:44.354230195] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:28:44.354231045] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:28:44.354241721] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:28:44.354242754] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:28:44.354243408] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:28:44.354244346] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:28:44.354245022] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:28:44.354253158] auto slab for n=1076 slots=3 k=32: 195
+[2026-12-06 22:28:51.012856538] footprint n=1076 stream slab=195 slots=3 k=32: 9.97 GB host (fields 10.02 GB), 7.22 GB device
+[2026-12-06 22:28:52.982178691] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 61.542 ms/step, 242.9 GB/s (63% of peak), wall 61.540 ms/step
+[2026-12-06 22:28:54.950798216] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 61.520 ms/step, 243.0 GB/s (63% of peak), wall 61.519 ms/step
+[2026-12-06 22:28:58.015720435] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 61.515 ms/step, 243.0 GB/s (63% of peak), wall 61.514 ms/step, error 3.60e-06
+### [3/4] n=1076 stream slab 16 k16 22:28:58
+[2026-12-06 22:28:58.889664886] ==== Tessera | CUDA backend ====
+[2026-12-06 22:28:58.889690293] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:28:58.889692195] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:28:58.889693138] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:28:58.889693973] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:28:58.889703926] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:28:58.889704811] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:28:58.889705459] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:28:58.889706346] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:28:58.889707125] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:29:07.042697117] footprint n=1076 stream slab=16 slots=3 k=16: 9.97 GB host (fields 10.02 GB), 1.34 GB device
+[2026-12-06 22:29:12.391020410] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 167.138 ms/step, 89.4 GB/s (23% of peak), wall 167.134 ms/step
+[2026-12-06 22:29:17.742007079] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 167.221 ms/step, 89.4 GB/s (23% of peak), wall 167.217 ms/step
+[2026-12-06 22:29:24.205794891] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 167.162 ms/step, 89.4 GB/s (23% of peak), wall 167.158 ms/step, error 4.03e-06
+### [3/4] n=1076 stream slab 32 k16 22:29:24
+[2026-12-06 22:29:25.130645430] ==== Tessera | CUDA backend ====
+[2026-12-06 22:29:25.130670252] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:29:25.130672270] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:29:25.130673511] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:29:25.130674396] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:29:25.130685377] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:29:25.130686260] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:29:25.130686984] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:29:25.130687886] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:29:25.130688577] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:29:31.596050505] footprint n=1076 stream slab=32 slots=3 k=16: 9.97 GB host (fields 10.02 GB), 1.78 GB device
+[2026-12-06 22:29:35.221615088] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 113.300 ms/step, 131.9 GB/s (34% of peak), wall 113.298 ms/step
+[2026-12-06 22:29:38.848874035] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 113.353 ms/step, 131.9 GB/s (34% of peak), wall 113.351 ms/step
+[2026-12-06 22:29:43.649618543] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 113.323 ms/step, 131.9 GB/s (34% of peak), wall 113.320 ms/step, error 4.03e-06
+### [3/4] n=1076 stream slab 64 k16 22:29:44
+[2026-12-06 22:29:44.552969019] ==== Tessera | CUDA backend ====
+[2026-12-06 22:29:44.552997824] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:29:44.552999658] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:29:44.553000640] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:29:44.553001427] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:29:44.553011556] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:29:44.553012540] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:29:44.553013176] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:29:44.553014109] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:29:44.553014755] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:29:50.202421018] footprint n=1076 stream slab=64 slots=3 k=16: 9.97 GB host (fields 10.02 GB), 2.68 GB device
+[2026-12-06 22:29:53.011096398] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 87.772 ms/step, 170.3 GB/s (44% of peak), wall 87.770 ms/step
+[2026-12-06 22:29:55.818365033] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 87.728 ms/step, 170.4 GB/s (44% of peak), wall 87.726 ms/step
+[2026-12-06 22:29:59.778659328] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 87.783 ms/step, 170.3 GB/s (44% of peak), wall 87.781 ms/step, error 4.03e-06
+### [3/4] n=1076 stream slab 32 k32 22:30:00
+[2026-12-06 22:30:00.667596049] ==== Tessera | CUDA backend ====
+[2026-12-06 22:30:00.667621429] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:30:00.667623467] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:30:00.667624584] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:30:00.667625477] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:30:00.667636611] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:30:00.667637528] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:30:00.667638173] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:30:00.667639081] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:30:00.667639847] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:30:09.341476962] footprint n=1076 stream slab=32 slots=3 k=32: 9.97 GB host (fields 10.02 GB), 2.68 GB device
+[2026-12-06 22:30:12.259420516] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 91.187 ms/step, 163.9 GB/s (43% of peak), wall 91.185 ms/step
+[2026-12-06 22:30:15.180692278] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 91.291 ms/step, 163.8 GB/s (43% of peak), wall 91.289 ms/step
+[2026-12-06 22:30:19.290359527] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 91.279 ms/step, 163.8 GB/s (43% of peak), wall 91.277 ms/step, error 3.60e-06
+### [3/4] n=1076 stream slab 64 k32 22:30:20
+[2026-12-06 22:30:20.215693294] ==== Tessera | CUDA backend ====
+[2026-12-06 22:30:20.215719064] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:30:20.215720956] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:30:20.215721940] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:30:20.215722868] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:30:20.215733383] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:30:20.215734438] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:30:20.215735148] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:30:20.215736063] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:30:20.215736825] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:30:27.526882612] footprint n=1076 stream slab=64 slots=3 k=32: 9.97 GB host (fields 10.02 GB), 3.57 GB device
+[2026-12-06 22:30:29.768111804] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 70.039 ms/step, 213.4 GB/s (56% of peak), wall 70.038 ms/step
+[2026-12-06 22:30:32.008942527] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 70.027 ms/step, 213.5 GB/s (56% of peak), wall 70.025 ms/step
+[2026-12-06 22:30:35.392750542] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 70.080 ms/step, 213.3 GB/s (56% of peak), wall 70.079 ms/step, error 3.60e-06
+### [3/4] n=1076 stream slab 128 k32 22:30:36
+[2026-12-06 22:30:36.271532940] ==== Tessera | CUDA backend ====
+[2026-12-06 22:30:36.271561834] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:30:36.271563726] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:30:36.271564692] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:30:36.271565477] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:30:36.271576121] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:30:36.271577033] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:30:36.271577684] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:30:36.271578531] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:30:36.271579254] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:30:43.076705494] footprint n=1076 stream slab=128 slots=3 k=32: 9.97 GB host (fields 10.02 GB), 5.35 GB device
+[2026-12-06 22:30:45.060737312] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 62.002 ms/step, 241.1 GB/s (63% of peak), wall 62.000 ms/step
+[2026-12-06 22:30:47.046581463] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 62.058 ms/step, 240.9 GB/s (63% of peak), wall 62.056 ms/step
+[2026-12-06 22:30:50.182235325] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 2: 62.141 ms/step, 240.6 GB/s (63% of peak), wall 62.139 ms/step, error 3.60e-06
+### [4/4] n=1144 in-core device 22:30:50
+[2026-12-06 22:30:51.052169220] ==== Tessera | CUDA backend ====
+[2026-12-06 22:30:51.052193634] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:30:51.052195648] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:30:51.052196698] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:30:51.052197701] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:30:51.052207474] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:30:51.052208471] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:30:51.052209094] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:30:51.052210097] Buffer memory       : device (VRAM only, cudaMalloc; capped by free VRAM)
+[2026-12-06 22:30:51.052210786] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:30:51.052250860] skip n=1144 block3d: device mode needs the whole working set in free VRAM
+### in-core device exited with status 2
+### [4/4] n=1144 stream auto slab k1 22:30:51
+[2026-12-06 22:30:51.258811000] ==== Tessera | CUDA backend ====
+[2026-12-06 22:30:51.258835860] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:30:51.258838325] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:30:51.258839712] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:30:51.258840911] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:30:51.258851782] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:30:51.258852804] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:30:51.258853599] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:30:51.258854752] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:30:51.258855449] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:30:51.258863959] auto slab for n=1144 slots=3 k=1: 227
+[2026-12-06 22:30:57.519101023] footprint n=1144 stream slab=227 slots=3 k=1: 11.94 GB host (fields 12.04 GB), 7.22 GB device
+[2026-12-06 22:31:18.570456755] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 0: 1052.589 ms/step, 17.1 GB/s (4% of peak), wall 1052.566 ms/step
+[2026-12-06 22:31:39.620968943] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 1: 1052.546 ms/step, 17.1 GB/s (4% of peak), wall 1052.523 ms/step
+[2026-12-06 22:32:01.974460281] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 2: 1052.350 ms/step, 17.1 GB/s (4% of peak), wall 1052.326 ms/step, error 2.23e-06
+### [4/4] n=1144 stream auto slab k2 22:32:02
+[2026-12-06 22:32:02.967240875] ==== Tessera | CUDA backend ====
+[2026-12-06 22:32:02.967266739] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:32:02.967268544] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:32:02.967269466] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:32:02.967270266] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:32:02.967280885] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:32:02.967281806] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:32:02.967282431] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:32:02.967283397] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:32:02.967284167] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:32:02.967292695] auto slab for n=1144 slots=3 k=2: 225
+[2026-12-06 22:32:09.485032780] footprint n=1144 stream slab=225 slots=3 k=2: 11.94 GB host (fields 12.04 GB), 7.22 GB device
+[2026-12-06 22:32:23.475622371] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 0: 699.545 ms/step, 25.7 GB/s (7% of peak), wall 699.528 ms/step
+[2026-12-06 22:32:37.465173003] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 1: 699.492 ms/step, 25.7 GB/s (7% of peak), wall 699.476 ms/step
+[2026-12-06 22:32:52.913132918] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 2: 699.444 ms/step, 25.7 GB/s (7% of peak), wall 699.428 ms/step, error 2.36e-06
+### [4/4] n=1144 stream auto slab k4 22:32:53
+[2026-12-06 22:32:53.903530565] ==== Tessera | CUDA backend ====
+[2026-12-06 22:32:53.903556382] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:32:53.903558330] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:32:53.903559376] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:32:53.903560237] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:32:53.903570203] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:32:53.903571069] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:32:53.903571697] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:32:53.903572606] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:32:53.903573292] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:32:53.903581820] auto slab for n=1144 slots=3 k=4: 221
+[2026-12-06 22:33:00.343080177] footprint n=1144 stream slab=221 slots=3 k=4: 11.94 GB host (fields 12.04 GB), 7.22 GB device
+[2026-12-06 22:33:07.451596604] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 0: 355.431 ms/step, 50.5 GB/s (13% of peak), wall 355.425 ms/step
+[2026-12-06 22:33:14.559038419] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 1: 355.378 ms/step, 50.6 GB/s (13% of peak), wall 355.370 ms/step
+[2026-12-06 22:33:23.173381529] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 2: 355.359 ms/step, 50.6 GB/s (13% of peak), wall 355.351 ms/step, error 2.43e-06
+### [4/4] n=1144 stream auto slab k8 22:33:24
+[2026-12-06 22:33:24.138896690] ==== Tessera | CUDA backend ====
+[2026-12-06 22:33:24.138919755] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:33:24.138921545] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:33:24.138922544] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:33:24.138923392] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:33:24.138933705] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:33:24.138934776] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:33:24.138935396] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:33:24.138936345] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:33:24.138936999] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:33:24.138945233] auto slab for n=1144 slots=3 k=8: 213
+[2026-12-06 22:33:30.495373913] footprint n=1144 stream slab=213 slots=3 k=8: 11.94 GB host (fields 12.04 GB), 7.22 GB device
+[2026-12-06 22:33:34.858425404] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 0: 181.797 ms/step, 98.8 GB/s (26% of peak), wall 181.793 ms/step
+[2026-12-06 22:33:39.222067182] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 1: 181.820 ms/step, 98.8 GB/s (26% of peak), wall 181.817 ms/step
+[2026-12-06 22:33:44.881742604] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 2: 181.766 ms/step, 98.8 GB/s (26% of peak), wall 181.762 ms/step, error 2.88e-06
+### [4/4] n=1144 stream auto slab k16 22:33:45
+[2026-12-06 22:33:45.846569703] ==== Tessera | CUDA backend ====
+[2026-12-06 22:33:45.846596225] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:33:45.846597978] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:33:45.846598919] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:33:45.846599711] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:33:45.846610792] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:33:45.846611651] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:33:45.846612294] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:33:45.846613189] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:33:45.846613892] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:33:45.846622477] auto slab for n=1144 slots=3 k=16: 197
+[2026-12-06 22:33:52.125451496] footprint n=1144 stream slab=197 slots=3 k=16: 11.94 GB host (fields 12.04 GB), 7.22 GB device
+[2026-12-06 22:33:55.164536847] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 0: 94.973 ms/step, 189.2 GB/s (49% of peak), wall 94.971 ms/step
+[2026-12-06 22:33:58.203170303] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 1: 94.958 ms/step, 189.2 GB/s (49% of peak), wall 94.956 ms/step
+[2026-12-06 22:34:02.669245051] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 2: 94.975 ms/step, 189.2 GB/s (49% of peak), wall 94.973 ms/step, error 3.62e-06
+### [4/4] n=1144 stream auto slab k32 22:34:03
+[2026-12-06 22:34:03.630588488] ==== Tessera | CUDA backend ====
+[2026-12-06 22:34:03.630612692] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:34:03.630614693] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:34:03.630615693] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:34:03.630616526] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:34:03.630626544] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:34:03.630627404] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:34:03.630628279] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:34:03.630629149] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:34:03.630629920] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:34:03.630638406] auto slab for n=1144 slots=3 k=32: 165
+[2026-12-06 22:34:11.559718176] footprint n=1144 stream slab=165 slots=3 k=32: 11.94 GB host (fields 12.04 GB), 7.22 GB device
+[2026-12-06 22:34:13.888461701] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 0: 72.774 ms/step, 246.9 GB/s (64% of peak), wall 72.773 ms/step
+[2026-12-06 22:34:16.216074377] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 1: 72.738 ms/step, 247.0 GB/s (64% of peak), wall 72.737 ms/step
+[2026-12-06 22:34:19.871552115] [cuda/pinned - block3d] n=1144 (12.04 GB, exceeds GPU memory) rep 2: 72.741 ms/step, 247.0 GB/s (64% of peak), wall 72.739 ms/step, error 3.62e-06
+### [profile] nsys n=1076 k=1 22:34:20
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+[2026-12-06 22:34:21.745559602] ==== Tessera | CUDA backend ====
+[2026-12-06 22:34:21.745585628] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:34:21.745587672] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:34:21.745588674] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:34:21.745589540] VRAM                : 7.66 GB total, 7.46 GB free
+[2026-12-06 22:34:21.745599801] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:34:21.745600699] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:34:21.745601310] Largest in-VRAM grid: 998^3 interior cells (2 x float32 fields)
+[2026-12-06 22:34:21.745602365] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:34:21.745603082] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:34:21.745611787] auto slab for n=1076 slots=3 k=1: 256
+[2026-12-06 22:34:26.326277561] footprint n=1076 stream slab=256 slots=3 k=1: 10.49 GB host (fields 10.02 GB), 7.20 GB device
+[2026-12-06 22:34:43.870180995] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 877.211 ms/step, 17.0 GB/s (4% of peak), wall 877.194 ms/step
+[2026-12-06 22:35:02.670908010] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 877.240 ms/step, 17.0 GB/s (4% of peak), wall 877.224 ms/step, error 1.84e-06
+Importer error status: The importer binary and its dependencies were not found.
+Unable to retrieve the importer version: skipping importation of the QDSTRM file.
+Generating '/tmp/nsys-report-1cd8.qdstrm'
+Generated:
+    /home/daniel/Dev/Tessera/tools/results/cuda_tb1/nsys/n1076-k1.qdstrm
+Processing [0%                                                                 ]Processing [1%                                                                 ]Processing [2%                                                                 ]Processing [===========================46%                                     ]Processing [===================================57%                             ]Processing [=========================================67%                       ]Processing [==========================================68%                      ]Processing [===========================================69%                     ]Processing [===========================================70%                     ]Processing [============================================71%                    ]Processing [=============================================72%                   ]Processing [=============================================73%                   ]Processing [==============================================74%                  ]Processing [===============================================75%                 ]Processing [===============================================76%                 ]Processing [================================================77%                ]Processing [=================================================78%               ]Processing [=================================================79%               ]Processing [==================================================80%              ]Processing [===================================================81%             ]Processing [===================================================82%             ]Processing [====================================================83%            ]Processing [=====================================================84%           ]Processing [=====================================================85%           ]Processing [======================================================86%          ]Processing [=======================================================87%         ]Processing [=======================================================88%         ]Processing [========================================================89%        ]Processing [===============================================================100%]
+Saved report file to "/home/daniel/Dev/Tessera/tools/results/cuda_tb1/nsys/n1076-k1.nsys-rep"
+n1076-k1.nsys-rep: window 18423.0 ms (trace after the first 50%)
+  upload    busy  90.3%    12.69 GB/s while busy,  11.46 GB/s averaged
+  download  busy  49.8%    11.45 GB/s while busy,   5.70 GB/s averaged
+  kernel    busy   5.1%
+  upload and download at once: 40.1% of the window
+  upload gaps > 0.1 ms: 20, 1707.8 ms in total (9.3%), median 85.39 ms
+  busiest: upload
+### [profile] nsys n=1076 k=8 22:35:04
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+[2026-12-06 22:35:06.072472590] ==== Tessera | CUDA backend ====
+[2026-12-06 22:35:06.072502428] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:35:06.072504689] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:35:06.072505723] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:35:06.072506600] VRAM                : 7.66 GB total, 7.46 GB free
+[2026-12-06 22:35:06.072517939] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:35:06.072518885] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:35:06.072519535] Largest in-VRAM grid: 998^3 interior cells (2 x float32 fields)
+[2026-12-06 22:35:06.072520934] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:35:06.072521684] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:35:06.072530961] auto slab for n=1076 slots=3 k=8: 242
+[2026-12-06 22:35:11.336426104] footprint n=1076 stream slab=242 slots=3 k=8: 10.49 GB host (fields 10.02 GB), 7.20 GB device
+[2026-12-06 22:35:15.117558013] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 157.549 ms/step, 94.9 GB/s (25% of peak), wall 157.546 ms/step
+[2026-12-06 22:35:20.070666487] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 157.497 ms/step, 94.9 GB/s (25% of peak), wall 157.494 ms/step, error 2.25e-06
+Importer error status: The importer binary and its dependencies were not found.
+Unable to retrieve the importer version: skipping importation of the QDSTRM file.
+Generating '/tmp/nsys-report-fabd.qdstrm'
+Generated:
+    /home/daniel/Dev/Tessera/tools/results/cuda_tb1/nsys/n1076-k8.qdstrm
+Processing [0%                                                                 ]Processing [4%                                                                 ]Processing [===8%                                                              ]Processing [=============24%                                                   ]Processing [=======================40%                                         ]Processing [========================41%                                        ]Processing [=========================42%                                       ]Processing [=========================43%                                       ]Processing [==========================44%                                      ]Processing [===========================45%                                     ]Processing [===========================46%                                     ]Processing [============================47%                                    ]Processing [=============================48%                                   ]Processing [=============================49%                                   ]Processing [==============================50%                                  ]Processing [===============================51%                                 ]Processing [===============================52%                                 ]Processing [================================53%                                ]Processing [=================================54%                               ]Processing [========================================================89%        ]Processing [===============================================================100%]
+Saved report file to "/home/daniel/Dev/Tessera/tools/results/cuda_tb1/nsys/n1076-k8.nsys-rep"
+n1076-k8.nsys-rep: window 5031.0 ms (trace after the first 50%)
+  upload    busy  71.7%    11.41 GB/s while busy,   8.18 GB/s averaged
+  download  busy  67.0%    11.87 GB/s while busy,   7.95 GB/s averaged
+  kernel    busy  29.7%
+  upload and download at once: 38.7% of the window
+  upload gaps > 0.1 ms: 7, 1076.9 ms in total (21.4%), median 9.09 ms
+  busiest: upload
+### [profile] nsys n=1076 k=32 22:35:22
+WARNING: CPU IP/backtrace sampling not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+WARNING: CPU context switch tracing not supported, disabling.
+Try the 'nsys status --environment' command to learn more.
+
+[2026-12-06 22:35:23.306746591] ==== Tessera | CUDA backend ====
+[2026-12-06 22:35:23.306775883] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:35:23.306777815] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:35:23.306778894] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:35:23.306780086] VRAM                : 7.66 GB total, 7.46 GB free
+[2026-12-06 22:35:23.306790875] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:35:23.306791856] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:35:23.306792561] Largest in-VRAM grid: 998^3 interior cells (2 x float32 fields)
+[2026-12-06 22:35:23.306793606] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-06 22:35:23.306794377] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:35:23.306803739] auto slab for n=1076 slots=3 k=32: 194
+[2026-12-06 22:35:30.151442470] footprint n=1076 stream slab=194 slots=3 k=32: 10.49 GB host (fields 10.02 GB), 7.20 GB device
+[2026-12-06 22:35:32.122934125] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 0: 61.610 ms/step, 242.6 GB/s (63% of peak), wall 61.609 ms/step
+[2026-12-06 22:35:35.318016408] [cuda/pinned - block3d] n=1076 (10.02 GB, exceeds GPU memory) rep 1: 61.581 ms/step, 242.8 GB/s (63% of peak), wall 61.580 ms/step, error 4.03e-06
+Importer error status: The importer binary and its dependencies were not found.
+Unable to retrieve the importer version: skipping importation of the QDSTRM file.
+Generating '/tmp/nsys-report-f317.qdstrm'
+Generated:
+    /home/daniel/Dev/Tessera/tools/results/cuda_tb1/nsys/n1076-k32.qdstrm
+Processing [0%                                                                 ]Processing [1%                                                                 ]Processing [3%                                                                 ]Processing [=========19%                                                       ]Processing [====================35%                                            ]Processing [=====================36%                                           ]Processing [=====================37%                                           ]Processing [======================38%                                          ]Processing [=======================39%                                         ]Processing [=======================40%                                         ]Processing [========================41%                                        ]Processing [=========================42%                                       ]Processing [=====================================================85%           ]Processing [===============================================================100%]
+Saved report file to "/home/daniel/Dev/Tessera/tools/results/cuda_tb1/nsys/n1076-k32.nsys-rep"
+n1076-k32.nsys-rep: window 3930.0 ms (trace after the first 50%)
+  upload    busy  59.2%    10.68 GB/s while busy,   6.32 GB/s averaged
+  download  busy  41.9%    12.15 GB/s while busy,   5.09 GB/s averaged
+  kernel    busy  83.2%
+  upload and download at once: 9.7% of the window
+  upload gaps > 0.1 ms: 7, 1125.0 ms in total (28.6%), median 103.70 ms
+  busiest: kernel
+[2026-12-06 22:35:37.765355778] ==== Tessera | CUDA backend ====
+[2026-12-06 22:35:37.765381948] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-06 22:35:37.765383724] Driver / runtime    : 13.2 / 12.4
+[2026-12-06 22:35:37.765384777] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-06 22:35:37.765385646] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-06 22:35:37.765396555] Peak DRAM bandwidth : 384 GB/s
+[2026-12-06 22:35:37.765397592] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-06 22:35:37.765398242] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-06 22:35:37.765399231] Buffer memory       : device (VRAM only, cudaMalloc; capped by free VRAM)
+[2026-12-06 22:35:37.765399887] Kernel tunables     : TILE 64x8, TILE_Z_CHUNK 128, BLOCK3D 32x1x16
+[2026-12-06 22:35:38.175999875] copy_stream   0.25 GB/buffer: median  357.8 GB/s [min  357.1, max  358.0] ok
+[2026-12-06 22:35:39.823083990] copy_stream   1.00 GB/buffer: median  357.4 GB/s [min  356.9, max  357.6] ok
+[2026-12-06 22:35:43.103789945] copy_stream   2.00 GB/buffer: median  358.2 GB/s [min  358.0, max  358.3] ok
+[2026-12-06 22:35:49.703373686] copy_stream   4.00 GB/buffer: median  356.9 GB/s [min  356.7, max  357.1] ok
+[2026-12-06 22:35:50.423732082] update_stream 0.25 GB/buffer: median  359.7 GB/s [min  359.3, max  360.0] ok
+[2026-12-06 22:35:52.521979489] update_stream 1.00 GB/buffer: median  360.3 GB/s [min  360.0, max  360.5] ok
+[2026-12-06 22:35:56.733486214] update_stream 2.00 GB/buffer: median  360.4 GB/s [min  360.3, max  360.5] ok
+[2026-12-06 22:36:05.169722252] update_stream 4.00 GB/buffer: median  360.4 GB/s [min  360.3, max  360.5] ok

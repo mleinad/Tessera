@@ -1,0 +1,841 @@
+Start (ns),Duration (ns),CorrId,GrdX,GrdY,GrdZ,BlkX,BlkY,BlkZ,Reg/Trd,StcSMem (MB),DymSMem (MB),Bytes (MB),Throughput (MB/s),SrcMemKd,DstMemKd,Device,Ctx,GreenCtx,Strm,Name
+3087243319,92874376,153,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+3180119647,93004836,154,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+3273191778,10613873,156,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+3273202241,95574172,158,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+3283813427,108173044,157,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+3368778429,94805521,159,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+3463585806,95614234,163,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+3463589453,10607250,161,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+3474211454,107793375,162,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+3559202152,94999115,164,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+3654203219,94745587,168,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+3654217011,10625905,166,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+3664855459,107662595,167,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+3748950950,94149572,169,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+3843101994,19799659,173,,,,,,,,,,251.010,12550.507,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+3843105706,10600913,171,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+3853713531,95153672,172,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+3862903765,19337977,174,,,,,,,,,,241.713,12327.387,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+3882247790,2192129,176,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+3948868834,18399092,177,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+3967284406,94707373,189,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+4061992931,94408210,190,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+4156402614,94592237,194,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+4156413717,10619000,192,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+4167043468,107871291,193,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+4250996931,93828739,195,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+4344827686,94639884,199,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+4344829478,10618839,197,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+4355453949,107891226,198,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+4439469682,93863714,200,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+4533335508,94137434,204,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+4533335892,10641718,202,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+4543984362,107802205,203,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+4627475022,93207156,205,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+4720683650,19598044,209,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+4720684162,10609911,207,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+4731299481,95140798,208,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+4740283902,19122954,210,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+4759413576,2192739,212,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+4826441847,18417470,213,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+4844921779,94257303,225,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+4939180266,94315317,226,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+5033497055,94622700,230,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+5033503903,10616311,228,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+5044129494,107869498,229,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+5128121803,93869474,231,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+5221993165,94606285,235,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+5221995021,10623927,233,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+5232627108,107849979,234,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+5316601530,93772804,236,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+5410376478,94106171,240,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+5410380670,10633495,238,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+5421028949,107817340,239,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+5504484697,93238068,241,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+5597724397,19625147,245,,,,,,,,,,251.010,12550.507,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+5597728685,10608503,243,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+5608348196,95137566,244,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+5617351592,19124362,246,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+5636482962,2195874,248,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+5703487362,18421726,249,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+5721922655,94558671,261,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+5816482829,94428466,262,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+5910912799,94602766,266,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+5910921919,10612056,264,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+5921539927,107846170,265,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+6005517709,93867187,267,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+6099386752,94633755,271,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+6099387488,10620726,269,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+6110014805,107836552,270,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+6194022427,93782834,272,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+6287807213,94112298,276,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+6287810638,10634452,274,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+6298449794,107817800,275,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+6381921687,93159428,277,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+6475082587,19598905,281,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+6475085691,10613526,279,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+6485704304,95123437,280,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+6494683476,19133510,282,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+6513823610,2192866,284,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+6580829341,18402235,285,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+6599246327,94495903,297,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+6693743734,94591324,298,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+6788336498,94599963,302,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+6788346449,10609686,300,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+6798971015,107861575,301,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+6882938477,93931023,303,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+6976871132,94643482,307,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+6976873468,10611893,305,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+6987494257,107860903,306,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+7071516630,93839889,308,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+7165358727,94134377,312,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+7165366247,10633109,310,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+7176007612,107811208,311,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+7259495184,93282369,313,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+7352778992,19581786,317,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+7352783696,10609142,315,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+7363404294,95135372,316,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+7372362794,19125766,318,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+7391496976,2191682,320,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+7458541266,18406459,321,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+7476972972,94427328,333,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+7571401837,94183335,334,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+7665587060,94601883,338,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+7665594452,10610869,336,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+7676209673,107856615,337,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+7760190991,93946638,339,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+7854139070,94612059,343,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+7854141341,10619830,341,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+7864774930,107852071,342,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+7948753241,93791066,344,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+8042546227,94121576,348,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+8042551187,10627388,346,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+8053189199,107808177,347,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+8136669851,93267328,349,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+8229938683,19597606,353,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+8229942107,10617341,351,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+8240566872,95133932,352,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+8249538337,19112980,354,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+8268656468,2192452,356,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+8335702436,18407783,357,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+8354126027,94545532,369,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+8448673096,94532893,370,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+8543207845,94654778,374,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+8543219492,10617309,372,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+8553841249,107844752,373,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+8637864735,93887246,375,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+8731753550,94642810,379,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+8731755789,10631965,377,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+8742399113,107833904,378,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+8826398536,93825936,380,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+8920225944,94119081,384,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+8920233208,10631260,382,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+8930871252,107793649,383,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+9014347105,93363741,385,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+9107712254,19607782,389,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+9107716286,10607805,387,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+9118335003,95174379,388,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+9127322244,19114707,390,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+9146445079,2193636,392,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+9213511110,18415751,393,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+9231943212,94347587,405,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+9326291919,94111753,406,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+9420405143,94581756,410,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+9420410679,10619453,408,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+9431041492,107793169,409,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+9514989043,93863344,411,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+9608853827,94575836,415,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+9608854275,10610941,413,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+9619480639,107746451,414,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+9703431711,93840144,416,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+9797274351,94107817,420,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+9797277487,10629628,418,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+9807911563,107729907,419,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+9891384312,93296511,421,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+9984682391,19595590,425,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+9984684727,10594237,423,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+9995280788,95051661,424,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+10004280029,19129427,426,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+10023412528,2194404,428,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+10090334081,18388337,429,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+10108735762,94283088,441,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+10203020354,94267825,442,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+10297289811,94638406,446,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+10297296915,10604399,444,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+10307909890,107765902,445,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+10391930265,93874204,447,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+10485806325,94623175,451,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+10485808053,10621231,449,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+10496433796,107761966,450,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+10580431579,93899740,452,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+10674332951,94103638,456,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+10674336311,10630223,454,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+10684974982,107717615,455,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+10768438733,93338091,457,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+10861778296,19567535,461,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+10861784408,10613711,459,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+10872410119,95047579,460,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+10881347847,19123611,462,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+10900475138,2195809,464,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+10967459297,18388177,465,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+10985861714,94605159,477,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+11080468345,94357838,478,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+11174827655,94577736,482,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+11174837159,10621871,480,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+11185465590,107766158,481,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+11269407407,93908507,483,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+11363317578,94627527,487,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+11363319370,10610192,485,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+11373937018,107752366,486,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+11457947121,93888155,488,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+11551837772,94106550,492,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+11551840108,10629808,490,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+11562475387,107706416,491,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+11645946338,93294412,493,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+11739242191,19577902,497,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+11739246191,10610031,495,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+11749866942,95037787,496,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+11758822205,19103612,498,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+11777936057,2191745,500,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+11844906329,18388752,501,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+11863311305,94272497,513,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+11957585305,94395028,514,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+12051981741,94608111,518,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+12051989357,10622135,516,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+12062620548,107738849,517,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+12146591964,93977281,519,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+12240570909,94624622,523,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+12240572765,10613655,521,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+12251202836,107732641,522,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+12335197611,93868772,524,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+12429068207,94118845,528,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+12429073135,10623159,526,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+12439701702,107706210,527,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+12523189164,93192566,529,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+12616383170,19595325,533,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+12616384994,10609272,531,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+12626999610,95042083,532,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+12635980511,19115754,534,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+12655106601,2192259,536,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+12722043261,18388446,537,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+12740460698,94338871,549,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+12834801105,94208155,550,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+12929010731,94563633,554,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+12929017867,10617048,552,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+12939643843,107765280,553,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+13023576412,93878371,555,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+13117456735,94615087,559,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+13117458527,10619896,557,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+13128094870,107764416,558,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+13212074030,93856164,560,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+13305932114,94129212,564,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+13305939794,10627991,562,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+13316573993,107768608,563,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+13400063438,93236406,565,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+13493301476,19580285,569,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+13493305060,10603799,567,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+13503913435,95071171,568,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+13512883905,19130410,570,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+13532021419,2190947,572,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+13598986206,18413918,573,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+13617412699,94166780,585,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+13711581015,94264504,586,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+13805847087,94701229,590,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+13805854767,10624407,588,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+13816489126,107861565,589,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+13900550460,93969377,591,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+13994521308,94618060,595,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+13994524733,10615319,593,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+14005145364,107815514,594,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+14089141384,93910236,596,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+14183053828,94133525,600,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+14183060836,10631350,598,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+14193700794,107792887,599,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+14277189529,93265934,601,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+14370456903,19573820,605,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+14370458246,10614103,603,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+14381078205,95134169,604,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+14390032739,19122856,606,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+14409162475,2194915,608,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+14476214007,18402940,609,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+14494630003,94351215,621,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+14588982338,94117878,622,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+14683101848,94604552,626,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+14683108440,10612214,624,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+14693734190,107850357,625,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+14777708448,93971866,627,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+14871682362,94650598,631,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+14871684154,10618262,629,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+14882305424,107839926,630,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+14966335008,93825182,632,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+15060162270,94115798,636,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+15060168638,10627094,634,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+15070815604,107819030,635,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+15154280212,93153808,637,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+15247435652,19592412,641,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+15247443620,10614455,639,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+15258064795,95106778,640,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+15267030208,19117321,642,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+15286157065,2191330,644,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+15353173237,18407836,645,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+15371595665,94514059,657,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+15466111004,94403661,658,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+15560516457,94678726,662,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+15560522249,10612535,660,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+15571145088,107860341,661,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+15655197231,93853245,663,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+15749051948,94597161,667,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+15749054412,10610327,665,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+15759676227,107799703,666,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+15843651157,93820606,668,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+15937473779,94085046,672,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+15937474994,10622839,670,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+15948112073,107747224,671,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+16031560873,93224837,673,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+16124787214,19592281,677,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+16124790606,10616982,675,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+16135413411,95045743,676,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+16144381639,19115846,678,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+16163500781,2193507,680,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+16230460754,18390011,681,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+16248865132,94336291,693,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+16343202927,94076201,694,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+16437280568,94542397,698,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+16437288024,10617589,696,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+16447921837,107766889,697,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+16531825109,93932846,699,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+16625759427,94599419,703,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+16625762339,10619253,701,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+16636392216,107760809,702,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+16720360894,93907982,704,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+16814270349,94110760,708,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+16814273260,10629877,706,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+16824919841,107727946,707,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+16908383093,93318271,709,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+17001702837,19611832,713,,,,,,,,,,251.010,12550.507,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+17001706228,10618197,711,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+17012331433,95030639,712,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+17021316685,19114982,714,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+17040441011,2193026,716,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+17107363672,18416314,717,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+17125793714,94273188,729,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+17220068470,94337219,730,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+17314407512,94664538,734,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+17314414712,10611958,732,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+17325031822,107766600,733,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+17409074226,93904527,735,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+17502980640,94647834,739,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+17502988096,10621109,737,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+17513610645,107749578,738,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+17597630586,93868016,740,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+17691500746,94098601,744,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+17691508489,10631861,742,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+17702148126,107715018,743,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+17785601523,93329342,745,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+17878932369,19601433,749,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+17878938257,10602966,747,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+17889548647,95045102,748,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+17898535818,19121382,750,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+17917661776,2194434,752,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+17984595349,18388219,753,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+18002997648,94349990,765,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+18097349142,94170706,766,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+18191521320,94574663,770,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+18191524776,10617143,768,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+18202149022,107742775,769,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+18286098159,93851100,771,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+18379950699,94613062,775,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+18379952907,10618678,773,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+18390586945,107731511,774,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+18474565841,93856539,776,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+18568424300,94108116,780,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+18568427116,10644918,778,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+18579082146,107710135,779,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+18662534432,93203278,781,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+18755739182,19589083,785,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+18755743374,10604663,783,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+18766351269,95039194,784,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+18775330281,19108425,786,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+18794449490,2195490,788,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+18861392063,18388189,789,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+18879793148,94460362,801,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+18974255014,94456298,802,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+19068712720,94584231,806,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+19068721616,10617175,804,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+19079346630,107786678,805,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+19163298967,93849020,807,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+19257149459,94599430,811,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+19257152403,10612087,809,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+19267769162,107806196,810,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+19351750969,93820029,812,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+19445573270,94107252,816,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+19445580566,10621494,814,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+19456216715,107759862,815,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+19539682602,93184238,817,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+19632868312,19595483,821,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+19632869880,10618454,819,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+19643493230,95084409,820,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+19652465875,19112873,822,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+19671589468,2192930,824,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+19738579239,18396285,825,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+19756987780,94623270,837,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+19851612169,94413868,838,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+19946027509,94597383,842,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+19946037493,10609975,840,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+19956654028,107807796,841,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+20040626972,93874492,843,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+20134503448,94634087,847,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+20134505336,10615159,845,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+20145137742,107837206,846,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+20229139583,93814718,848,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+20322956477,94171412,852,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+20322964253,10617335,850,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+20333587411,107806423,851,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+20417130065,93260270,853,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+20510391775,19609211,857,,,,,,,,,,251.010,12550.507,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+20510392831,10620118,855,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+20521021301,95129114,856,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+20530003002,19119113,858,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+20549129826,2192195,860,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+20616151983,18420444,861,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+20634584875,94493067,873,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+20729079350,94467756,874,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+20823549058,94646311,878,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+20823560609,10618551,876,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+20834200919,107844182,877,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+20918197384,93926299,879,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+21012125539,94627400,883,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+21012133667,10619063,881,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+21022758458,107884852,882,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+21106754955,93885468,884,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+21200642727,94134197,888,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+21200644231,10634710,886,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+21211291197,107826038,887,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+21294779036,93233646,889,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+21388014314,19594492,893,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+21388015114,10617176,891,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+21398643041,95163545,892,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+21407610822,19121513,894,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+21426742734,2193603,896,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+21493808153,18420125,897,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+21512241654,94342255,909,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+21606585445,94177812,910,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+21700765273,94564361,914,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+21700765657,10616310,912,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+21711382960,107805014,913,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+21795331618,93806622,915,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+21889140288,94559850,919,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+21889145824,10614967,917,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+21899766007,107782583,918,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+21983702185,93772768,920,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+22077477193,94080275,924,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+22077487496,10629885,922,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+22088133316,107734944,923,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+22171559516,93184014,925,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+22264744969,19566634,929,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+22264747690,10600286,927,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+22275359239,95041595,928,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+22284313715,19113813,930,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+22303436584,2192132,932,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+22370402434,18388201,933,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+22388849930,94386348,945,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+22483237751,94432619,946,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+22577672514,94590502,950,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+22577673217,10615839,948,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+22588299583,107757631,949,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+22672265096,93942041,951,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+22766208609,94624582,955,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+22766209313,10608350,953,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+22776830782,107756512,954,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+22860835335,93870458,956,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+22954708097,94118804,960,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+22954712289,10630814,958,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+22965365278,107713441,959,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+23048828885,93338185,961,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+23142168542,19593801,965,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+23142172062,10608094,963,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+23152791644,95047322,964,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+23161764518,19114966,966,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+23180887420,2192228,968,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+23247840694,18388234,969,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+23266246847,94608743,981,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+23360856710,94451818,982,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+23455310544,94570247,986,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+23455322416,10615710,984,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+23465950893,107749632,985,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+23549882871,93887515,987,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+23643771857,94542249,991,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+23643773810,10625629,989,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+23654409711,107743039,990,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+23738316154,93891450,992,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+23832209396,94089909,996,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+23832216883,10633022,994,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+23842860561,107710304,995,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+23926301480,93346505,997,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+24019649457,19595209,1001,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+24019656689,10608478,999,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+24030270191,95051115,1000,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+24039246682,19109461,1002,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+24058360751,2195364,1004,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+24125322938,18407763,1005,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+24143770284,94193056,1017,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+24237964428,94309341,1018,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+24332275209,94624693,1022,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+24332281033,10624433,1020,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+24342911482,107732990,1021,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+24426901949,93904873,1023,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+24520808294,94609461,1027,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+24520811622,10620529,1025,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+24531436343,107741598,1026,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+24615419835,93861962,1028,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+24709283460,94117443,1032,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+24709290276,10616657,1030,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+24719914741,107708415,1031,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+24803403175,93228732,1033,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+24896633379,19571697,1037,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+24896635363,10607025,1035,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+24907246292,95067560,1036,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+24916207188,19125471,1038,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+24935338386,2195874,1040,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+25002315483,18392084,1041,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+25020739246,94360283,1053,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+25115100618,94048804,1054,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+25209150894,94567958,1058,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+25209157358,10627313,1056,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+25219797598,107795805,1057,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+25303720996,93848746,1059,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+25397571214,94581590,1063,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+25397574382,10612593,1061,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+25408192767,107789149,1062,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+25492154948,93810731,1064,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+25585967215,94097603,1068,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+25585969455,10637712,1066,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+25596613791,107742398,1067,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+25680066866,93222076,1069,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+25773290574,19578961,1073,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+25773293614,10615313,1071,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+25783916415,95134277,1072,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+25792871519,19115871,1074,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+25811990654,2192385,1076,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+25879052292,18410003,1077,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+25897478710,94286815,1089,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+25991767188,94265855,1090,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+26086034611,94618501,1094,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+26086037971,10616369,1092,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+26096660324,107782171,1093,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+26180655224,93910302,1095,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+26274567382,94598540,1099,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+26274567510,10613688,1097,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+26285189997,107776891,1098,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+26369167937,93877536,1100,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+26463047457,94088537,1104,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+26463052993,10629142,1102,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+26473690871,107740028,1103,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+26557138106,93220722,1105,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+26650360300,19567613,1109,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+26650362796,10610359,1107,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+26660976387,95069950,1108,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+26669930089,19110634,1110,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+26689046354,2192387,1112,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+26756048033,18402526,1113,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+26774464990,94704169,1125,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+26869170438,94474095,1126,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+26963646005,94592684,1130,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+26963656725,10625719,1128,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+26974297451,107807450,1129,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+27058240769,93924478,1131,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+27152166719,94610570,1135,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+27152172414,10604216,1133,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+27162792533,107824282,1134,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+27246779337,93783106,1136,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+27340564235,94077594,1140,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+27340567595,10630615,1138,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+27351220289,107760028,1139,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+27434643909,93305648,1141,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+27527951092,19591357,1145,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+27527955572,10611544,1143,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+27538571435,95075934,1144,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+27547544593,19115881,1146,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+27566668858,2192355,1148,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+27633648937,18422141,1149,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+27652085414,94389777,1161,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+27746476727,94549708,1162,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+27841028291,94596108,1166,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+27841038243,10621495,1164,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+27851666298,107779259,1165,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+27935626479,93961821,1167,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+28029590316,94622987,1171,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+28029592844,10618231,1169,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+28040229762,107810523,1170,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+28124215191,93860067,1172,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+28218078010,94101660,1176,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+28218084602,10626903,1174,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+28228719377,107719232,1175,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+28312181718,93219445,1177,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+28405402635,19569374,1181,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+28405403659,10606424,1179,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+28416016291,95031138,1180,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+28424974153,19129161,1182,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+28444106866,2194179,1184,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+28511049029,18388254,1185,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+28529451523,94342197,1197,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+28623795321,94247160,1198,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+28718043953,94583918,1202,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+28718050928,10621752,1200,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+28728673320,107766814,1201,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+28812629887,93962369,1203,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+28906593919,94626798,1207,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+28906595744,10618711,1205,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+28917219927,107753119,1206,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+29001222797,93858243,1208,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+29095083504,94113532,1212,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+29095087472,10631543,1210,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+29105735143,107707136,1211,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+29189199052,93306803,1213,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+29282507326,19605981,1217,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+29282509918,10611128,1215,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+29293124502,95058850,1216,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+29302115355,19108810,1218,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+29321234629,2192611,1220,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+29388184952,18388318,1221,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+29406587222,94531472,1233,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+29501120230,94623758,1234,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+29595745460,94633101,1238,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+29595751860,10611959,1236,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+29606379211,107753983,1237,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+29690380673,93942401,1239,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+29784325154,94617742,1243,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+29784325538,10615063,1241,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+29794959193,107754367,1242,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+29878944976,93907617,1244,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+29972854609,94080157,1248,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+29972859217,10620888,1246,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+29983486664,107714049,1247,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+30066937582,93159222,1249,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+30160098276,19582301,1253,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+30160101540,10616887,1251,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+30170727003,95047392,1252,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+30179682593,19120554,1254,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+30198810890,2192547,1256,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+30265775995,18388255,1257,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+30284178425,94390451,1269,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+30378570156,94226520,1270,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+30472798308,94584301,1274,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+30472802051,10617848,1272,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+30483423675,107742430,1273,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+30567384529,93947167,1275,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+30661333168,94607405,1279,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+30661334992,10618040,1277,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+30671958183,107736479,1278,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+30755943325,93847842,1280,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+30849792607,94093819,1284,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+30849794431,10621015,1282,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+30860418518,107772253,1283,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+30943888858,93302865,1285,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+31037193195,19613564,1289,,,,,,,,,,251.010,12550.507,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+31037196683,10605368,1287,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+31047807779,95072448,1288,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+31056808839,19116586,1290,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+31075928369,2189859,1292,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+31142881859,18411101,1293,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+31161304768,94273206,1305,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+31255579734,94350676,1306,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+31349931882,94646252,1310,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+31349938890,10618679,1308,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+31360572641,107801308,1309,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+31444580182,93947487,1311,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+31538529301,94624972,1315,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+31538534965,10622007,1313,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+31549172844,107823771,1314,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+31633156353,93871042,1316,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+31727029027,94098459,1320,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+31727035811,10615735,1318,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+31737666074,107783292,1319,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+31821129566,93323824,1321,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+31914454894,19578301,1325,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+31914459438,10617943,1323,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+31925085829,95065280,1324,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+31934035243,19124298,1326,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+31953165717,2192515,1328,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+32020152741,18392222,1329,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+32038559619,94439250,1341,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+32133000341,94193977,1342,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+32227196174,94573135,1346,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+32227202990,10630295,1344,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+32237847173,107789469,1345,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+32321771357,93853795,1347,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+32415626784,94620685,1351,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+32415627904,10612759,1349,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+32426248919,107779486,1350,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+32510249581,93743462,1352,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+32603995411,94116444,1356,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+32603997779,10624439,1354,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+32614638602,107738911,1355,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+32698113967,93172982,1357,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+32791288389,19574653,1361,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+32791293477,10605527,1359,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+32801911004,95060161,1360,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+32810865090,19112618,1362,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+32829987308,2194179,1364,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+32896972861,18394303,1365,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+32915379099,94261240,1377,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+33009641459,94337525,1378,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+33103980456,94626638,1382,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+33103984616,10618776,1380,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+33114616511,107797918,1381,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+33198609141,93867907,1383,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+33292478936,94621614,1387,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+33292481240,10608344,1385,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+33303095792,107800221,1386,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+33387102598,93872066,1388,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+33480976552,94076573,1392,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+33480985448,10619319,1390,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+33491615199,107737535,1391,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+33575055205,93279059,1393,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+33668335704,19593276,1397,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+33668337111,10610520,1395,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+33678950383,95073249,1396,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+33687931028,19112907,1398,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+33707048510,2193027,1400,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+33774025200,18390270,1401,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+33792429262,94440883,1413,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+33886871617,94146234,1414,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+33981019323,94597103,1418,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+33981021083,10623096,1416,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+33991650802,107768383,1417,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+34075618538,93834661,1419,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+34169454671,94616401,1423,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+34169456527,10627927,1421,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+34180089190,107739684,1422,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+34264073312,93862310,1424,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+34357937958,94108672,1428,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+34357945158,10630072,1426,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+34368587741,107710469,1427,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+34452048678,93259671,1429,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+34545309821,19578750,1433,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+34545316413,10610264,1431,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+34555935860,95042758,1432,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+34564890747,19113355,1434,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+34584009382,2192643,1436,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+34650980282,18388543,1437,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+34669381913,94319033,1449,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+34763702611,94389495,1450,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+34858093578,94626385,1454,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+34858099914,10618072,1452,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+34868736961,107763107,1453,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+34952722043,93961092,1455,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+35046684607,94653104,1459,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+35046686623,10617687,1457,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+35057309366,107766275,1458,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+35141339727,93979683,1460,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+35235321394,94116927,1464,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+35235327890,10632279,1462,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+35245967561,107724996,1463,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+35329440401,93346165,1465,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+35422788070,19605469,1469,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+35422790310,10617016,1467,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+35433417213,95030950,1468,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+35442395587,19123211,1470,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+35461527310,2189955,1472,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+35528449731,18388256,1473,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+35546851330,94465269,1485,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+35641318136,94206428,1486,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+35735526068,94582739,1490,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+35735527572,10612696,1488,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+35746161292,107777890,1489,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+35830110919,93940388,1491,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+35924053003,94598354,1495,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+35924053355,10618231,1493,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+35934682370,107757891,1494,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+36018653501,93910117,1496,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+36112565090,94127595,1500,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+36112572737,10625976,1498,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+36123212217,107726590,1499,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+36206694797,93235758,1501,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+36299932219,19594025,1505,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+36299935611,10609150,1503,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+36310548953,95044926,1504,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+36319528292,19120438,1506,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+36338653178,2196452,1508,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+36405595447,18388234,1509,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+36423999168,94474189,1521,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+36518474829,94518699,1522,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+36612995544,94627657,1526,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+36613006296,10612638,1524,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+36623633942,107728323,1525,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+36707625249,93870397,1527,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+36801497630,94599273,1531,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+36801499646,10623102,1529,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+36812137148,107759170,1530,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+36896098983,93855678,1532,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+36989956133,94106839,1536,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+36989959781,10629342,1534,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+37000602722,107737859,1535,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+37084064988,93189583,1537,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+37177256203,19583402,1541,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+37177258475,10615902,1539,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+37187879305,95064733,1540,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+37196841781,19122518,1542,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+37215972938,2191045,1544,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+37282945606,18394250,1545,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+37301352303,94620521,1557,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+37395974360,94413807,1558,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+37490390054,94547595,1562,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+37490400870,10617662,1560,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+37501022724,107776546,1561,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+37584939729,93865533,1563,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+37678806734,94553195,1567,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+37678813454,10618846,1565,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+37689440236,107765506,1566,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+37773361913,93806463,1568,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+37867170872,94095735,1572,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+37867177720,10621822,1570,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+37877809845,107749283,1571,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+37961268687,93249966,1573,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+38054520093,19600905,1577,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+38054522973,10613406,1575,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+38065141211,95084077,1576,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+38074123046,19115926,1578,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+38093244604,2191300,1580,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+38160226889,18394014,1581,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+38178633831,94533009,1593,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+38273168344,94520370,1594,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+38367690538,94633422,1598,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+38367702153,10634135,1596,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+38378340800,107781696,1597,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+38462325976,93919458,1599,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+38556246842,94637199,1603,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+38556248538,10616792,1601,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+38566880466,107780095,1602,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+38650886217,93832804,1604,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+38744720685,94085118,1608,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+38744725997,10632087,1606,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+38755377156,107763040,1607,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+38838807787,93207190,1609,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+38932016449,19578270,1613,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+38932019425,10606552,1611,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+38942631033,95050883,1612,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+38951596895,19117226,1614,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+38970717513,2191395,1616,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+39037683516,18399646,1617,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+39056096154,94542737,1629,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+39150640619,94329239,1630,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+39244971714,94601711,1634,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+39244980322,10620087,1632,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+39255611609,107811038,1633,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+39339575569,93904099,1635,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+39433481748,94615247,1639,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+39433488084,10612439,1637,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+39444113419,107809087,1638,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]
+39528099139,93807781,1640,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Host-to-Device]
+39621908776,94120733,1644,,,,,,,,,,1199.271,11992.707,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+39621910952,10633303,1642,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,"wave_step_block3d(const float *, float *, WaveParams)"
+39632557727,107745280,1643,,,,,,,,,,1189.974,10709.766,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,16,[CUDA memcpy Device-to-Host]
+39716032485,93163575,1645,,,,,,,,,,1189.974,11899.740,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Host-to-Device]
+39809197532,19559647,1649,,,,,,,,,,251.010,12801.517,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+39809201628,10617816,1647,34,1076,16,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,"wave_step_block3d(const float *, float *, WaveParams)"
+39819828371,95092770,1648,,,,,,,,,,1189.974,11899.740,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,14,[CUDA memcpy Device-to-Host]
+39828759194,19116619,1650,,,,,,,,,,241.713,12569.101,Pinned,Device,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Host-to-Device]
+39847879077,2192290,1652,34,1076,4,32,1,16,20,0.000,0.000,,,,,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,"wave_step_block3d(const float *, float *, WaveParams)"
+39914922805,18399135,1653,,,,,,,,,,241.713,13052.527,Device,Pinned,NVIDIA GeForce RTX 3070 Ti Laptop GPU (0),1,,15,[CUDA memcpy Device-to-Host]

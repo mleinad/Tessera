@@ -1,0 +1,493 @@
+===== tiled 32x4: --tile-x=32 --tile-y=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (21ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x8x2: --block3d-y=8 --block3d-z=2
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (21ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== tiled 64x4: --tile-x=64 --tile-y=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (22ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== tiled 32x16: --tile-x=32 --tile-y=16
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (19ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== tiled 64x16: --tile-x=64 --tile-y=16
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (20ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x4x8: --block3d-y=4 --block3d-z=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (26ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x1x8: --block3d-y=1 --block3d-z=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (24ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== tiled 32x32: --tile-x=32 --tile-y=32
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (24ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== chunk 32x16-c128: --tile-x=32 --tile-y=16 --tile-z-chunk=128
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (20ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== tiled 64x8: --tile-x=64 --tile-y=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (21ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x2x4: --block3d-y=2 --block3d-z=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (23ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x2x2: --block3d-y=2 --block3d-z=2
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (21ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x8x4: --block3d-y=8 --block3d-z=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (21ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x8x1: --block3d-y=8 --block3d-z=1
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (20ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x1x4: --block3d-y=1 --block3d-z=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (22ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== tiled 32x8: --tile-x=32 --tile-y=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (21ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== chunk 32x16-c32: --tile-x=32 --tile-y=16 --tile-z-chunk=32
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (24ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== chunk 32x16-c64: --tile-x=32 --tile-y=16 --tile-z-chunk=64
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (21ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x4x1: --block3d-y=4 --block3d-z=1
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (21ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x4x2: --block3d-y=4 --block3d-z=2
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (25ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x2x16: --block3d-y=2 --block3d-z=16
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (26ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x2x8: --block3d-y=2 --block3d-z=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (22ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x4x4: --block3d-y=4 --block3d-z=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (22ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== block3d 32x1x16: --block3d-y=1 --block3d-z=16
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (20ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+===== chunk 32x16-c256: --tile-x=32 --tile-y=16 --tile-z-chunk=256
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (25ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (24ms).
+make: Entering directory '/home/daniel/Dev/Tessera/build'
+==== Building Tessera (release) ====
+Creating ../bin-int/linux-Release
+Creating ../bin/linux-Release
+Benchmark.cpp
+CudaBuffer.cpp
+CudaEngine.cpp
+CudaKernelLibrary.cpp
+CudaStreamer.cpp
+Simulator.cpp
+main.cpp
+nvcc wave_kernels.cu
+Linking Tessera
+make: Leaving directory '/home/daniel/Dev/Tessera/build'

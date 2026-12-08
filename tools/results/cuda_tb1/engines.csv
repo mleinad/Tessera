@@ -1,0 +1,4 @@
+label,window_ms,upload_busy_pct,upload_gbps_busy,download_busy_pct,download_gbps_busy,kernel_busy_pct,up_down_overlap_pct,upload_gap_pct,busiest
+n1076-k1,18423.0,90.3,12.69,49.8,11.45,5.1,40.1,9.3,upload
+n1076-k8,5031.0,71.7,11.41,67.0,11.87,29.7,38.7,21.4,upload
+n1076-k32,3930.0,59.2,10.68,41.9,12.15,83.2,9.7,28.6,kernel
