@@ -86,6 +86,19 @@ static int RunConfig(u32 n, KernelVariant v, const std::string& csv, const std::
 // over `slots` CUDA streams, k steps per transfer (CudaStreamer; 1 slot = level 1, k = 1 = no temporal blocking).
 // Same Benchmark rows as RunConfig: buffer_mode "pinned", kernel block3d, batch k (one streamer call
 // synchronises); the label records slab, slots and k.
+// Slab for `stream <n> 0`: the largest that fits in free VRAM with 10% to spare, as temporal blocking wants few
+// big slabs (redundant halo work ~k/slab; Shen et al. 2023: (chunk + halo * k) * streams <= device memory, and
+// more chunks than streams). Capped so there are at least slots + 1 slabs. Returns 0 if not even slab = k fits.
+static u32 AutoSlab(u32 n, u32 slots, u32 k) {
+    size_t free_vram = 0, total_vram = 0;
+    CUDA_CHECK(cudaMemGetInfo(&free_vram, &total_vram));
+    const double    plane_bytes = (double)(n + 2) * (n + 2) * sizeof(float);
+    const double    planes      = 0.9 * (double)free_vram / ((double)slots * 2.0 * plane_bytes); // per slot buffer
+    const long long fit         = (long long)planes - 2 * (long long)k;
+    const u32       slab        = (u32)std::min<long long>(fit, n / (slots + 1));
+    return fit >= (long long)k && slab >= k ? slab : 0;
+}
+
 static int RunStreamConfig(u32 n, u32 slab, u32 slots, u32 k, const std::string& csv, const std::string& label, u32 reps) {
     std::filesystem::create_directories("results");
 
@@ -266,7 +279,7 @@ int main(int argc, const char* argv[]) {
         log("--k > 1 needs --slots=2 or more (the write-back of a slab waits for the next slab's upload)");
         return 1;
     }
-    if (k > 1 && argc > 3 && std::strtoul(argv[3], nullptr, 10) < k) {
+    if (k > 1 && argc > 3 && std::strtoul(argv[3], nullptr, 10) != 0 && std::strtoul(argv[3], nullptr, 10) < k) { // 0 = auto
         log("--k={} needs a slab of at least {} planes", k, k);
         return 1;
     }
@@ -318,7 +331,14 @@ int main(int argc, const char* argv[]) {
 #if defined(TESSERA_BACKEND_CUDA)
     } else if (mode == "stream" && argc >= 4) {
         const u32 n    = (u32)std::strtoul(argv[2], nullptr, 10);
-        const u32 slab = (u32)std::strtoul(argv[3], nullptr, 10);
+        u32       slab = (u32)std::strtoul(argv[3], nullptr, 10);
+        if (n > 0 && slab == 0 && std::strcmp(argv[3], "0") == 0) {
+            slab = AutoSlab(n, slots, k);
+            log("auto slab for n={} slots={} k={}: {}", n, slots, k, slab == 0 ? std::string("none fits") : std::to_string(slab));
+            if (slab == 0) {
+                return 2; // skipped, like a point that doesn't fit
+            }
+        }
         if (n == 0 || slab == 0) {
             log("bad grid or slab size: {} {}", argv[2], argv[3]);
             status = 1;
@@ -339,7 +359,7 @@ int main(int argc, const char* argv[]) {
 #endif
     } else {
         log("usage: Tessera bandwidth | plan [kernel ...] | oocplan | run <n> <kernel> [csv] [label]");
-        log("       Tessera stream <n> <slab> [csv] [label] | streamcheck <n> <slab> <steps>   (CUDA only)");
+        log("       Tessera stream <n> <slab> [csv] [label] | streamcheck <n> <slab> <steps>   (CUDA only; stream slab 0 = auto)");
         log("option: --memory=device|managed   buffer memory for run/bandwidth (CUDA only, default device)");
         log("option: --reps=N                  timed repetitions for run/stream (default 10)");
         log("option: --k=N                     temporal blocking: steps per transfer for stream/streamcheck (default 1)");
