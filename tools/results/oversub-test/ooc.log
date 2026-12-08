@@ -1,0 +1,338 @@
+### n=498 (1 GB) managed: run 498 naive3d /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-managed --memory=managed 15:43:15
+[2026-12-05 15:43:16.196709524] ==== Tessera | CUDA backend ====
+[2026-12-05 15:43:16.196734278] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:43:16.196736192] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:43:16.196737182] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:43:16.196738084] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:43:16.196744649] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:43:16.196745581] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:43:16.196746224] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:43:16.196747283] Buffer memory       : managed (cudaMallocManaged; can oversubscribe)
+[2026-12-05 15:43:16.664820265] footprint n=498 naive3d: 0.18 GB (fields 1.00 GB)
+[2026-12-05 15:43:17.352002802] [cuda/managed - naive3d] n=498 (1.00 GB) rep 0: 4.433 ms/step, 334.4 GB/s (87% of peak), wall 4.433 ms/step
+[2026-12-05 15:43:18.039165340] [cuda/managed - naive3d] n=498 (1.00 GB) rep 1: 4.432 ms/step, 334.4 GB/s (87% of peak), wall 4.433 ms/step
+[2026-12-05 15:43:18.726391411] [cuda/managed - naive3d] n=498 (1.00 GB) rep 2: 4.433 ms/step, 334.3 GB/s (87% of peak), wall 4.434 ms/step
+[2026-12-05 15:43:19.413606686] [cuda/managed - naive3d] n=498 (1.00 GB) rep 3: 4.433 ms/step, 334.3 GB/s (87% of peak), wall 4.434 ms/step
+[2026-12-05 15:43:20.100685009] [cuda/managed - naive3d] n=498 (1.00 GB) rep 4: 4.432 ms/step, 334.4 GB/s (87% of peak), wall 4.433 ms/step
+[2026-12-05 15:43:20.787800042] [cuda/managed - naive3d] n=498 (1.00 GB) rep 5: 4.432 ms/step, 334.4 GB/s (87% of peak), wall 4.433 ms/step
+[2026-12-05 15:43:21.474956507] [cuda/managed - naive3d] n=498 (1.00 GB) rep 6: 4.432 ms/step, 334.4 GB/s (87% of peak), wall 4.433 ms/step
+[2026-12-05 15:43:22.162051382] [cuda/managed - naive3d] n=498 (1.00 GB) rep 7: 4.432 ms/step, 334.4 GB/s (87% of peak), wall 4.433 ms/step
+[2026-12-05 15:43:22.849188335] [cuda/managed - naive3d] n=498 (1.00 GB) rep 8: 4.432 ms/step, 334.4 GB/s (87% of peak), wall 4.433 ms/step
+[2026-12-05 15:43:23.716796934] [cuda/managed - naive3d] n=498 (1.00 GB) rep 9: 4.432 ms/step, 334.4 GB/s (87% of peak), wall 4.432 ms/step, error 3.87e-06
+[2026-12-05 15:43:23.716821735] WARNING n=498 naive3d: 1428 major faults during timing (paging), discard
+### n=498 (1 GB) pinned: stream 498 64 /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-pinned-b64 15:43:23
+[2026-12-05 15:43:23.956872452] ==== Tessera | CUDA backend ====
+[2026-12-05 15:43:23.956897274] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:43:23.956899090] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:43:23.956900012] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:43:23.956900909] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:43:23.956908112] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:43:23.956909010] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:43:23.956909663] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:43:23.956910586] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-05 15:43:24.503464327] footprint n=498 stream slab=64: 1.16 GB host (fields 1.00 GB), 0.13 GB device
+[2026-12-05 15:43:26.919320173] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 0: 120.789 ms/step, 12.3 GB/s (3% of peak), wall 120.792 ms/step
+[2026-12-05 15:43:29.335872679] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 1: 120.824 ms/step, 12.3 GB/s (3% of peak), wall 120.827 ms/step
+[2026-12-05 15:43:31.751786994] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 2: 120.792 ms/step, 12.3 GB/s (3% of peak), wall 120.795 ms/step
+[2026-12-05 15:43:34.167915823] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 3: 120.803 ms/step, 12.3 GB/s (3% of peak), wall 120.806 ms/step
+[2026-12-05 15:43:36.642293280] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 4: 120.788 ms/step, 12.3 GB/s (3% of peak), wall 120.793 ms/step
+[2026-12-05 15:43:39.058193515] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 5: 120.791 ms/step, 12.3 GB/s (3% of peak), wall 120.794 ms/step
+[2026-12-05 15:43:41.473830339] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 6: 120.779 ms/step, 12.3 GB/s (3% of peak), wall 120.781 ms/step
+[2026-12-05 15:43:43.890208324] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 7: 120.815 ms/step, 12.3 GB/s (3% of peak), wall 120.818 ms/step
+[2026-12-05 15:43:46.306250421] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 8: 120.798 ms/step, 12.3 GB/s (3% of peak), wall 120.801 ms/step
+[2026-12-05 15:43:48.830145381] [cuda/pinned - naive3d] n=498 (1.00 GB) rep 9: 120.797 ms/step, 12.3 GB/s (3% of peak), wall 120.799 ms/step, error 3.35e-06
+### n=627 (2 GB) managed: run 627 naive3d /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-managed --memory=managed 15:43:48
+[2026-12-05 15:43:49.101765952] ==== Tessera | CUDA backend ====
+[2026-12-05 15:43:49.101790652] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:43:49.101792555] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:43:49.101793486] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:43:49.101794333] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:43:49.101800733] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:43:49.101801627] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:43:49.101802349] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:43:49.101803238] Buffer memory       : managed (cudaMallocManaged; can oversubscribe)
+[2026-12-05 15:43:49.949499657] footprint n=627 naive3d: 0.18 GB (fields 1.99 GB)
+[2026-12-05 15:43:50.629221462] [cuda/managed - naive3d] n=627 (1.99 GB) rep 0: 8.826 ms/step, 335.1 GB/s (87% of peak), wall 8.827 ms/step
+[2026-12-05 15:43:51.308582971] [cuda/managed - naive3d] n=627 (1.99 GB) rep 1: 8.822 ms/step, 335.3 GB/s (87% of peak), wall 8.823 ms/step
+[2026-12-05 15:43:51.988058415] [cuda/managed - naive3d] n=627 (1.99 GB) rep 2: 8.823 ms/step, 335.2 GB/s (87% of peak), wall 8.824 ms/step
+[2026-12-05 15:43:52.667441184] [cuda/managed - naive3d] n=627 (1.99 GB) rep 3: 8.822 ms/step, 335.3 GB/s (87% of peak), wall 8.823 ms/step
+[2026-12-05 15:43:53.346893437] [cuda/managed - naive3d] n=627 (1.99 GB) rep 4: 8.823 ms/step, 335.2 GB/s (87% of peak), wall 8.824 ms/step
+[2026-12-05 15:43:54.026445108] [cuda/managed - naive3d] n=627 (1.99 GB) rep 5: 8.824 ms/step, 335.2 GB/s (87% of peak), wall 8.825 ms/step
+[2026-12-05 15:43:54.705865726] [cuda/managed - naive3d] n=627 (1.99 GB) rep 6: 8.823 ms/step, 335.3 GB/s (87% of peak), wall 8.824 ms/step
+[2026-12-05 15:43:55.385325160] [cuda/managed - naive3d] n=627 (1.99 GB) rep 7: 8.823 ms/step, 335.2 GB/s (87% of peak), wall 8.824 ms/step
+[2026-12-05 15:43:56.064743203] [cuda/managed - naive3d] n=627 (1.99 GB) rep 8: 8.823 ms/step, 335.3 GB/s (87% of peak), wall 8.824 ms/step
+[2026-12-05 15:43:57.101945647] [cuda/managed - naive3d] n=627 (1.99 GB) rep 9: 8.822 ms/step, 335.3 GB/s (87% of peak), wall 8.823 ms/step, error 4.46e-06
+[2026-12-05 15:43:57.101962675] WARNING n=627 naive3d: 2842 major faults during timing (paging), discard
+### n=627 (2 GB) pinned: stream 627 64 /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-pinned-b64 15:43:57
+[2026-12-05 15:43:57.374614926] ==== Tessera | CUDA backend ====
+[2026-12-05 15:43:57.374639369] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:43:57.374641295] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:43:57.374642424] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:43:57.374643348] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:43:57.374650174] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:43:57.374651012] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:43:57.374651719] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:43:57.374652625] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-05 15:43:58.452084143] footprint n=627 stream slab=64: 2.13 GB host (fields 1.99 GB), 0.21 GB device
+[2026-12-05 15:44:03.268704930] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 0: 240.831 ms/step, 12.3 GB/s (3% of peak), wall 240.830 ms/step
+[2026-12-05 15:44:08.085895991] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 1: 240.858 ms/step, 12.3 GB/s (3% of peak), wall 240.858 ms/step
+[2026-12-05 15:44:12.903246334] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 2: 240.866 ms/step, 12.3 GB/s (3% of peak), wall 240.866 ms/step
+[2026-12-05 15:44:17.719984093] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 3: 240.836 ms/step, 12.3 GB/s (3% of peak), wall 240.836 ms/step
+[2026-12-05 15:44:22.537975515] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 4: 240.898 ms/step, 12.3 GB/s (3% of peak), wall 240.899 ms/step
+[2026-12-05 15:44:27.354616011] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 5: 240.830 ms/step, 12.3 GB/s (3% of peak), wall 240.830 ms/step
+[2026-12-05 15:44:32.172925637] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 6: 240.872 ms/step, 12.3 GB/s (3% of peak), wall 240.914 ms/step
+[2026-12-05 15:44:36.990330422] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 7: 240.865 ms/step, 12.3 GB/s (3% of peak), wall 240.869 ms/step
+[2026-12-05 15:44:41.807501942] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 8: 240.856 ms/step, 12.3 GB/s (3% of peak), wall 240.858 ms/step
+[2026-12-05 15:44:46.839650035] [cuda/pinned - naive3d] n=627 (1.99 GB) rep 9: 240.844 ms/step, 12.3 GB/s (3% of peak), wall 240.845 ms/step, error 4.25e-06
+### n=791 (4 GB) managed: run 791 naive3d /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-managed --memory=managed 15:44:47
+[2026-12-05 15:44:47.152034910] ==== Tessera | CUDA backend ====
+[2026-12-05 15:44:47.152061589] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:44:47.152063382] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:44:47.152064370] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:44:47.152065249] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:44:47.152071925] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:44:47.152072840] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:44:47.152073473] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:44:47.152074806] Buffer memory       : managed (cudaMallocManaged; can oversubscribe)
+[2026-12-05 15:44:48.963317218] footprint n=791 naive3d: 0.18 GB (fields 3.99 GB)
+[2026-12-05 15:44:49.636468221] [cuda/managed - naive3d] n=791 (3.99 GB) rep 0: 17.700 ms/step, 335.5 GB/s (87% of peak), wall 17.702 ms/step
+[2026-12-05 15:44:50.308756575] [cuda/managed - naive3d] n=791 (3.99 GB) rep 1: 17.690 ms/step, 335.7 GB/s (87% of peak), wall 17.691 ms/step
+[2026-12-05 15:44:50.980974976] [cuda/managed - naive3d] n=791 (3.99 GB) rep 2: 17.689 ms/step, 335.7 GB/s (87% of peak), wall 17.690 ms/step
+[2026-12-05 15:44:51.653293992] [cuda/managed - naive3d] n=791 (3.99 GB) rep 3: 17.691 ms/step, 335.7 GB/s (87% of peak), wall 17.692 ms/step
+[2026-12-05 15:44:52.325500292] [cuda/managed - naive3d] n=791 (3.99 GB) rep 4: 17.689 ms/step, 335.8 GB/s (87% of peak), wall 17.689 ms/step
+[2026-12-05 15:44:52.998059161] [cuda/managed - naive3d] n=791 (3.99 GB) rep 5: 17.698 ms/step, 335.6 GB/s (87% of peak), wall 17.699 ms/step
+[2026-12-05 15:44:53.670452713] [cuda/managed - naive3d] n=791 (3.99 GB) rep 6: 17.693 ms/step, 335.7 GB/s (87% of peak), wall 17.694 ms/step
+[2026-12-05 15:44:54.342910403] [cuda/managed - naive3d] n=791 (3.99 GB) rep 7: 17.695 ms/step, 335.6 GB/s (87% of peak), wall 17.696 ms/step
+[2026-12-05 15:44:55.015423483] [cuda/managed - naive3d] n=791 (3.99 GB) rep 8: 17.697 ms/step, 335.6 GB/s (87% of peak), wall 17.698 ms/step
+[2026-12-05 15:44:56.405905703] [cuda/managed - naive3d] n=791 (3.99 GB) rep 9: 17.697 ms/step, 335.6 GB/s (87% of peak), wall 17.698 ms/step, error 5.20e-06
+[2026-12-05 15:44:56.405928798] WARNING n=791 naive3d: 5699 major faults during timing (paging), discard
+### n=791 (4 GB) pinned: stream 791 64 /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-pinned-b64 15:44:56
+[2026-12-05 15:44:56.781360082] ==== Tessera | CUDA backend ====
+[2026-12-05 15:44:56.781384565] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:44:56.781386420] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:44:56.781387327] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:44:56.781388168] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:44:56.781397330] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:44:56.781398221] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:44:56.781398821] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:44:56.781399836] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-05 15:44:58.830955185] footprint n=791 stream slab=64: 4.08 GB host (fields 3.99 GB), 0.33 GB device
+[2026-12-05 15:45:08.491116659] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 0: 483.013 ms/step, 12.3 GB/s (3% of peak), wall 483.007 ms/step
+[2026-12-05 15:45:18.151614592] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 1: 483.029 ms/step, 12.3 GB/s (3% of peak), wall 483.022 ms/step
+[2026-12-05 15:45:27.811836723] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 2: 483.017 ms/step, 12.3 GB/s (3% of peak), wall 483.010 ms/step
+[2026-12-05 15:45:37.472069233] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 3: 483.018 ms/step, 12.3 GB/s (3% of peak), wall 483.011 ms/step
+[2026-12-05 15:45:47.132058056] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 4: 483.005 ms/step, 12.3 GB/s (3% of peak), wall 482.999 ms/step
+[2026-12-05 15:45:56.792028036] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 5: 483.003 ms/step, 12.3 GB/s (3% of peak), wall 482.997 ms/step
+[2026-12-05 15:46:06.451815582] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 6: 482.994 ms/step, 12.3 GB/s (3% of peak), wall 482.987 ms/step
+[2026-12-05 15:46:16.112884898] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 7: 483.059 ms/step, 12.3 GB/s (3% of peak), wall 483.052 ms/step
+[2026-12-05 15:46:25.772974777] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 8: 483.010 ms/step, 12.3 GB/s (3% of peak), wall 483.003 ms/step
+[2026-12-05 15:46:35.863833887] [cuda/pinned - naive3d] n=791 (3.99 GB) rep 9: 483.013 ms/step, 12.3 GB/s (3% of peak), wall 483.007 ms/step, error 4.32e-06
+### n=906 (6 GB) managed: run 906 naive3d /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-managed --memory=managed 15:46:36
+[2026-12-05 15:46:36.323524784] ==== Tessera | CUDA backend ====
+[2026-12-05 15:46:36.323552167] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:46:36.323554025] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:46:36.323554948] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:46:36.323555764] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:46:36.323564889] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:46:36.323565807] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:46:36.323566571] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:46:36.323567579] Buffer memory       : managed (cudaMallocManaged; can oversubscribe)
+[2026-12-05 15:46:38.904168839] footprint n=906 naive3d: 0.18 GB (fields 5.99 GB)
+[2026-12-05 15:46:39.569058064] [cuda/managed - naive3d] n=906 (5.99 GB) rep 0: 26.568 ms/step, 335.9 GB/s (87% of peak), wall 26.570 ms/step
+[2026-12-05 15:46:40.232620353] [cuda/managed - naive3d] n=906 (5.99 GB) rep 1: 26.541 ms/step, 336.2 GB/s (88% of peak), wall 26.541 ms/step
+[2026-12-05 15:46:40.896435523] [cuda/managed - naive3d] n=906 (5.99 GB) rep 2: 26.552 ms/step, 336.1 GB/s (88% of peak), wall 26.552 ms/step
+[2026-12-05 15:46:41.560276540] [cuda/managed - naive3d] n=906 (5.99 GB) rep 3: 26.553 ms/step, 336.1 GB/s (88% of peak), wall 26.553 ms/step
+[2026-12-05 15:46:42.223939939] [cuda/managed - naive3d] n=906 (5.99 GB) rep 4: 26.546 ms/step, 336.2 GB/s (88% of peak), wall 26.546 ms/step
+[2026-12-05 15:46:42.888531272] [cuda/managed - naive3d] n=906 (5.99 GB) rep 5: 26.583 ms/step, 335.7 GB/s (87% of peak), wall 26.583 ms/step
+[2026-12-05 15:46:43.552918489] [cuda/managed - naive3d] n=906 (5.99 GB) rep 6: 26.575 ms/step, 335.8 GB/s (87% of peak), wall 26.575 ms/step
+[2026-12-05 15:46:44.217429497] [cuda/managed - naive3d] n=906 (5.99 GB) rep 7: 26.580 ms/step, 335.7 GB/s (87% of peak), wall 26.580 ms/step
+[2026-12-05 15:46:44.881912364] [cuda/managed - naive3d] n=906 (5.99 GB) rep 8: 26.579 ms/step, 335.8 GB/s (87% of peak), wall 26.579 ms/step
+[2026-12-05 15:46:46.689590114] [cuda/managed - naive3d] n=906 (5.99 GB) rep 9: 26.578 ms/step, 335.8 GB/s (87% of peak), wall 26.578 ms/step, error 4.09e-06
+[2026-12-05 15:46:46.689627421] WARNING n=906 naive3d: 8556 major faults during timing (paging), discard
+### n=906 (6 GB) pinned: stream 906 64 /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-pinned-b64 15:46:46
+[2026-12-05 15:46:47.124449564] ==== Tessera | CUDA backend ====
+[2026-12-05 15:46:47.124475789] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:46:47.124477701] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:46:47.124478607] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:46:47.124479463] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:46:47.124490457] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:46:47.124491291] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:46:47.124491919] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:46:47.124492872] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-05 15:46:50.202682916] footprint n=906 stream slab=64: 6.03 GB host (fields 5.99 GB), 0.44 GB device
+[2026-12-05 15:47:04.695615895] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 0: 724.659 ms/step, 12.3 GB/s (3% of peak), wall 724.646 ms/step
+[2026-12-05 15:47:19.187716285] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 1: 724.617 ms/step, 12.3 GB/s (3% of peak), wall 724.603 ms/step
+[2026-12-05 15:47:33.680069940] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 2: 724.630 ms/step, 12.3 GB/s (3% of peak), wall 724.616 ms/step
+[2026-12-05 15:47:48.172078351] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 3: 724.611 ms/step, 12.3 GB/s (3% of peak), wall 724.599 ms/step
+[2026-12-05 15:48:02.664331878] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 4: 724.624 ms/step, 12.3 GB/s (3% of peak), wall 724.611 ms/step
+[2026-12-05 15:48:17.156339269] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 5: 724.610 ms/step, 12.3 GB/s (3% of peak), wall 724.597 ms/step
+[2026-12-05 15:48:31.648688212] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 6: 724.628 ms/step, 12.3 GB/s (3% of peak), wall 724.615 ms/step
+[2026-12-05 15:48:46.141448691] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 7: 724.648 ms/step, 12.3 GB/s (3% of peak), wall 724.636 ms/step
+[2026-12-05 15:49:00.633253166] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 8: 724.602 ms/step, 12.3 GB/s (3% of peak), wall 724.588 ms/step
+[2026-12-05 15:49:15.765502434] [cuda/pinned - naive3d] n=906 (5.99 GB) rep 9: 724.573 ms/step, 12.3 GB/s (3% of peak), wall 724.559 ms/step, error 3.87e-06
+### n=954 (7 GB) managed: run 954 naive3d /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-managed --memory=managed 15:49:16
+[2026-12-05 15:49:16.346003309] ==== Tessera | CUDA backend ====
+[2026-12-05 15:49:16.346029007] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:49:16.346031004] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:49:16.346032097] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:49:16.346032994] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:49:16.346043643] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:49:16.346044600] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:49:16.346045243] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:49:16.346046316] Buffer memory       : managed (cudaMallocManaged; can oversubscribe)
+[2026-12-05 15:49:19.208017783] footprint n=954 naive3d: 0.16 GB (fields 6.99 GB)
+[2026-12-05 15:49:19.899927431] [cuda/managed - naive3d] n=954 (6.99 GB) rep 0: 31.080 ms/step, 335.2 GB/s (87% of peak), wall 31.083 ms/step
+[2026-12-05 15:49:20.583059795] [cuda/managed - naive3d] n=954 (6.99 GB) rep 1: 31.050 ms/step, 335.6 GB/s (87% of peak), wall 31.050 ms/step
+[2026-12-05 15:49:21.265606252] [cuda/managed - naive3d] n=954 (6.99 GB) rep 2: 31.024 ms/step, 335.8 GB/s (87% of peak), wall 31.024 ms/step
+[2026-12-05 15:49:21.948551474] [cuda/managed - naive3d] n=954 (6.99 GB) rep 3: 31.042 ms/step, 335.6 GB/s (87% of peak), wall 31.043 ms/step
+[2026-12-05 15:49:22.631759282] [cuda/managed - naive3d] n=954 (6.99 GB) rep 4: 31.054 ms/step, 335.5 GB/s (87% of peak), wall 31.054 ms/step
+[2026-12-05 15:49:23.315213011] [cuda/managed - naive3d] n=954 (6.99 GB) rep 5: 31.065 ms/step, 335.4 GB/s (87% of peak), wall 31.066 ms/step
+[2026-12-05 15:49:23.998799061] [cuda/managed - naive3d] n=954 (6.99 GB) rep 6: 31.071 ms/step, 335.3 GB/s (87% of peak), wall 31.072 ms/step
+[2026-12-05 15:49:24.682127129] [cuda/managed - naive3d] n=954 (6.99 GB) rep 7: 31.060 ms/step, 335.5 GB/s (87% of peak), wall 31.060 ms/step
+[2026-12-05 15:49:25.365667582] [cuda/managed - naive3d] n=954 (6.99 GB) rep 8: 31.069 ms/step, 335.3 GB/s (87% of peak), wall 31.070 ms/step
+[2026-12-05 15:49:27.308419102] [cuda/managed - naive3d] n=954 (6.99 GB) rep 9: 31.067 ms/step, 335.4 GB/s (87% of peak), wall 31.068 ms/step, error 4.15e-06
+[2026-12-05 15:49:27.316004506] WARNING n=954 naive3d: 9985 major faults during timing (paging), discard
+### n=954 (7 GB) pinned: stream 954 64 /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-pinned-b64 15:49:27
+[2026-12-05 15:49:27.788309248] ==== Tessera | CUDA backend ====
+[2026-12-05 15:49:27.788335810] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:49:27.788337699] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:49:27.788338696] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:49:27.788339660] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:49:27.788350488] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:49:27.788351423] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:49:27.788352238] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:49:27.788353225] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-05 15:49:31.432085870] footprint n=954 stream slab=64: 7.01 GB host (fields 6.99 GB), 0.48 GB device
+[2026-12-05 15:49:48.336574179] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 0: 845.240 ms/step, 12.3 GB/s (3% of peak), wall 845.223 ms/step
+[2026-12-05 15:50:05.241242652] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 1: 845.248 ms/step, 12.3 GB/s (3% of peak), wall 845.232 ms/step
+[2026-12-05 15:50:22.146808738] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 2: 845.293 ms/step, 12.3 GB/s (3% of peak), wall 845.276 ms/step
+[2026-12-05 15:50:39.051927716] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 3: 845.270 ms/step, 12.3 GB/s (3% of peak), wall 845.254 ms/step
+[2026-12-05 15:50:55.957026831] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 4: 845.270 ms/step, 12.3 GB/s (3% of peak), wall 845.253 ms/step
+[2026-12-05 15:51:12.862302269] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 5: 845.279 ms/step, 12.3 GB/s (3% of peak), wall 845.262 ms/step
+[2026-12-05 15:51:29.766887335] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 6: 845.245 ms/step, 12.3 GB/s (3% of peak), wall 845.228 ms/step
+[2026-12-05 15:51:46.671437508] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 7: 845.243 ms/step, 12.3 GB/s (3% of peak), wall 845.226 ms/step
+[2026-12-05 15:52:03.577148832] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 8: 845.302 ms/step, 12.3 GB/s (3% of peak), wall 845.285 ms/step
+[2026-12-05 15:52:21.427960919] [cuda/pinned - naive3d] n=954 (6.99 GB) rep 9: 845.260 ms/step, 12.3 GB/s (3% of peak), wall 845.242 ms/step, error 3.89e-06
+### n=1018 (8.5 GB) managed: run 1018 naive3d /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-managed --memory=managed 15:52:21
+[2026-12-05 15:52:22.069837806] ==== Tessera | CUDA backend ====
+[2026-12-05 15:52:22.069862394] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:52:22.069864486] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:52:22.069865430] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:52:22.069866440] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:52:22.069877283] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:52:22.069878243] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:52:22.069878924] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:52:22.069880048] Buffer memory       : managed (cudaMallocManaged; can oversubscribe)
+[2026-12-05 15:52:40.633708983] footprint n=1018 naive3d: 0.15 GB (fields 8.49 GB)
+[2026-12-05 15:53:14.679231243] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 0: 1702.228 ms/step, 7.4 GB/s (2% of peak), wall 1702.188 ms/step
+[2026-12-05 15:53:48.659846053] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 1: 1696.495 ms/step, 7.5 GB/s (2% of peak), wall 1696.454 ms/step
+[2026-12-05 15:54:22.466350202] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 2: 1690.367 ms/step, 7.5 GB/s (2% of peak), wall 1690.323 ms/step
+[2026-12-05 15:54:56.287428653] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 3: 1691.097 ms/step, 7.5 GB/s (2% of peak), wall 1691.052 ms/step
+[2026-12-05 15:55:30.148064443] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 4: 1693.075 ms/step, 7.5 GB/s (2% of peak), wall 1693.030 ms/step
+[2026-12-05 15:56:04.105856882] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 5: 1697.932 ms/step, 7.5 GB/s (2% of peak), wall 1697.888 ms/step
+[2026-12-05 15:56:38.542136896] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 6: 1721.858 ms/step, 7.4 GB/s (2% of peak), wall 1721.812 ms/step
+[2026-12-05 15:57:12.546735760] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 7: 1700.272 ms/step, 7.4 GB/s (2% of peak), wall 1700.228 ms/step
+[2026-12-05 15:57:46.572696308] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 8: 1701.342 ms/step, 7.4 GB/s (2% of peak), wall 1701.296 ms/step
+[2026-12-05 15:58:22.270259724] [cuda/managed - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 9: 1701.068 ms/step, 7.4 GB/s (2% of peak), wall 1701.022 ms/step, error 3.95e-06
+[2026-12-05 15:58:22.270297427] WARNING n=1018 naive3d: 11495 major faults during timing (paging), discard
+### n=1018 (8.5 GB) pinned: stream 1018 64 /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-pinned-b64 15:58:22
+[2026-12-05 15:58:22.801774094] ==== Tessera | CUDA backend ====
+[2026-12-05 15:58:22.801797138] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 15:58:22.801799105] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 15:58:22.801800066] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 15:58:22.801800885] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 15:58:22.801811295] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 15:58:22.801812234] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 15:58:22.801813118] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 15:58:22.801814125] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-05 15:58:27.190769756] footprint n=1018 stream slab=64: 8.47 GB host (fields 8.49 GB), 0.55 GB device
+[2026-12-05 15:58:47.732417823] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 0: 1027.103 ms/step, 12.3 GB/s (3% of peak), wall 1027.081 ms/step
+[2026-12-05 15:59:08.268687748] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 1: 1026.835 ms/step, 12.3 GB/s (3% of peak), wall 1026.812 ms/step
+[2026-12-05 15:59:28.805130738] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 2: 1026.842 ms/step, 12.3 GB/s (3% of peak), wall 1026.820 ms/step
+[2026-12-05 15:59:49.341047281] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 3: 1026.817 ms/step, 12.3 GB/s (3% of peak), wall 1026.794 ms/step
+[2026-12-05 16:00:09.877200743] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 4: 1026.829 ms/step, 12.3 GB/s (3% of peak), wall 1026.806 ms/step
+[2026-12-05 16:00:30.413284718] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 5: 1026.825 ms/step, 12.3 GB/s (3% of peak), wall 1026.803 ms/step
+[2026-12-05 16:00:50.949626838] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 6: 1026.836 ms/step, 12.3 GB/s (3% of peak), wall 1026.816 ms/step
+[2026-12-05 16:01:11.485895866] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 7: 1026.831 ms/step, 12.3 GB/s (3% of peak), wall 1026.812 ms/step
+[2026-12-05 16:01:32.022968268] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 8: 1026.874 ms/step, 12.3 GB/s (3% of peak), wall 1026.852 ms/step
+[2026-12-05 16:01:53.597748480] [cuda/pinned - naive3d] n=1018 (8.49 GB, exceeds GPU memory) rep 9: 1026.804 ms/step, 12.3 GB/s (3% of peak), wall 1026.782 ms/step, error 4.17e-06
+### n=1056 (9.5 GB) managed: run 1056 naive3d /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-managed --memory=managed 16:01:54
+[2026-12-05 16:01:54.321607509] ==== Tessera | CUDA backend ====
+[2026-12-05 16:01:54.321632272] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 16:01:54.321634540] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 16:01:54.321635586] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 16:01:54.321636545] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 16:01:54.321647856] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 16:01:54.321648864] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 16:01:54.321649572] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 16:01:54.321650595] Buffer memory       : managed (cudaMallocManaged; can oversubscribe)
+[2026-12-05 16:02:14.715278268] footprint n=1056 naive3d: 0.16 GB (fields 9.47 GB)
+[2026-12-05 16:02:52.202074326] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 0: 1873.994 ms/step, 7.5 GB/s (2% of peak), wall 1873.949 ms/step
+[2026-12-05 16:03:29.916642280] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 1: 1878.136 ms/step, 7.5 GB/s (2% of peak), wall 1878.090 ms/step
+[2026-12-05 16:04:07.479533268] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 2: 1877.849 ms/step, 7.5 GB/s (2% of peak), wall 1878.142 ms/step
+[2026-12-05 16:04:45.004159397] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 3: 1876.287 ms/step, 7.5 GB/s (2% of peak), wall 1876.230 ms/step
+[2026-12-05 16:05:22.520182155] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 4: 1875.846 ms/step, 7.5 GB/s (2% of peak), wall 1875.799 ms/step
+[2026-12-05 16:06:00.099177862] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 5: 1878.995 ms/step, 7.5 GB/s (2% of peak), wall 1878.948 ms/step
+[2026-12-05 16:06:37.905508815] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 6: 1890.361 ms/step, 7.5 GB/s (2% of peak), wall 1890.314 ms/step
+[2026-12-05 16:07:15.682773986] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 7: 1888.909 ms/step, 7.5 GB/s (2% of peak), wall 1888.861 ms/step
+[2026-12-05 16:07:53.603992655] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 8: 1896.107 ms/step, 7.5 GB/s (2% of peak), wall 1896.059 ms/step
+[2026-12-05 16:08:33.070695632] [cuda/managed - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 9: 1879.215 ms/step, 7.5 GB/s (2% of peak), wall 1879.167 ms/step, error 4.24e-06
+[2026-12-05 16:08:33.070727641] WARNING n=1056 naive3d: 11498 major faults during timing (paging), discard
+### n=1056 (9.5 GB) pinned: stream 1056 64 /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-pinned-b64 16:08:33
+[2026-12-05 16:08:33.813266841] ==== Tessera | CUDA backend ====
+[2026-12-05 16:08:33.813291901] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 16:08:33.813293742] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 16:08:33.813294638] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 16:08:33.813295426] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 16:08:33.813305830] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 16:08:33.813306751] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 16:08:33.813307355] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 16:08:33.813308395] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-05 16:08:38.900086940] footprint n=1056 stream slab=64: 9.43 GB host (fields 9.47 GB), 0.59 GB device
+[2026-12-05 16:09:01.859642837] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 0: 1148.002 ms/step, 12.3 GB/s (3% of peak), wall 1147.977 ms/step
+[2026-12-05 16:09:24.817995942] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 1: 1147.941 ms/step, 12.3 GB/s (3% of peak), wall 1147.916 ms/step
+[2026-12-05 16:09:47.787431276] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 2: 1148.492 ms/step, 12.3 GB/s (3% of peak), wall 1148.470 ms/step
+[2026-12-05 16:10:10.747779611] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 3: 1148.038 ms/step, 12.3 GB/s (3% of peak), wall 1148.016 ms/step
+[2026-12-05 16:10:33.703796843] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 4: 1147.823 ms/step, 12.3 GB/s (3% of peak), wall 1147.799 ms/step
+[2026-12-05 16:10:56.658501817] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 5: 1147.757 ms/step, 12.3 GB/s (3% of peak), wall 1147.733 ms/step
+[2026-12-05 16:11:19.613675767] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 6: 1147.780 ms/step, 12.3 GB/s (3% of peak), wall 1147.757 ms/step
+[2026-12-05 16:11:42.570608192] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 7: 1147.868 ms/step, 12.3 GB/s (3% of peak), wall 1147.845 ms/step
+[2026-12-05 16:12:05.527844820] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 8: 1147.883 ms/step, 12.3 GB/s (3% of peak), wall 1147.860 ms/step
+[2026-12-05 16:12:29.597415808] [cuda/pinned - naive3d] n=1056 (9.47 GB, exceeds GPU memory) rep 9: 1147.798 ms/step, 12.3 GB/s (3% of peak), wall 1147.775 ms/step, error 4.14e-06
+### n=1092 (10.5 GB) managed: run 1092 naive3d /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-managed --memory=managed 16:12:30
+[2026-12-05 16:12:30.550605072] ==== Tessera | CUDA backend ====
+[2026-12-05 16:12:30.550629544] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 16:12:30.550631568] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 16:12:30.550632557] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 16:12:30.550633392] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 16:12:30.550644422] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 16:12:30.550645297] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 16:12:30.550645909] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 16:12:30.550646868] Buffer memory       : managed (cudaMallocManaged; can oversubscribe)
+[2026-12-05 16:12:52.996722511] footprint n=1092 naive3d: 0.16 GB (fields 10.47 GB)
+[2026-12-05 16:13:34.174129640] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 0: 2058.840 ms/step, 7.6 GB/s (2% of peak), wall 2058.795 ms/step
+[2026-12-05 16:14:16.038327099] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 1: 2092.877 ms/step, 7.5 GB/s (2% of peak), wall 2092.828 ms/step
+[2026-12-05 16:14:56.689727323] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 2: 2032.619 ms/step, 7.7 GB/s (2% of peak), wall 2032.568 ms/step
+[2026-12-05 16:15:37.395155938] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 3: 2032.380 ms/step, 7.7 GB/s (2% of peak), wall 2032.332 ms/step
+[2026-12-05 16:16:18.014008669] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 4: 2030.992 ms/step, 7.7 GB/s (2% of peak), wall 2030.941 ms/step
+[2026-12-05 16:16:58.620819393] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 5: 2030.390 ms/step, 7.7 GB/s (2% of peak), wall 2030.339 ms/step
+[2026-12-05 16:17:39.272564734] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 6: 2032.638 ms/step, 7.7 GB/s (2% of peak), wall 2032.586 ms/step
+[2026-12-05 16:18:19.898219077] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 7: 2031.333 ms/step, 7.7 GB/s (2% of peak), wall 2031.281 ms/step
+[2026-12-05 16:19:00.556780761] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 8: 2032.979 ms/step, 7.7 GB/s (2% of peak), wall 2032.926 ms/step
+[2026-12-05 16:19:43.218371187] [cuda/managed - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 9: 2042.259 ms/step, 7.7 GB/s (2% of peak), wall 2042.207 ms/step, error 4.09e-06
+[2026-12-05 16:19:43.218401637] WARNING n=1092 naive3d: 11492 major faults during timing (paging), discard
+### n=1092 (10.5 GB) pinned: stream 1092 64 /home/daniel/Dev/Tessera/tools/results/oversub-test/ooc.csv ooc-pinned-b64 16:19:43
+[2026-12-05 16:19:43.958649045] ==== Tessera | CUDA backend ====
+[2026-12-05 16:19:43.958671382] Device              : NVIDIA GeForce RTX 3070 Ti Laptop GPU (sm_86, 46 SMs)
+[2026-12-05 16:19:43.958673302] Driver / runtime    : 13.2 / 12.4
+[2026-12-05 16:19:43.958674311] Memory model        : discrete (separate VRAM; managed memory migrates pages over PCIe)
+[2026-12-05 16:19:43.958675219] VRAM                : 7.66 GB total, 7.49 GB free
+[2026-12-05 16:19:43.958683471] Peak DRAM bandwidth : 384 GB/s
+[2026-12-05 16:19:43.958684334] Oversubscription    : supported (managed memory can exceed VRAM)
+[2026-12-05 16:19:43.958685035] Largest in-VRAM grid: 999^3 interior cells (2 x float32 fields)
+[2026-12-05 16:19:43.958685939] Buffer memory       : pinned (cudaHostAlloc host RAM; z-slabs streamed to the GPU)
+[2026-12-05 16:19:49.371101171] footprint n=1092 stream slab=64: 10.41 GB host (fields 10.47 GB), 0.63 GB device
+[2026-12-05 16:20:14.752102582] [cuda/pinned - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 0: 1269.077 ms/step, 12.3 GB/s (3% of peak), wall 1269.049 ms/step
+[2026-12-05 16:20:40.130758106] [cuda/pinned - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 1: 1268.959 ms/step, 12.3 GB/s (3% of peak), wall 1268.931 ms/step
+[2026-12-05 16:21:05.510675433] [cuda/pinned - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 2: 1269.022 ms/step, 12.3 GB/s (3% of peak), wall 1268.995 ms/step
+[2026-12-05 16:21:30.894288594] [cuda/pinned - naive3d] n=1092 (10.47 GB, exceeds GPU memory) rep 3: 1269.204 ms/step, 12.3 GB/s (3% of peak), wall 1269.179 ms/step

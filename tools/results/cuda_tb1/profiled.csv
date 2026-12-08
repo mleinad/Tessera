@@ -1,0 +1,7 @@
+label,backend,device,memory_model,buffer_mode,kernel,build,n,grid_gb,fits_in_gpu_mem,rep,steps,batch,gpu_s,wall_s,ms_per_step,wall_ms_per_step,gbps,pct_peak,max_error
+stream-b256-s3-k1,cuda,"NVIDIA GeForce RTX 3070 Ti Laptop GPU",discrete,pinned,block3d,release,1076,10.0218,0,0,20,1,17.544219,17.543884,877.2109,877.1942,17.04,4.4,
+stream-b256-s3-k1,cuda,"NVIDIA GeForce RTX 3070 Ti Laptop GPU",discrete,pinned,block3d,release,1076,10.0218,0,1,20,1,17.544806,17.544487,877.2403,877.2244,17.04,4.4,1.843e-06
+stream-b242-s3-k8,cuda,"NVIDIA GeForce RTX 3070 Ti Laptop GPU",discrete,pinned,block3d,release,1076,10.0218,0,0,24,8,3.781182,3.781112,157.5492,157.5463,94.89,24.7,
+stream-b242-s3-k8,cuda,"NVIDIA GeForce RTX 3070 Ti Laptop GPU",discrete,pinned,block3d,release,1076,10.0218,0,1,24,8,3.779925,3.779850,157.4969,157.4938,94.92,24.7,2.253e-06
+stream-b194-s3-k32,cuda,"NVIDIA GeForce RTX 3070 Ti Laptop GPU",discrete,pinned,block3d,release,1076,10.0218,0,0,32,32,1.971509,1.971473,61.6097,61.6085,242.64,63.2,
+stream-b194-s3-k32,cuda,"NVIDIA GeForce RTX 3070 Ti Laptop GPU",discrete,pinned,block3d,release,1076,10.0218,0,1,32,32,1.970595,1.970555,61.5811,61.5799,242.76,63.2,4.032e-06
