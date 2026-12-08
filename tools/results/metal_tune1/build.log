@@ -1,0 +1,520 @@
+===== tiled 32x4: --tile-x=32 --tile-y=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Makefile...
+Generated ../../build/Tessera.make...
+Done (48ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalEngine.cpp
+MetalBuffer.cpp
+Simulator.cpp
+mtl_implementation.cpp
+MetalKernelLibrary.cpp
+main.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=4 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x8x2: --block3d-y=8 --block3d-z=2
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=8 -DBLOCK3D_Z=2 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== tiled 64x4: --tile-x=64 --tile-y=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=64 -DTILE_Y=4 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== tiled 32x16: --tile-x=32 --tile-y=16
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (52ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=16 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== tiled 64x16: --tile-x=64 --tile-y=16
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalEngine.cpp
+MetalBuffer.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=64 -DTILE_Y=16 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x4x8: --block3d-y=4 --block3d-z=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (52ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=4 -DBLOCK3D_Z=8 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x1x8: --block3d-y=1 --block3d-z=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (52ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=1 -DBLOCK3D_Z=8 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== tiled 32x32: --tile-x=32 --tile-y=32
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=32 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== chunk 32x16-c128: --tile-x=32 --tile-y=16 --tile-z-chunk=128
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (52ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=16 -DTILE_Z_CHUNK=128 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== tiled 64x8: --tile-x=64 --tile-y=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (52ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=64 -DTILE_Y=8 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x2x4: --block3d-y=2 --block3d-z=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=2 -DBLOCK3D_Z=4 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x2x2: --block3d-y=2 --block3d-z=2
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (56ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=2 -DBLOCK3D_Z=2 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x8x4: --block3d-y=8 --block3d-z=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (54ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=8 -DBLOCK3D_Z=4 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x8x1: --block3d-y=8 --block3d-z=1
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (54ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=8 -DBLOCK3D_Z=1 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x1x4: --block3d-y=1 --block3d-z=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (52ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=1 -DBLOCK3D_Z=4 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== tiled 32x8: --tile-x=32 --tile-y=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (56ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=8 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== chunk 32x16-c32: --tile-x=32 --tile-y=16 --tile-z-chunk=32
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (54ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=16 -DTILE_Z_CHUNK=32 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== chunk 32x16-c64: --tile-x=32 --tile-y=16 --tile-z-chunk=64
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalEngine.cpp
+MetalBuffer.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=16 -DTILE_Z_CHUNK=64 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x4x1: --block3d-y=4 --block3d-z=1
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=4 -DBLOCK3D_Z=1 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x4x2: --block3d-y=4 --block3d-z=2
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalEngine.cpp
+MetalBuffer.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=4 -DBLOCK3D_Z=2 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x2x16: --block3d-y=2 --block3d-z=16
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (54ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=2 -DBLOCK3D_Z=16 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x2x8: --block3d-y=2 --block3d-z=8
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=2 -DBLOCK3D_Z=8 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x4x4: --block3d-y=4 --block3d-z=4
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (55ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=4 -DBLOCK3D_Z=4 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== block3d 32x1x16: --block3d-y=1 --block3d-z=16
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (52ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DBLOCK3D_Y=1 -DBLOCK3D_Z=16 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== chunk 32x16-c256: --tile-x=32 --tile-y=16 --tile-z-chunk=256
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (52ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalEngine.cpp
+MetalBuffer.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=16 -DTILE_Z_CHUNK=256 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (57ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+Simulator.cpp
+MetalKernelLibrary.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"

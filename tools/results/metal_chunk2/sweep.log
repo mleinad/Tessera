@@ -1,0 +1,356 @@
+### [1/4] chunk 32x4-c64: building with --tile-x=32 --tile-y=4 --tile-z-chunk=64
+### [1/4] chunk 32x4-c64 tiled25d_zchunk n=394 21:43:39
+[2026-12-06 21:43:39.569209] metallib function: copy_stream
+[2026-12-06 21:43:39.569333] metallib function: wave_step_obstacles
+[2026-12-06 21:43:39.569336] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:43:39.569338] metallib function: update_stream
+[2026-12-06 21:43:39.569339] metallib function: wave_step_block3d
+[2026-12-06 21:43:39.569340] metallib function: wave_step_tiled25d
+[2026-12-06 21:43:39.569343] metallib function: wave_step
+[2026-12-06 21:43:39.569347] ==== Tessera | Metal backend ====
+[2026-12-06 21:43:39.569354] Device              : Apple M4 Pro
+[2026-12-06 21:43:39.569356] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:43:39.569357] Physical RAM        : 24.00 GB
+[2026-12-06 21:43:39.569360] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:43:39.569363] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:43:39.569365] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:43:39.569367] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 64, BLOCK3D 32x4x1
+[2026-12-06 21:43:39.750280] footprint n=394 tiled25d_zchunk: 0.57 GB (fields 0.50 GB)
+[2026-12-06 21:43:40.794200] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 0: 3.320 ms/step, 221.1 GB/s (81% of peak), wall 3.335 ms/step
+[2026-12-06 21:43:41.837170] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 1: 3.318 ms/step, 221.2 GB/s (81% of peak), wall 3.332 ms/step
+[2026-12-06 21:43:42.879670] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 2: 3.316 ms/step, 221.3 GB/s (81% of peak), wall 3.331 ms/step
+[2026-12-06 21:43:43.921986] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 3: 3.316 ms/step, 221.4 GB/s (81% of peak), wall 3.330 ms/step
+[2026-12-06 21:43:44.992600] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 4: 3.317 ms/step, 221.3 GB/s (81% of peak), wall 3.331 ms/step, error 4.07e-06
+### [1/4] chunk 32x4-c64 tiled25d_zchunk n=512 21:43:44
+[2026-12-06 21:43:45.013971] metallib function: copy_stream
+[2026-12-06 21:43:45.014097] metallib function: wave_step_obstacles
+[2026-12-06 21:43:45.014100] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:43:45.014105] metallib function: update_stream
+[2026-12-06 21:43:45.014108] metallib function: wave_step_block3d
+[2026-12-06 21:43:45.014109] metallib function: wave_step_tiled25d
+[2026-12-06 21:43:45.014114] metallib function: wave_step
+[2026-12-06 21:43:45.014120] ==== Tessera | Metal backend ====
+[2026-12-06 21:43:45.014129] Device              : Apple M4 Pro
+[2026-12-06 21:43:45.014132] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:43:45.014134] Physical RAM        : 24.00 GB
+[2026-12-06 21:43:45.014137] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:43:45.014140] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:43:45.014142] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:43:45.014145] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 64, BLOCK3D 32x4x1
+[2026-12-06 21:43:45.224464] footprint n=512 tiled25d_zchunk: 1.16 GB (fields 1.09 GB)
+[2026-12-06 21:43:46.222433] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 0: 6.995 ms/step, 230.2 GB/s (84% of peak), wall 7.028 ms/step
+[2026-12-06 21:43:47.222099] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 1: 7.007 ms/step, 229.8 GB/s (84% of peak), wall 7.039 ms/step
+[2026-12-06 21:43:48.223503] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 2: 7.020 ms/step, 229.4 GB/s (84% of peak), wall 7.052 ms/step
+[2026-12-06 21:43:49.222780] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 3: 7.005 ms/step, 229.9 GB/s (84% of peak), wall 7.037 ms/step
+[2026-12-06 21:43:50.282666] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 4: 7.004 ms/step, 229.9 GB/s (84% of peak), wall 7.036 ms/step, error 4.57e-06
+### [1/4] chunk 32x4-c64 tiled25d_zchunk n=791 21:43:50
+[2026-12-06 21:43:50.304707] metallib function: copy_stream
+[2026-12-06 21:43:50.304825] metallib function: wave_step_obstacles
+[2026-12-06 21:43:50.304828] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:43:50.304830] metallib function: update_stream
+[2026-12-06 21:43:50.304832] metallib function: wave_step_block3d
+[2026-12-06 21:43:50.304833] metallib function: wave_step_tiled25d
+[2026-12-06 21:43:50.304837] metallib function: wave_step
+[2026-12-06 21:43:50.304842] ==== Tessera | Metal backend ====
+[2026-12-06 21:43:50.304852] Device              : Apple M4 Pro
+[2026-12-06 21:43:50.304854] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:43:50.304855] Physical RAM        : 24.00 GB
+[2026-12-06 21:43:50.304858] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:43:50.304861] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:43:50.304863] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:43:50.304865] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 64, BLOCK3D 32x4x1
+[2026-12-06 21:43:50.902211] footprint n=791 tiled25d_zchunk: 4.07 GB (fields 3.99 GB)
+[2026-12-06 21:43:51.927052] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 0: 26.921 ms/step, 220.6 GB/s (81% of peak), wall 26.969 ms/step
+[2026-12-06 21:43:52.952212] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 1: 26.929 ms/step, 220.5 GB/s (81% of peak), wall 26.976 ms/step
+[2026-12-06 21:43:53.977177] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 2: 26.925 ms/step, 220.6 GB/s (81% of peak), wall 26.972 ms/step
+[2026-12-06 21:43:55.002363] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 3: 26.931 ms/step, 220.5 GB/s (81% of peak), wall 26.977 ms/step
+[2026-12-06 21:43:56.270793] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 4: 27.222 ms/step, 218.2 GB/s (80% of peak), wall 27.267 ms/step, error 5.09e-06
+### [1/4] chunk 32x4-c64 tiled25d_zchunk n=976 21:43:56
+[2026-12-06 21:43:56.299542] metallib function: copy_stream
+[2026-12-06 21:43:56.299657] metallib function: wave_step_obstacles
+[2026-12-06 21:43:56.299660] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:43:56.299662] metallib function: update_stream
+[2026-12-06 21:43:56.299665] metallib function: wave_step_block3d
+[2026-12-06 21:43:56.299666] metallib function: wave_step_tiled25d
+[2026-12-06 21:43:56.299669] metallib function: wave_step
+[2026-12-06 21:43:56.299673] ==== Tessera | Metal backend ====
+[2026-12-06 21:43:56.299680] Device              : Apple M4 Pro
+[2026-12-06 21:43:56.299682] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:43:56.299683] Physical RAM        : 24.00 GB
+[2026-12-06 21:43:56.299686] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:43:56.299689] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:43:56.299691] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:43:56.299693] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 64, BLOCK3D 32x4x1
+[2026-12-06 21:43:57.662843] footprint n=976 tiled25d_zchunk: 7.56 GB (fields 7.48 GB)
+[2026-12-06 21:43:58.649313] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 0: 49.276 ms/step, 226.4 GB/s (83% of peak), wall 49.322 ms/step
+[2026-12-06 21:43:59.638290] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 1: 49.401 ms/step, 225.8 GB/s (83% of peak), wall 49.446 ms/step
+[2026-12-06 21:44:00.628364] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 2: 49.456 ms/step, 225.6 GB/s (83% of peak), wall 49.501 ms/step
+[2026-12-06 21:44:01.618372] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 3: 49.450 ms/step, 225.6 GB/s (83% of peak), wall 49.498 ms/step
+[2026-12-06 21:44:03.055702] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 4: 49.438 ms/step, 225.7 GB/s (83% of peak), wall 49.484 ms/step, error 2.98e-06
+### [2/4] chunk 32x4-c256: building with --tile-x=32 --tile-y=4 --tile-z-chunk=256
+### [2/4] chunk 32x4-c256 tiled25d_zchunk n=394 21:44:06
+[2026-12-06 21:44:06.149182] metallib function: copy_stream
+[2026-12-06 21:44:06.149301] metallib function: wave_step_obstacles
+[2026-12-06 21:44:06.149303] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:44:06.149305] metallib function: update_stream
+[2026-12-06 21:44:06.149306] metallib function: wave_step_block3d
+[2026-12-06 21:44:06.149307] metallib function: wave_step_tiled25d
+[2026-12-06 21:44:06.149311] metallib function: wave_step
+[2026-12-06 21:44:06.149315] ==== Tessera | Metal backend ====
+[2026-12-06 21:44:06.149322] Device              : Apple M4 Pro
+[2026-12-06 21:44:06.149324] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:44:06.149326] Physical RAM        : 24.00 GB
+[2026-12-06 21:44:06.149328] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:44:06.149331] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:44:06.149332] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:44:06.149334] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 256, BLOCK3D 32x4x1
+[2026-12-06 21:44:06.343614] footprint n=394 tiled25d_zchunk: 0.57 GB (fields 0.50 GB)
+[2026-12-06 21:44:07.541576] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 0: 3.812 ms/step, 192.5 GB/s (71% of peak), wall 3.827 ms/step
+[2026-12-06 21:44:08.743844] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 1: 3.827 ms/step, 191.8 GB/s (70% of peak), wall 3.841 ms/step
+[2026-12-06 21:44:09.941444] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 2: 3.812 ms/step, 192.5 GB/s (71% of peak), wall 3.826 ms/step
+[2026-12-06 21:44:11.141951] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 3: 3.820 ms/step, 192.1 GB/s (70% of peak), wall 3.835 ms/step
+[2026-12-06 21:44:12.375295] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 4: 3.827 ms/step, 191.8 GB/s (70% of peak), wall 3.841 ms/step, error 4.07e-06
+### [2/4] chunk 32x4-c256 tiled25d_zchunk n=512 21:44:12
+[2026-12-06 21:44:12.396218] metallib function: copy_stream
+[2026-12-06 21:44:12.396344] metallib function: wave_step_obstacles
+[2026-12-06 21:44:12.396346] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:44:12.396348] metallib function: update_stream
+[2026-12-06 21:44:12.396349] metallib function: wave_step_block3d
+[2026-12-06 21:44:12.396350] metallib function: wave_step_tiled25d
+[2026-12-06 21:44:12.396353] metallib function: wave_step
+[2026-12-06 21:44:12.396357] ==== Tessera | Metal backend ====
+[2026-12-06 21:44:12.396364] Device              : Apple M4 Pro
+[2026-12-06 21:44:12.396366] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:44:12.396367] Physical RAM        : 24.00 GB
+[2026-12-06 21:44:12.396378] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:44:12.396386] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:44:12.396389] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:44:12.396391] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 256, BLOCK3D 32x4x1
+[2026-12-06 21:44:12.633471] footprint n=512 tiled25d_zchunk: 1.16 GB (fields 1.09 GB)
+[2026-12-06 21:44:13.782563] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 0: 8.061 ms/step, 199.8 GB/s (73% of peak), wall 8.092 ms/step
+[2026-12-06 21:44:14.948813] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 1: 8.182 ms/step, 196.9 GB/s (72% of peak), wall 8.213 ms/step
+[2026-12-06 21:44:16.125498] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 2: 8.255 ms/step, 195.1 GB/s (71% of peak), wall 8.286 ms/step
+[2026-12-06 21:44:17.298360] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 3: 8.228 ms/step, 195.7 GB/s (72% of peak), wall 8.259 ms/step
+[2026-12-06 21:44:18.539920] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 4: 8.249 ms/step, 195.3 GB/s (72% of peak), wall 8.280 ms/step, error 4.57e-06
+### [2/4] chunk 32x4-c256 tiled25d_zchunk n=791 21:44:18
+[2026-12-06 21:44:18.561570] metallib function: copy_stream
+[2026-12-06 21:44:18.561686] metallib function: wave_step_obstacles
+[2026-12-06 21:44:18.561688] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:44:18.561690] metallib function: update_stream
+[2026-12-06 21:44:18.561692] metallib function: wave_step_block3d
+[2026-12-06 21:44:18.561693] metallib function: wave_step_tiled25d
+[2026-12-06 21:44:18.561698] metallib function: wave_step
+[2026-12-06 21:44:18.561703] ==== Tessera | Metal backend ====
+[2026-12-06 21:44:18.561712] Device              : Apple M4 Pro
+[2026-12-06 21:44:18.561714] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:44:18.561715] Physical RAM        : 24.00 GB
+[2026-12-06 21:44:18.561719] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:44:18.561722] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:44:18.561724] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:44:18.561726] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 256, BLOCK3D 32x4x1
+[2026-12-06 21:44:19.195437] footprint n=791 tiled25d_zchunk: 4.07 GB (fields 3.99 GB)
+[2026-12-06 21:44:20.359318] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 0: 30.580 ms/step, 194.2 GB/s (71% of peak), wall 30.628 ms/step
+[2026-12-06 21:44:21.552362] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 1: 31.346 ms/step, 189.5 GB/s (69% of peak), wall 31.394 ms/step
+[2026-12-06 21:44:22.753323] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 2: 31.555 ms/step, 188.2 GB/s (69% of peak), wall 31.603 ms/step
+[2026-12-06 21:44:23.954709] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 3: 31.567 ms/step, 188.1 GB/s (69% of peak), wall 31.614 ms/step
+[2026-12-06 21:44:25.428524] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 4: 32.255 ms/step, 184.1 GB/s (67% of peak), wall 32.303 ms/step, error 5.09e-06
+### [2/4] chunk 32x4-c256 tiled25d_zchunk n=976 21:44:25
+[2026-12-06 21:44:25.458246] metallib function: copy_stream
+[2026-12-06 21:44:25.458361] metallib function: wave_step_obstacles
+[2026-12-06 21:44:25.458364] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:44:25.458367] metallib function: update_stream
+[2026-12-06 21:44:25.458368] metallib function: wave_step_block3d
+[2026-12-06 21:44:25.458373] metallib function: wave_step_tiled25d
+[2026-12-06 21:44:25.458378] metallib function: wave_step
+[2026-12-06 21:44:25.458383] ==== Tessera | Metal backend ====
+[2026-12-06 21:44:25.458392] Device              : Apple M4 Pro
+[2026-12-06 21:44:25.458395] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:44:25.458397] Physical RAM        : 24.00 GB
+[2026-12-06 21:44:25.458400] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:44:25.458403] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:44:25.458405] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:44:25.458407] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 256, BLOCK3D 32x4x1
+[2026-12-06 21:44:26.871018] footprint n=976 tiled25d_zchunk: 7.56 GB (fields 7.48 GB)
+[2026-12-06 21:44:28.084457] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 0: 60.622 ms/step, 184.0 GB/s (67% of peak), wall 60.671 ms/step
+[2026-12-06 21:44:29.251295] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 1: 58.277 ms/step, 191.4 GB/s (70% of peak), wall 58.322 ms/step
+[2026-12-06 21:44:30.439107] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 2: 59.344 ms/step, 188.0 GB/s (69% of peak), wall 59.388 ms/step
+[2026-12-06 21:44:31.608011] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 3: 58.395 ms/step, 191.1 GB/s (70% of peak), wall 58.442 ms/step
+[2026-12-06 21:44:33.243671] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 4: 58.490 ms/step, 190.7 GB/s (70% of peak), wall 58.543 ms/step, error 2.98e-06
+### [3/4] chunk 32x4-c32: building with --tile-x=32 --tile-y=4 --tile-z-chunk=32
+### [3/4] chunk 32x4-c32 tiled25d_zchunk n=394 21:44:35
+[2026-12-06 21:44:35.799314] metallib function: copy_stream
+[2026-12-06 21:44:35.799512] metallib function: wave_step_obstacles
+[2026-12-06 21:44:35.799515] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:44:35.799521] metallib function: update_stream
+[2026-12-06 21:44:35.799523] metallib function: wave_step_block3d
+[2026-12-06 21:44:35.799525] metallib function: wave_step_tiled25d
+[2026-12-06 21:44:35.799530] metallib function: wave_step
+[2026-12-06 21:44:35.799535] ==== Tessera | Metal backend ====
+[2026-12-06 21:44:35.799545] Device              : Apple M4 Pro
+[2026-12-06 21:44:35.799547] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:44:35.799548] Physical RAM        : 24.00 GB
+[2026-12-06 21:44:35.799551] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:44:35.799553] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:44:35.799555] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:44:35.799556] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 32, BLOCK3D 32x4x1
+[2026-12-06 21:44:35.982553] footprint n=394 tiled25d_zchunk: 0.57 GB (fields 0.50 GB)
+[2026-12-06 21:44:37.014676] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 0: 3.282 ms/step, 223.6 GB/s (82% of peak), wall 3.297 ms/step
+[2026-12-06 21:44:38.045012] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 1: 3.277 ms/step, 223.9 GB/s (82% of peak), wall 3.292 ms/step
+[2026-12-06 21:44:39.075741] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 2: 3.279 ms/step, 223.9 GB/s (82% of peak), wall 3.293 ms/step
+[2026-12-06 21:44:40.106341] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 3: 3.278 ms/step, 223.9 GB/s (82% of peak), wall 3.292 ms/step
+[2026-12-06 21:44:41.198101] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 4: 3.280 ms/step, 223.8 GB/s (82% of peak), wall 3.294 ms/step, error 4.07e-06
+### [3/4] chunk 32x4-c32 tiled25d_zchunk n=512 21:44:41
+[2026-12-06 21:44:41.220907] metallib function: copy_stream
+[2026-12-06 21:44:41.221042] metallib function: wave_step_obstacles
+[2026-12-06 21:44:41.221046] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:44:41.221048] metallib function: update_stream
+[2026-12-06 21:44:41.221050] metallib function: wave_step_block3d
+[2026-12-06 21:44:41.221051] metallib function: wave_step_tiled25d
+[2026-12-06 21:44:41.221056] metallib function: wave_step
+[2026-12-06 21:44:41.221061] ==== Tessera | Metal backend ====
+[2026-12-06 21:44:41.221070] Device              : Apple M4 Pro
+[2026-12-06 21:44:41.221072] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:44:41.221074] Physical RAM        : 24.00 GB
+[2026-12-06 21:44:41.221077] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:44:41.221079] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:44:41.221081] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:44:41.221083] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 32, BLOCK3D 32x4x1
+[2026-12-06 21:44:41.437489] footprint n=512 tiled25d_zchunk: 1.16 GB (fields 1.09 GB)
+[2026-12-06 21:44:42.434528] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 0: 6.989 ms/step, 230.4 GB/s (84% of peak), wall 7.021 ms/step
+[2026-12-06 21:44:43.433343] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 1: 7.002 ms/step, 230.0 GB/s (84% of peak), wall 7.033 ms/step
+[2026-12-06 21:44:44.432285] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 2: 7.004 ms/step, 230.0 GB/s (84% of peak), wall 7.034 ms/step
+[2026-12-06 21:44:45.431617] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 3: 7.007 ms/step, 229.9 GB/s (84% of peak), wall 7.037 ms/step
+[2026-12-06 21:44:46.565116] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 4: 7.008 ms/step, 229.8 GB/s (84% of peak), wall 7.038 ms/step, error 4.57e-06
+### [3/4] chunk 32x4-c32 tiled25d_zchunk n=791 21:44:46
+[2026-12-06 21:44:46.588266] metallib function: copy_stream
+[2026-12-06 21:44:46.588400] metallib function: wave_step_obstacles
+[2026-12-06 21:44:46.588403] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:44:46.588405] metallib function: update_stream
+[2026-12-06 21:44:46.588407] metallib function: wave_step_block3d
+[2026-12-06 21:44:46.588408] metallib function: wave_step_tiled25d
+[2026-12-06 21:44:46.588413] metallib function: wave_step
+[2026-12-06 21:44:46.588419] ==== Tessera | Metal backend ====
+[2026-12-06 21:44:46.588427] Device              : Apple M4 Pro
+[2026-12-06 21:44:46.588428] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:44:46.588430] Physical RAM        : 24.00 GB
+[2026-12-06 21:44:46.588434] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:44:46.588437] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:44:46.588438] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:44:46.588441] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 32, BLOCK3D 32x4x1
+[2026-12-06 21:44:47.186609] footprint n=791 tiled25d_zchunk: 4.07 GB (fields 3.99 GB)
+[2026-12-06 21:44:48.218941] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 0: 27.119 ms/step, 219.0 GB/s (80% of peak), wall 27.166 ms/step
+[2026-12-06 21:44:49.253455] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 1: 27.179 ms/step, 218.5 GB/s (80% of peak), wall 27.223 ms/step
+[2026-12-06 21:44:50.288437] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 2: 27.189 ms/step, 218.4 GB/s (80% of peak), wall 27.235 ms/step
+[2026-12-06 21:44:51.325906] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 3: 27.255 ms/step, 217.9 GB/s (80% of peak), wall 27.301 ms/step
+[2026-12-06 21:44:52.852883] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 4: 27.192 ms/step, 218.4 GB/s (80% of peak), wall 27.237 ms/step, error 5.09e-06
+### [3/4] chunk 32x4-c32 tiled25d_zchunk n=976 21:44:52
+[2026-12-06 21:44:52.882349] metallib function: copy_stream
+[2026-12-06 21:44:52.882504] metallib function: wave_step_obstacles
+[2026-12-06 21:44:52.882507] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:44:52.882509] metallib function: update_stream
+[2026-12-06 21:44:52.882511] metallib function: wave_step_block3d
+[2026-12-06 21:44:52.882512] metallib function: wave_step_tiled25d
+[2026-12-06 21:44:52.882517] metallib function: wave_step
+[2026-12-06 21:44:52.882523] ==== Tessera | Metal backend ====
+[2026-12-06 21:44:52.882532] Device              : Apple M4 Pro
+[2026-12-06 21:44:52.882534] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:44:52.882536] Physical RAM        : 24.00 GB
+[2026-12-06 21:44:52.882539] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:44:52.882541] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:44:52.882543] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:44:52.882544] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 32, BLOCK3D 32x4x1
+[2026-12-06 21:44:54.160364] footprint n=976 tiled25d_zchunk: 7.56 GB (fields 7.48 GB)
+[2026-12-06 21:44:55.157621] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 0: 49.811 ms/step, 224.0 GB/s (82% of peak), wall 49.862 ms/step
+[2026-12-06 21:44:56.155031] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 1: 49.821 ms/step, 223.9 GB/s (82% of peak), wall 49.868 ms/step
+[2026-12-06 21:44:57.152931] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 2: 49.845 ms/step, 223.8 GB/s (82% of peak), wall 49.893 ms/step
+[2026-12-06 21:44:58.150579] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 3: 49.834 ms/step, 223.9 GB/s (82% of peak), wall 49.880 ms/step
+[2026-12-06 21:45:00.072087] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 4: 49.831 ms/step, 223.9 GB/s (82% of peak), wall 49.876 ms/step, error 2.98e-06
+### [4/4] chunk 32x4-c128: building with --tile-x=32 --tile-y=4 --tile-z-chunk=128
+### [4/4] chunk 32x4-c128 tiled25d_zchunk n=394 21:45:02
+[2026-12-06 21:45:02.388491] metallib function: copy_stream
+[2026-12-06 21:45:02.388640] metallib function: wave_step_obstacles
+[2026-12-06 21:45:02.388643] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:45:02.388645] metallib function: update_stream
+[2026-12-06 21:45:02.388647] metallib function: wave_step_block3d
+[2026-12-06 21:45:02.388649] metallib function: wave_step_tiled25d
+[2026-12-06 21:45:02.388653] metallib function: wave_step
+[2026-12-06 21:45:02.388659] ==== Tessera | Metal backend ====
+[2026-12-06 21:45:02.388667] Device              : Apple M4 Pro
+[2026-12-06 21:45:02.388669] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:45:02.388670] Physical RAM        : 24.00 GB
+[2026-12-06 21:45:02.388674] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:45:02.388676] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:45:02.388678] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:45:02.388680] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 128, BLOCK3D 32x4x1
+[2026-12-06 21:45:02.580554] footprint n=394 tiled25d_zchunk: 0.57 GB (fields 0.50 GB)
+[2026-12-06 21:45:03.689991] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 0: 3.530 ms/step, 207.9 GB/s (76% of peak), wall 3.544 ms/step
+[2026-12-06 21:45:04.797517] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 1: 3.524 ms/step, 208.3 GB/s (76% of peak), wall 3.538 ms/step
+[2026-12-06 21:45:05.905057] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 2: 3.524 ms/step, 208.3 GB/s (76% of peak), wall 3.538 ms/step
+[2026-12-06 21:45:07.013775] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 3: 3.528 ms/step, 208.0 GB/s (76% of peak), wall 3.542 ms/step
+[2026-12-06 21:45:08.154685] [metal/shared - tiled25d_zchunk] n=394 (0.50 GB) rep 4: 3.533 ms/step, 207.7 GB/s (76% of peak), wall 3.547 ms/step, error 4.07e-06
+### [4/4] chunk 32x4-c128 tiled25d_zchunk n=512 21:45:08
+[2026-12-06 21:45:08.176433] metallib function: copy_stream
+[2026-12-06 21:45:08.176560] metallib function: wave_step_obstacles
+[2026-12-06 21:45:08.176564] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:45:08.176566] metallib function: update_stream
+[2026-12-06 21:45:08.176568] metallib function: wave_step_block3d
+[2026-12-06 21:45:08.176569] metallib function: wave_step_tiled25d
+[2026-12-06 21:45:08.176574] metallib function: wave_step
+[2026-12-06 21:45:08.176580] ==== Tessera | Metal backend ====
+[2026-12-06 21:45:08.176589] Device              : Apple M4 Pro
+[2026-12-06 21:45:08.176591] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:45:08.176593] Physical RAM        : 24.00 GB
+[2026-12-06 21:45:08.176596] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:45:08.176598] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:45:08.176600] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:45:08.176602] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 128, BLOCK3D 32x4x1
+[2026-12-06 21:45:08.403601] footprint n=512 tiled25d_zchunk: 1.16 GB (fields 1.09 GB)
+[2026-12-06 21:45:09.435251] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 0: 7.234 ms/step, 222.6 GB/s (82% of peak), wall 7.265 ms/step
+[2026-12-06 21:45:10.471280] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 1: 7.265 ms/step, 221.7 GB/s (81% of peak), wall 7.296 ms/step
+[2026-12-06 21:45:11.505417] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 2: 7.252 ms/step, 222.1 GB/s (81% of peak), wall 7.282 ms/step
+[2026-12-06 21:45:12.539201] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 3: 7.249 ms/step, 222.2 GB/s (81% of peak), wall 7.280 ms/step
+[2026-12-06 21:45:13.639437] [metal/shared - tiled25d_zchunk] n=512 (1.09 GB) rep 4: 7.248 ms/step, 222.2 GB/s (81% of peak), wall 7.279 ms/step, error 4.57e-06
+### [4/4] chunk 32x4-c128 tiled25d_zchunk n=791 21:45:13
+[2026-12-06 21:45:13.662348] metallib function: copy_stream
+[2026-12-06 21:45:13.662478] metallib function: wave_step_obstacles
+[2026-12-06 21:45:13.662481] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:45:13.662487] metallib function: update_stream
+[2026-12-06 21:45:13.662490] metallib function: wave_step_block3d
+[2026-12-06 21:45:13.662491] metallib function: wave_step_tiled25d
+[2026-12-06 21:45:13.662495] metallib function: wave_step
+[2026-12-06 21:45:13.662500] ==== Tessera | Metal backend ====
+[2026-12-06 21:45:13.662509] Device              : Apple M4 Pro
+[2026-12-06 21:45:13.662510] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:45:13.662512] Physical RAM        : 24.00 GB
+[2026-12-06 21:45:13.662515] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:45:13.662517] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:45:13.662518] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:45:13.662520] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 128, BLOCK3D 32x4x1
+[2026-12-06 21:45:14.278185] footprint n=791 tiled25d_zchunk: 4.07 GB (fields 3.99 GB)
+[2026-12-06 21:45:15.324188] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 0: 27.479 ms/step, 216.1 GB/s (79% of peak), wall 27.526 ms/step
+[2026-12-06 21:45:16.374141] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 1: 27.582 ms/step, 215.3 GB/s (79% of peak), wall 27.629 ms/step
+[2026-12-06 21:45:17.424426] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 2: 27.592 ms/step, 215.2 GB/s (79% of peak), wall 27.638 ms/step
+[2026-12-06 21:45:18.475144] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 3: 27.603 ms/step, 215.2 GB/s (79% of peak), wall 27.649 ms/step
+[2026-12-06 21:45:19.771072] [metal/shared - tiled25d_zchunk] n=791 (3.99 GB) rep 4: 27.592 ms/step, 215.2 GB/s (79% of peak), wall 27.638 ms/step, error 5.09e-06
+### [4/4] chunk 32x4-c128 tiled25d_zchunk n=976 21:45:19
+[2026-12-06 21:45:19.800651] metallib function: copy_stream
+[2026-12-06 21:45:19.800777] metallib function: wave_step_obstacles
+[2026-12-06 21:45:19.800781] metallib function: wave_step_tiled25d_zchunk
+[2026-12-06 21:45:19.800787] metallib function: update_stream
+[2026-12-06 21:45:19.800789] metallib function: wave_step_block3d
+[2026-12-06 21:45:19.800791] metallib function: wave_step_tiled25d
+[2026-12-06 21:45:19.800796] metallib function: wave_step
+[2026-12-06 21:45:19.800801] ==== Tessera | Metal backend ====
+[2026-12-06 21:45:19.800810] Device              : Apple M4 Pro
+[2026-12-06 21:45:19.800812] Memory model        : unified (CPU and GPU share one memory pool, no transfers)
+[2026-12-06 21:45:19.800813] Physical RAM        : 24.00 GB
+[2026-12-06 21:45:19.800817] GPU working set     : 17.76 GB (recommended max before paging)
+[2026-12-06 21:45:19.800819] Max buffer length   : 13.32 GB (per field)
+[2026-12-06 21:45:19.800821] Largest in-set grid : 1333^3 interior cells (2 x float32 fields)
+[2026-12-06 21:45:19.800822] Kernel tunables     : TILE 32x4, TILE_Z_CHUNK 128, BLOCK3D 32x4x1
+[2026-12-06 21:45:21.086802] footprint n=976 tiled25d_zchunk: 7.56 GB (fields 7.48 GB)
+[2026-12-06 21:45:22.090577] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 0: 50.141 ms/step, 222.5 GB/s (82% of peak), wall 50.188 ms/step
+[2026-12-06 21:45:23.100568] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 1: 50.450 ms/step, 221.1 GB/s (81% of peak), wall 50.497 ms/step
+[2026-12-06 21:45:24.110757] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 2: 50.460 ms/step, 221.1 GB/s (81% of peak), wall 50.507 ms/step
+[2026-12-06 21:45:25.121136] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 3: 50.470 ms/step, 221.1 GB/s (81% of peak), wall 50.517 ms/step
+[2026-12-06 21:45:26.593741] [metal/shared - tiled25d_zchunk] n=976 (7.48 GB) rep 4: 50.473 ms/step, 221.0 GB/s (81% of peak), wall 50.521 ms/step, error 2.98e-06

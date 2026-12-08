@@ -1,0 +1,25 @@
+tiled|32x4|--tile-x=32 --tile-y=4|tiled25d tiled25d_zchunk|TILE 32x4,
+block3d|32x8x2|--block3d-y=8 --block3d-z=2|block3d|BLOCK3D 32x8x2
+tiled|64x4|--tile-x=64 --tile-y=4|tiled25d tiled25d_zchunk|TILE 64x4,
+tiled|32x16|--tile-x=32 --tile-y=16|tiled25d tiled25d_zchunk|TILE 32x16,
+tiled|64x16|--tile-x=64 --tile-y=16|tiled25d tiled25d_zchunk|TILE 64x16,
+block3d|32x4x8|--block3d-y=4 --block3d-z=8|block3d|BLOCK3D 32x4x8
+block3d|32x1x8|--block3d-y=1 --block3d-z=8|block3d|BLOCK3D 32x1x8
+tiled|32x32|--tile-x=32 --tile-y=32|tiled25d tiled25d_zchunk|TILE 32x32,
+chunk|32x16-c128|--tile-x=32 --tile-y=16 --tile-z-chunk=128|tiled25d_zchunk|TILE 32x16, TILE_Z_CHUNK 128,
+tiled|64x8|--tile-x=64 --tile-y=8|tiled25d tiled25d_zchunk|TILE 64x8,
+block3d|32x2x4|--block3d-y=2 --block3d-z=4|block3d|BLOCK3D 32x2x4
+block3d|32x2x2|--block3d-y=2 --block3d-z=2|block3d|BLOCK3D 32x2x2
+block3d|32x8x4|--block3d-y=8 --block3d-z=4|block3d|BLOCK3D 32x8x4
+block3d|32x8x1|--block3d-y=8 --block3d-z=1|block3d|BLOCK3D 32x8x1
+block3d|32x1x4|--block3d-y=1 --block3d-z=4|block3d|BLOCK3D 32x1x4
+tiled|32x8|--tile-x=32 --tile-y=8|tiled25d tiled25d_zchunk|TILE 32x8,
+chunk|32x16-c32|--tile-x=32 --tile-y=16 --tile-z-chunk=32|tiled25d_zchunk|TILE 32x16, TILE_Z_CHUNK 32,
+chunk|32x16-c64|--tile-x=32 --tile-y=16 --tile-z-chunk=64|tiled25d_zchunk|TILE 32x16, TILE_Z_CHUNK 64,
+block3d|32x4x1|--block3d-y=4 --block3d-z=1|block3d|BLOCK3D 32x4x1
+block3d|32x4x2|--block3d-y=4 --block3d-z=2|block3d|BLOCK3D 32x4x2
+block3d|32x2x16|--block3d-y=2 --block3d-z=16|block3d|BLOCK3D 32x2x16
+block3d|32x2x8|--block3d-y=2 --block3d-z=8|block3d|BLOCK3D 32x2x8
+block3d|32x4x4|--block3d-y=4 --block3d-z=4|block3d|BLOCK3D 32x4x4
+block3d|32x1x16|--block3d-y=1 --block3d-z=16|block3d|BLOCK3D 32x1x16
+chunk|32x16-c256|--tile-x=32 --tile-y=16 --tile-z-chunk=256|tiled25d_zchunk|TILE 32x16, TILE_Z_CHUNK 256,

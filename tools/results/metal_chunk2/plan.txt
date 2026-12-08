@@ -1,0 +1,4 @@
+chunk|32x4-c64|--tile-x=32 --tile-y=4 --tile-z-chunk=64|tiled25d_zchunk|TILE 32x4, TILE_Z_CHUNK 64,
+chunk|32x4-c256|--tile-x=32 --tile-y=4 --tile-z-chunk=256|tiled25d_zchunk|TILE 32x4, TILE_Z_CHUNK 256,
+chunk|32x4-c32|--tile-x=32 --tile-y=4 --tile-z-chunk=32|tiled25d_zchunk|TILE 32x4, TILE_Z_CHUNK 32,
+chunk|32x4-c128|--tile-x=32 --tile-y=4 --tile-z-chunk=128|tiled25d_zchunk|TILE 32x4, TILE_Z_CHUNK 128,

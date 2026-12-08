@@ -1,0 +1,99 @@
+===== chunk 32x4-c64: --tile-x=32 --tile-y=4 --tile-z-chunk=64
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (48ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=4 -DTILE_Z_CHUNK=64 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== chunk 32x4-c256: --tile-x=32 --tile-y=4 --tile-z-chunk=256
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (51ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=4 -DTILE_Z_CHUNK=256 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== chunk 32x4-c32: --tile-x=32 --tile-y=4 --tile-z-chunk=32
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (55ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalKernelLibrary.cpp
+MetalEngine.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=4 -DTILE_Z_CHUNK=32 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+===== chunk 32x4-c128: --tile-x=32 --tile-y=4 --tile-z-chunk=128
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (53ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -DTILE_X=32 -DTILE_Y=4 -DTILE_Z_CHUNK=128 -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
+Building configurations...
+Running action 'gmake'...
+Generated ../../build/Tessera.make...
+Done (54ms).
+==== Building Tessera (release) ====
+Creating ../bin-int/macosx-Release
+Creating ../bin/macosx-Release
+Benchmark.cpp
+MetalBuffer.cpp
+MetalEngine.cpp
+MetalKernelLibrary.cpp
+Simulator.cpp
+main.cpp
+mtl_implementation.cpp
+Linking Tessera
+Running postbuild commands
+mkdir -p "../bin-int/macosx-Release"
+xcrun -sdk macosx metal -c -fno-fast-math -gline-tables-only -frecord-sources -I "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/common" "/Users/daniel.malheiro/Documents/fcul/PPC/Projects/Tessera/src/backends/metal/kernel.metal" -o "../bin-int/macosx-Release/kernel.air"
+xcrun -sdk macosx metallib "../bin-int/macosx-Release/kernel.air" -o "../bin/macosx-Release/default.metallib"
