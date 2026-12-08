@@ -130,3 +130,10 @@ frames/
 *.nrrd
 tools/Archive/
 tools/results
+
+# local-only / generated (untracked 2026-12-08)
+HANDOFF.md
+*.xcodeproj/
+*.metallib
+*.zip
+tools/model.gif
